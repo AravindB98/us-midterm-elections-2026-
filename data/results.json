@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T14:50:33Z",
+ "updated_utc": "2026-11-29T15:05:33Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -47,7 +47,7 @@
     }
    },
    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
-   "source_revised": "2026-11-29T02:04:20Z"
+   "source_revised": "2026-11-29T14:50:52Z"
   }
  },
  "control": {
@@ -931,7 +931,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oregon",
-   "source_revised": "2026-11-29T14:49:19Z"
+   "source_revised": "2026-11-29T14:57:14Z"
   },
   "Rhode Island|Senate": {
    "state": "Rhode Island",
@@ -1400,20 +1400,20 @@
     {
      "name": "Tina Kotek",
      "party": "Democratic Party of Oregon",
-     "votes": 1061263,
+     "votes": 1061773,
      "pct": 53.33,
      "party_code": "D"
     },
     {
      "name": "Christine Drazan",
      "party": "Oregon Republican Party",
-     "votes": 868211,
-     "pct": 43.63,
+     "votes": 868479,
+     "pct": 43.62,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Oregon_gubernatorial_election",
-   "source_revised": "2026-11-27T19:27:48Z"
+   "source_revised": "2026-11-29T14:56:20Z"
   },
   "Maine|Governor": {
    "state": "Maine",
@@ -1863,20 +1863,20 @@
     {
      "name": "Wes Moore",
      "party": "Democratic Party (United States)",
-     "votes": 1475470,
-     "pct": 65.35,
+     "votes": 1477864,
+     "pct": 65.38,
      "party_code": "D"
     },
     {
      "name": "Dan Cox",
      "party": "Republican Party (United States)",
-     "votes": 683927,
-     "pct": 30.29,
+     "votes": 684053,
+     "pct": 30.26,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Maryland_gubernatorial_election",
-   "source_revised": "2026-11-27T18:36:23Z"
+   "source_revised": "2026-11-29T15:04:37Z"
   },
   "Hawaii|Governor": {
    "state": "Hawaii",
