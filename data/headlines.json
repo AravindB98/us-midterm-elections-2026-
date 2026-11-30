@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T20:51:54Z",
+ "updated_utc": "2026-11-30T21:06:54Z",
  "countries": {
   "United States": [
    {
@@ -8,6 +8,13 @@
     "source": "CAWP",
     "source_url": "https://cawp.rutgers.edu",
     "published": "Tue, 24 Nov 2026 16:30:00 GMT"
+   },
+   {
+    "title": "2026 U.S. Senate Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "WATCH: 2026 Election Results and Speeches",
@@ -31,6 +38,13 @@
     "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    },
    {
+    "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+    "source": "NBC News",
+    "source_url": "https://www.nbcnews.com",
+    "published": "Sat, 28 Nov 2026 05:51:07 GMT"
+   },
+   {
     "title": "Democrats have now flipped 48 House seats. Here are all the districts that changed control in the midterms.",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
     "source": "CBS News",
@@ -43,20 +57,6 @@
     "source": "Davis Wright Tremaine",
     "source_url": "https://www.dwt.com",
     "published": "Mon, 23 Nov 2026 23:55:27 GMT"
-   },
-   {
-    "title": "Midterm Elections 2026: Congress Polls, Charts and More",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-    "source": "NBC News",
-    "source_url": "https://www.nbcnews.com",
-    "published": "Sat, 28 Nov 2026 05:51:07 GMT"
-   },
-   {
-    "title": "2026 Midterm Election Results: Senate, House and Governor Races",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
-    "source": "AP News",
-    "source_url": "https://apnews.com",
-    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
    }
   ],
   "India": [
@@ -68,25 +68,11 @@
     "published": "Tue, 24 Nov 2026 19:15:40 GMT"
    },
    {
-    "title": "Comment and analysis: US presidency - major midterms swing gives mandate for wide-ranging investigations",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFNoVE1Sb3owZEpiRlU5UGo1Q0VtOU5BVndqMnN1MW0tYmxfVkt6RmNfaE1ZMnVVWlpoNlBxT1hWdEhlek9FZmJsajctaTNmU242eGxUQ1owZUhMdmhFczZXby1Jc2RSTHJkSHJrN25wQ29hOEZrcnJWeXdQN1U4Y1RfZkFQXzJwcEdrVlAwSnBNUkIwN1UyZGpIbFlFMTRXTzlYMHZB?oc=5",
-    "source": "International Bar Association | IBA",
-    "source_url": "https://www.ibanet.org",
-    "published": "Tue, 24 Nov 2026 17:20:14 GMT"
-   },
-   {
-    "title": "Backlash against data centers helped Democrats win the midterms",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnUtVUVYb0lnd1dMQVF3X1hoNnZXSHJnd3puNWxwRmF3bWM2LVNHcnY5MndsNm5zVmJWNkVJVHdiUXRCbUVMN1FZNUhETWVVQktORUxIYzJBQk5aZVU2S01iTk9mS0oxU3hxbGNWLWs1Z21WcF9xTGZ3TFJMWXNrOFlMWTJWbWxkZnlleUZuektYZ1FremlOTVU4RWxwVEU?oc=5",
-    "source": "The Conversation",
-    "source_url": "https://theconversation.com",
-    "published": "Tue, 24 Nov 2026 13:11:51 GMT"
-   },
-   {
-    "title": "2026 Election Center",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5",
-    "source": "MS NOW",
-    "source_url": "https://www.ms.now",
-    "published": "Sat, 28 Nov 2026 03:01:00 GMT"
+    "title": "U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5",
+    "source": "Britannica",
+    "source_url": "https://www.britannica.com",
+    "published": "Sat, 28 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "US midterms 2026: live results",
@@ -96,18 +82,11 @@
     "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    },
    {
-    "title": "Visualized: how Democrats swept downballot races and tipped the balance of power in the US",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5",
-    "source": "The Guardian",
-    "source_url": "https://www.theguardian.com",
-    "published": "Wed, 25 Nov 2026 14:23:00 GMT"
-   },
-   {
-    "title": "Trump calls GDP data released before midterms ‘fake’, demands investigation",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG9WZ3JnSnNKWUdVVU1CZXE5aFFtQW05WE9BTjBDem5Ed1VNYmdhRkFQT011R2FPOG5PVWZaeVFSN2dfY3o2WlEzd0xmcjFQUV9TUXJ6YXNZcnVqUDdzNXJOb0tkM2poVVpMaEZ6NzNWT0ZkNWlRclJUSTRVeG5lRGZkLXF1dnF5MFZtVFo0M3k4THlQcTdULUd3NkhfUklZVWpxeVZYNVFDd1YxaE9MbG4tXzg2XzdyVUo0NTdB0gG-AUFVX3lxTE0wb1ZncmdKc0pZR1VVTUJlcTloUW1BbTlYT0FOMEN6bkR3VU1iZ2FGQVBPTXVHYU84bk9VZlp5UVI3Z19jejZaUTN3TGZyMVBRX1NRcnphc1lydWpQN3M1ck5vS2QzamhVWkxoRno3M1ZPRmQ1aVFyUlRJNFV4bmVEZmQtcXV2cXkwVm1UWjQzeThMeVBxN1QtR3c2SF9SSVlVanF5Vlg1UUN3VjFoT0xsbi1fODZfN3JVSjQ1N0E?oc=5",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com",
-    "published": "Thu, 26 Nov 2026 18:28:25 GMT"
+    "title": "Bluenami – Republican rout in midterm election",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGFBNUJSSVQ3aVdqOHNGQjBQNnh4bDl3ZEVrcER6VUtIV0NoUDJ4MDRueEpOQ2g5aGFLNmhocmZxLW9OMi1uUVAxRGFMbDJfWF8yREc4N3ZQakx5RDBXdGMwNnpFYmNZTmt6dVJYSkJIYmhNSWJjaDBoUlVRa3IwdC1WQmJzR0UxSU5sN0x5MFNVeHNnUGRMQ3RvQWxoakg1TzNMSEJJWVFjbkp5MDQ2TFlpUlpsdHRvOG1COE130gHEAUFVX3lxTE1PVURjVU5tWHk2MmJNUEVhckhjRW02eEZyZ0NBRkc3cFVZY05KY21YbFFYUnh3emI1RkhSWURCenFLSHFaVW5mc200eW1xeGxuNHFuckNpRlJrVEJqck9mZ0ZLd19nUHJnU1NZaHRpU250Y0VpbFRGRE1IZ2syNzdFSnFDekhmV2RiTGltZy11SDdoOTBwMnYxMm43WncxY0lQNGt2MzAyZ2lFRFdHREs4ZDFub0FYUFRhQ1RZak5JYVhTTlA?oc=5",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com",
+    "published": "Sun, 29 Nov 2026 02:00:00 GMT"
    },
    {
     "title": "IFT to Address How U.S. Midterm Election Results Could Impact Food Policy",
@@ -115,6 +94,27 @@
     "source": "Quality Assurance & Food Safety",
     "source_url": "https://www.qualityassurancemag.com",
     "published": "Tue, 24 Nov 2026 14:00:00 GMT"
+   },
+   {
+    "title": "WATCH: 2026 Election Results and Speeches",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMnZ6NEswbVVLQm1hYXQ0MnFkdUZNMkJlbGtxak0wUFFWS2ZUQlRfamZvVUZXVktHWVVRekRfUVZwQThLVU5zV2x2STlhUQ?oc=5",
+    "source": "C-SPAN",
+    "source_url": "https://www.c-span.org",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+   },
+   {
+    "title": "Results for Women Congressional and Statewide Executive Candidates in Election 2026",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5",
+    "source": "CAWP",
+    "source_url": "https://cawp.rutgers.edu",
+    "published": "Tue, 24 Nov 2026 16:30:00 GMT"
+   },
+   {
+    "title": "US midterm elections 2026: Our final call",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5",
+    "source": "Focaldata",
+    "source_url": "https://www.focaldata.com",
+    "published": "Thu, 26 Nov 2026 00:00:00 GMT"
    }
   ],
   "China": [
@@ -277,18 +277,18 @@
     "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    },
    {
+    "title": "2026 Election Center",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5",
+    "source": "MS NOW",
+    "source_url": "https://www.ms.now",
+    "published": "Sat, 28 Nov 2026 03:01:00 GMT"
+   },
+   {
     "title": "Israel, the US and Their Elections: Implications for Lebanon and Syria",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEp3LTlHSUw3dkFnTWQ1TzdVc2dPbWdRTnk2LUJwTVloN0hJWXJZaVJpSXUxNlFUR1dFUmlVVUFTZ3BtRkhrVFpBcXp0WTlvRDhvdUIyWkJRSFZDQXBRU0NDTEJJamx4Q0lDU0JkQWprcU10dDJRbmc5YTRvUVpxajB6Sm9HRGp0X25STThMdnRXUjZVM21KVkpNYS1kcG1XQVE?oc=5",
     "source": "ORF Middle East",
     "source_url": "https://orfme.org",
     "published": "Wed, 25 Nov 2026 09:03:24 GMT"
-   },
-   {
-    "title": "IFT to Address How U.S. Midterm Election Results Could Impact Food Policy",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQel9YaDk0c0JnSTZaaFZzN1VxNm42SzhxbHpoYWdSQVE4NF9zb1BQNUhNdjQzbTM4UEpqYVVFUmpoVTZWbC1ZdWt0Y3g1RGlNT1NiY1FTeGl6VUlmRDNhdW12VDhhMWpQT0w3VG5jQmp3NU43UFF0bWJDcThHZkZ3WEt4c3RiVVhGYkNiM2k4QmRzQXdsN2N2YmwyQzgtdU9IQjRjeDRkUnZYbjR0dkp3U2x4ZmMxb3hNX2lWbUtzaEZOZw?oc=5",
-    "source": "Quality Assurance & Food Safety",
-    "source_url": "https://www.qualityassurancemag.com",
-    "published": "Tue, 24 Nov 2026 14:00:00 GMT"
    }
   ],
   "Nigeria": [
@@ -312,6 +312,13 @@
     "source": "City St George's, University of London",
     "source_url": "https://www.citystgeorges.ac.uk",
     "published": "Tue, 24 Nov 2026 19:15:40 GMT"
+   },
+   {
+    "title": "2026 U.S. Senate Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "Visualized: how Democrats swept downballot races and tipped the balance of power in the US",
@@ -340,13 +347,6 @@
     "source": "LEADERSHIP Newspapers",
     "source_url": "https://leadership.ng",
     "published": "Sun, 29 Nov 2026 20:30:24 GMT"
-   },
-   {
-    "title": "US midterms 2026: live results",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
-    "source": "The Economist",
-    "source_url": "https://www.economist.com",
-    "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    }
   ],
   "Brazil": [
@@ -365,13 +365,6 @@
     "published": "Sat, 28 Nov 2026 13:00:12 GMT"
    },
    {
-    "title": "Trump exige investigação sobre dados do PIB divulgados antes de eleições de meio de mandato",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYTlnNFlNWk92TDVEdGJhNHJoZkFSZ1haQjJrcGpyaU1wRjNDOXZnQWNGZmdfQTN6QzVJTUo3c3BHaC1TWHhLQUJnZVdWOFNRbHhmTUJTbnU5OGZFTnJveFcwOWpDQ2twSnJGa2g5TG5JbDlIbUJRalJfNGszcHI2U2FWV3hSdlVYc2M3SWRDR3ZfcExRcWNpcVFVd0dYdDJfSnppMEZTVXIzeHpvM1RUcThES3RGSmxCRy1TZTA4bHYtLTg1Rjg0VHZoMkhGNmJLd3puNHJQTTVGd2M?oc=5",
-    "source": "Folha de S.Paulo",
-    "source_url": "https://www1.folha.uol.com.br",
-    "published": "Thu, 26 Nov 2026 22:20:00 GMT"
-   },
-   {
     "title": "O autocrata capenga dos EUA",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OcHFTMXJnd3hzV0cwTGowb3FEbDdqV2pyQzRmR0E2YkN4TGcwYVMtaFlRRElCWkF5bGxfajhRdWdLWlhVUl9NY2xSY2FreFQ5TjhqZkstVC1NTld4M0dPM1hBTmtqZG16LVhBTTR3Mi1SX092RXBmWTRFbFPSAYsBQVVfeXFMTWQ1dDBCWWxPdmpzeXdhUFFpaW5ibUpkZjBWWTJqTGJoOFBuVy1XZVNuREtkWFk3ZUdmWGZraXBnUGdHZXlGSmY5SUJhUVZCMVAxRTVYN2xwZjJtX2JtTEhtcEFvT0VycGdtNzI4bTAzUHIyNUI0Qllocm9DeGtFbm5GUmFfRk14b1lOaw?oc=5",
     "source": "Valor Econômico",
@@ -386,18 +379,18 @@
     "published": "Mon, 23 Nov 2026 22:01:00 GMT"
    },
    {
-    "title": "Carlos Eduardo Lins da Silva | Obama e seu pupilo Hakeem Jeffries são os astros de oposição",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGJCZ0p1d2RyVTUxUGdETldXYjlMRzNYY3JQRXR2dkM0UzlwVXZVTkZIWFV5MWd3djljNVNBek9vaTZoRWlEcVItbjdWZEtJYkVON1lXU3NMY1FxQk5fN200M2lqamRpODVjZ3htWjdoakxDSVJ1NnN0RDE2MXV5ODJsSFFvVWFvRWMyZ2xBS2thMGtFakV6QjJHMUV6Zw?oc=5",
-    "source": "Poder360",
-    "source_url": "https://www.poder360.com.br",
-    "published": "Thu, 26 Nov 2026 09:01:37 GMT"
+    "title": "A janela se estreita na Ásia Ocidental",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmNRckN6dmV4ajNNUW40Y251cVdaUHdBc095VmtBVm95czhqTXN5ZTVYdE9ScllOVWlSdER0amxsS3h3elVxNG9UYTRiTzlELW1naF9LZzVLYUFVaEZyd2NRMURrM2ZXUnpINEdTN1dodXhzN1pSbVdIcVZ1WFBlYVhkMkNtZFYybTRBbFFR?oc=5",
+    "source": "Outras Palavras",
+    "source_url": "https://outraspalavras.net",
+    "published": "Wed, 25 Nov 2026 20:36:55 GMT"
    },
    {
-    "title": "Eleições de meio de mandato nos EUA terminam, mas batalhas políticas se intensificam",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcldST0VpZ3pfSHNFMEw2ZlhaekRxQ2lPcnRYY3dZU3VpdzB2SWttc0cySjZMY2FHSWVMbmtuelVSSF90bkc5NkkzcWNOdFlnU3paWl9UcEFRcW4xcFduQzVXeGc5aDBIT2FhUzQyVHAzZllZUFFKeGpKMGlGMXo3Nl96RVFrSnVSQllqazVaWWw0QzFpNWgtVFpsWHh6eUx6ZlFoenBWTEZfcVl6dDhLaE05eVRRclVz?oc=5",
-    "source": "Brasil 247",
-    "source_url": "https://www.brasil247.com",
-    "published": "Fri, 27 Nov 2026 14:46:52 GMT"
+    "title": "Declaração do Comitê Central da CWPUSA sobre as eleições de meio de mandato de 2026",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWVFVdGJXc2M0UHlPRzRfUDlXSmFHYjVBdll2MHF4NjJJRXBQXzZQcndkR3ZkbmswM2VseHhBV0pXQkotTnFBT2hkN1BGODVPQkd1d1NzSGpLZkN1bXliLXNtRG41N0htWHAyOHNQSHE4b0l6NFlpUDdsMTk3UElEMlBWU1UwcWRGRDd6MkZHYlFWY0lMOERRaUZ4MGhSTUJzUXZVR1JOTU1VVFAzYU16OVB3cnBueEViRlVn?oc=5",
+    "source": "Em Defesa do Comunismo",
+    "source_url": "https://emdefesadocomunismo.com.br",
+    "published": "Thu, 26 Nov 2026 03:02:12 GMT"
    },
    {
     "title": "Líderes reagem à derrota de Trump nas eleições de meio de mandato",
@@ -405,22 +398,29 @@
     "source": "Estadão",
     "source_url": "https://www.estadao.com.br",
     "published": "Mon, 30 Nov 2026 09:28:02 GMT"
+   },
+   {
+    "title": "Nos EUA, democratas conquistam ao menos 259 cadeiras na Câmara, maior número desde 1990",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS3E5WjU2ZU9aanh5Q3Y1MS1zN1ZBZXNIaTF6dnp5SnlSZkJxVy1vc3E4V3VRc3ZnRFkxVjhnMV9tc25NcF9wSXhaYXBuNmZ5Si1oWXI2UUEtUXc4bzhxWXZFOFM4TGY4MC1OYnpfSldMLW5lWHl1ck9McVJubEF4RTh6bERYTk40Y0VuSlBFZ3NHMVY5dDNldWpDdUxKZDJUQk9MUlpMRTNockRSbXVrUVF4ZmxUTDRxeHJxdVl6WVFNSXBZaUpVTg?oc=5",
+    "source": "diariodenoticias.com.br",
+    "source_url": "https://www.diariodenoticias.com.br",
+    "published": "Wed, 25 Nov 2026 11:48:10 GMT"
    }
   ],
   "Bangladesh": [
-   {
-    "title": "Results for Women Congressional and Statewide Executive Candidates in Election 2026",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5",
-    "source": "CAWP",
-    "source_url": "https://cawp.rutgers.edu",
-    "published": "Tue, 24 Nov 2026 16:30:00 GMT"
-   },
    {
     "title": "A blue wave: Were the US midterm elections a setback for Trumpism and what comes next?",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0FteEplbG5jNUE2WFdyWDA2SlpicUVtM19qSUFXaDhfWjd4VjczQXFlUHNEZG1MTEx2eWdja3lXSi1ickNqUkRXR1NzZjFrazJyTmFFMjVZc2ticktIWlJLaTBMSnprLWxVNUxJclUxWUVEM25hV1g1bVd4dU5FVzdFVFBEaUo2Vk1vYWNka3hFaU0?oc=5",
     "source": "City St George's, University of London",
     "source_url": "https://www.citystgeorges.ac.uk",
     "published": "Tue, 24 Nov 2026 19:15:40 GMT"
+   },
+   {
+    "title": "Results for Women Congressional and Statewide Executive Candidates in Election 2026",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5",
+    "source": "CAWP",
+    "source_url": "https://cawp.rutgers.edu",
+    "published": "Tue, 24 Nov 2026 16:30:00 GMT"
    },
    {
     "title": "Midterm Elections 2026: Congress Polls, Charts and More",
@@ -435,6 +435,13 @@
     "source": "The Economist",
     "source_url": "https://www.economist.com",
     "published": "Sun, 29 Nov 2026 21:51:00 GMT"
+   },
+   {
+    "title": "2026 U.S. Senate Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
    },
    {
     "title": "WATCH: 2026 Election Results and Speeches",
@@ -456,13 +463,6 @@
     "source": "Gallup News",
     "source_url": "https://news.gallup.com",
     "published": "Mon, 30 Nov 2026 09:18:28 GMT"
-   },
-   {
-    "title": "What to Expect in U.S. Tariff Policy Following the 2026 Midterm Elections",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjYtY3NjVzFfTmFKMUNJTUVtQXQ0d1F5RmF4TE12N1lKZFBYTUdBM0ZLY05oWEwxeUJEUlpOR2NrczZRbElTeFdqa3BrTjhsM29wbVRiMkxNM21IMjVTN1JzcmdxTm5pUGU1SmNMQmxaRk11V1FUSnBqYkE3ZUNjdTRjWW1uZG1fNEE?oc=5",
-    "source": "Davis Wright Tremaine",
-    "source_url": "https://www.dwt.com",
-    "published": "Mon, 23 Nov 2026 23:55:27 GMT"
    }
   ],
   "Russia": [
@@ -509,18 +509,18 @@
     "published": "Tue, 24 Nov 2026 09:46:00 GMT"
    },
    {
-    "title": "Исследование ASDC: 99% трейдеров Polymarket понесли убытки, делая ставки на выборы в США",
-    "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNb0x5dXpyVFhZSkxhOTlMQ2J1Q1MxN3JwdkFQcmUwTjJHY0ROdEJmWEItdUx0bjYtUEVzSjNvcUJiQ1dPUGxhU3h4Nm5TYk1ocTlZWGhpa01MUUdmd21RcUVTSFdwbWxzVTFreDNjbXhwY1UzWWRkTTZkWUJWTmJMcXpseUpmbmdQUDRsejdIOEhkR2JDWkd3ampuRVJaUVN2WnVqSEhwM2NVcHg2MXdzdF9jWUs3QlF1SkFVUnZVUUxramgyYUxJNFhrYlhwdm5DMGtQOS1ZSG9ia1I5LXJRVW9kY3JXQzhTdVZuc3RaVVo3bGNjQzJKdWp6SzhkTGRfMUs3b0sxcWN5VHRqUHdtUmlPMUxJRGVPMERDSGpqVDZSVVhYSUk0c1Y5LTZKWjFQSFFXN05xT0FQNmVGWFpWeVA3S0JyblNkTXN3cjZMMFZmRVowU21vVmoxQjhvZlZjeHh0NWpfd0M3NnAyeXFuNWU3R3UzdERjanVBckhWT2dnLTdsRHR1Nmw0Zk5OUFA0SmJxcVlFdHgyNzBzTnVHY0g0aDFQa1VUX3ZEcUtmQ0MtbTVSbXZDNHRtb3h1T01vVnhVYW10WTV3LVFDeWNiR2NVWmxyVlZHZXlDSjJNZW5GcndDWEJEOXFUdjFpZENDTUZhZzdyT1h5Q2JRUGNjdUJUQUhNWmhRUEJvSWUtT0c5Sm1vald3bWRBNEt3ZUx1dTh3azJpV21CTDVTRFVnRm9NU2ROQ0VUR0VLWTBmd05zR0lW?oc=5",
-    "source": "IDNFinancials",
-    "source_url": "https://www.idnfinancials.com",
-    "published": "Sat, 28 Nov 2026 23:00:00 GMT"
-   },
-   {
     "title": "Трамп обвинил правительство США в публикации “фальшивых” экономических данных перед промежуточными выборами",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdWttMUs0cG0yQ1YwVmRRVkdSdHRzblJILXNGcVpxZjBXNTNkTlZYQzQxaFBZQlJkVGpPMGhhQVI5X1F6dm0tUTMyelBkLVlyZ1pFU09fUlp0VWpEM1hjblZ4Tl8ydG5KZVJDQ1dtbnRmY0lSV1Y5Zi10a1FHdUczQUhqWmpBWjgxSFhWLTNJWmxoNGVycElDc1RXRmpJXy1xQklsY1dhVGJNdHJCRDBnRWZYX2U1Vm5lOU1icnAxMWw1MnlkZ1hiTmtEaFhBVS1t?oc=5",
     "source": "Дзеркало тижня",
     "source_url": "https://zn.ua",
     "published": "Fri, 27 Nov 2026 10:01:00 GMT"
+   },
+   {
+    "title": "Ни с ним, ни без него – выдохлась ли магия «трампизма»?",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEpiM2ZzTU56a3VtZmVSUEFybC1SVVROaTV2dVo0QUNiMmVCd19Hc3RiYVhlUkhDUTlOT3hIQl9IdXQ0TEFvZTU4TGx0dnBSYldDQ01hQ0xvQm00TC01b0ZVM0ZkRGdMTEowcy1sNElKX1ZXdW0yblZzNlRZWHZFOTJlNXFucWlwMEZvLXBsZHZxdFR1alE?oc=5",
+    "source": "LRT",
+    "source_url": "https://www.lrt.lt",
+    "published": "Tue, 24 Nov 2026 05:32:00 GMT"
    }
   ],
   "Ethiopia": [
@@ -648,6 +648,20 @@
     "published": "Fri, 27 Nov 2026 08:00:00 GMT"
    },
    {
+    "title": "米民主党が下院で259議席獲得 1992年上回る大勝、残り3議席",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GRXpEUkxoUFF0Um9ENWtzcHdPSGdKRHJYNjlnSTBKdDhqaHU1dE1uUWFuUVdIM0ZhbjZHc0UxaGRpYjU3ZjRHNWZHaWhpQ1JQNWtEbm1XSDZWUElHemFfRWlGLUlScU9pbE9tbw?oc=5",
+    "source": "日本経済新聞",
+    "source_url": "https://www.nikkei.com",
+    "published": "Wed, 25 Nov 2026 04:40:27 GMT"
+   },
+   {
+    "title": "米民主党が下院で２５９議席獲得、１９９２年を上回る大勝で「今世紀最大の多数派となるだろう」",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiaHJIQmFHVEZ3M1RUbGEwTUpBN05rallGVWJPaUY1MDhrazV6bkEwU2w2dHI3QU9URWxWOXNDeG45b0JqLUdOYld3TGJwd1dfbndIamdDczl4QXBrU2ZhazZR?oc=5",
+    "source": "読売新聞",
+    "source_url": "https://www.yomiuri.co.jp",
+    "published": "Wed, 25 Nov 2026 02:24:00 GMT"
+   },
+   {
     "title": "〈社説〉米中間選挙を終えて 「トランプ後」を見据えて",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhMXZRcHBNQ2dhcXRWbGpab0FJZlI2MTh1OVlocTFPSy1IYjRRTFNvWm92eV9HcU4taGFvSGpVMEk4cjJDTnpCOEdfVWppczQ2UzMw?oc=5",
     "source": "東京新聞",
@@ -681,20 +695,6 @@
     "source": "Mayer Brown",
     "source_url": "https://www.mayerbrown.com",
     "published": "Wed, 25 Nov 2026 08:00:00 GMT"
-   },
-   {
-    "title": "中間選挙を米テレビはどう伝えたか 地上波の視聴者数持ち直す 報道への信頼と独立性に課題も",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFSk1nOHhGcDRFSW1VVlJIcXpJVU9oQzdzbHVxeV92S3lseG9ZNGFONE5XdnY0blVGMjRJZkR2Sm5iVTQwSUx2T2V6UUx2UUFCVFFtLQ?oc=5",
-    "source": "民放online",
-    "source_url": "https://minpo.online",
-    "published": "Tue, 24 Nov 2026 01:00:00 GMT"
-   },
-   {
-    "title": "焦点：トランプ氏、中間選挙敗北でも関税強化 権力行使の手段に",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qZkFxNjg4bElfbDJyTTRNSTRxTTNYenBCTEF2b1NTRmJKa1lNV05mRlJmY2JrWVgxc3VuTWd1dHE5WEtNYjVmTVZtMDVJbmF3ckFBZ0lRV29SV2FoOWw1aE5iN0hoMy1OQm1BVnN4ejVhNmV5d2pOX2ozblA4dw?oc=5",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "Thu, 26 Nov 2026 01:40:55 GMT"
    }
   ],
   "United Kingdom": [
@@ -713,11 +713,25 @@
     "published": "Thu, 26 Nov 2026 00:00:00 GMT"
    },
    {
-    "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVdXdlZuQVpCZWc1LV9iWkZaSm9RWlVsZFFBNVIwdmV6UksxZmlQTEpXUVlVXy14TUNGWURxdmZHZVR2V1BfZG1GRXVjT3hDek0zazlad0VXWGtBc0dDRE5LS2pkeFlpaThKaG5qU0ZkZ2dkaldsMmN1SWRDZnJLSTdyYWdjWHJrZXFuWg?oc=5",
+    "title": "Visualized: how Democrats swept downballot races and tipped the balance of power in the US",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5",
     "source": "The Guardian",
     "source_url": "https://www.theguardian.com",
-    "published": "Fri, 27 Nov 2026 18:19:00 GMT"
+    "published": "Wed, 25 Nov 2026 14:23:00 GMT"
+   },
+   {
+    "title": "Comment and analysis: US presidency - major midterms swing gives mandate for wide-ranging investigations",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFNoVE1Sb3owZEpiRlU5UGo1Q0VtOU5BVndqMnN1MW0tYmxfVkt6RmNfaE1ZMnVVWlpoNlBxT1hWdEhlek9FZmJsajctaTNmU242eGxUQ1owZUhMdmhFczZXby1Jc2RSTHJkSHJrN25wQ29hOEZrcnJWeXdQN1U4Y1RfZkFQXzJwcEdrVlAwSnBNUkIwN1UyZGpIbFlFMTRXTzlYMHZB?oc=5",
+    "source": "International Bar Association | IBA",
+    "source_url": "https://www.ibanet.org",
+    "published": "Tue, 24 Nov 2026 17:20:14 GMT"
+   },
+   {
+    "title": "Backlash against data centers helped Democrats win the midterms",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnUtVUVYb0lnd1dMQVF3X1hoNnZXSHJnd3puNWxwRmF3bWM2LVNHcnY5MndsNm5zVmJWNkVJVHdiUXRCbUVMN1FZNUhETWVVQktORUxIYzJBQk5aZVU2S01iTk9mS0oxU3hxbGNWLWs1Z21WcF9xTGZ3TFJMWXNrOFlMWTJWbWxkZnlleUZuektYZ1FremlOTVU4RWxwVEU?oc=5",
+    "source": "The Conversation",
+    "source_url": "https://theconversation.com",
+    "published": "Tue, 24 Nov 2026 13:11:51 GMT"
    },
    {
     "title": "US midterms 2026: live results",
@@ -727,32 +741,18 @@
     "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    },
    {
-    "title": "U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5",
-    "source": "Britannica",
-    "source_url": "https://www.britannica.com",
-    "published": "Sat, 28 Nov 2026 08:00:00 GMT"
+    "title": "US midterms could mark turning point for responsible investing in 2027",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0ZDQXdZNUJaTnp2eWlDaVI0Vkk1alFHQzI0OVJsNVpiTUlYcmZMZE5fU0JvU0ZFR2FOblVudzNvU0tuODFjSUpuUUo4VnQwQzIwVDdQNHRZVF8zNW02TmVYRlB4RXYta25tc2ljV093YW5UeXhBVkxBemM4SEQ5endhb0hBUGVCYTEzVi1iUnRadTBTQlJaNXE2cWlnRzZqQ2RJOVJaa21UVjBw?oc=5",
+    "source": "PA Future",
+    "source_url": "https://future.portfolio-adviser.com",
+    "published": "Wed, 25 Nov 2026 10:20:49 GMT"
    },
    {
-    "title": "Results for Women Congressional and Statewide Executive Candidates in Election 2026",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5",
-    "source": "CAWP",
-    "source_url": "https://cawp.rutgers.edu",
-    "published": "Tue, 24 Nov 2026 16:30:00 GMT"
-   },
-   {
-    "title": "Culture campaigners strike back after US midterm results rekindle optimism",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMU1TVUFvaFpOQWtJVmdfSTY0Z1RCNmFZdTY5N2RURlcxdE9OY0FoX0Mzdk9TazRDSVZWVEFSV2hVcHgxYkpnQnNIQUtub0V4OUgxdVFHX2RSRE8tbFE0R1dtMVpoZk1ST0hkeE9OTGhrOGFYSHUwQUljU0VBVGQyelI5d19vYVpDNEttQS0wQ2FoRzhEb0E5WnZhU2dMZUg2YmJfejN1QWFRTnl3QUt6NE9QZGxTZw?oc=5",
-    "source": "The Art Newspaper",
-    "source_url": "https://www.theartnewspaper.com",
-    "published": "Mon, 30 Nov 2026 18:46:14 GMT"
-   },
-   {
-    "title": "America’s common-sense revolution",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUsybW5vTU81VjUxbUdhV0Z1LUJRcHhCNnhSUUlMcVpzOFQ1dmpRX0pBX3BqTjFYX0dhc3o3VkxyajNNckZGNXVEdkRfOE1SdV9nM04yNmRWc1luM0gwa19lU0pudUl6NUZZZ2k3dXFXTGE4ZmRQU0VJdDRpTk84c1NQWEJ3a3Myd29mSmV1U2F3MXVXRGliMkFSQV9JdHFjMEp3?oc=5",
-    "source": "New Statesman",
-    "source_url": "https://www.newstatesman.com",
-    "published": "Sun, 29 Nov 2026 07:05:39 GMT"
+    "title": "Trump calls GDP data released before midterms ‘fake’, demands investigation",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG9WZ3JnSnNKWUdVVU1CZXE5aFFtQW05WE9BTjBDem5Ed1VNYmdhRkFQT011R2FPOG5PVWZaeVFSN2dfY3o2WlEzd0xmcjFQUV9TUXJ6YXNZcnVqUDdzNXJOb0tkM2poVVpMaEZ6NzNWT0ZkNWlRclJUSTRVeG5lRGZkLXF1dnF5MFZtVFo0M3k4THlQcTdULUd3NkhfUklZVWpxeVZYNVFDd1YxaE9MbG4tXzg2XzdyVUo0NTdB0gG-AUFVX3lxTE0wb1ZncmdKc0pZR1VVTUJlcTloUW1BbTlYT0FOMEN6bkR3VU1iZ2FGQVBPTXVHYU84bk9VZlp5UVI3Z19jejZaUTN3TGZyMVBRX1NRcnphc1lydWpQN3M1ck5vS2QzamhVWkxoRno3M1ZPRmQ1aVFyUlRJNFV4bmVEZmQtcXV2cXkwVm1UWjQzeThMeVBxN1QtR3c2SF9SSVlVanF5Vlg1UUN3VjFoT0xsbi1fODZfN3JVSjQ1N0E?oc=5",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com",
+    "published": "Thu, 26 Nov 2026 18:28:25 GMT"
    }
   ],
   "France": [
@@ -776,6 +776,13 @@
     "source": "Le Monde.fr",
     "source_url": "https://www.lemonde.fr",
     "published": "Tue, 24 Nov 2026 15:30:09 GMT"
+   },
+   {
+    "title": "Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5",
+    "source": "The Conversation",
+    "source_url": "https://theconversation.com",
+    "published": "Mon, 30 Nov 2026 20:57:09 GMT"
    },
    {
     "title": "À quel point la vague démocrate est-elle historique? La réponse en 8 graphiques",
@@ -804,13 +811,6 @@
     "source": "Le Taurillon",
     "source_url": "https://www.taurillon.org",
     "published": "Wed, 25 Nov 2026 17:03:23 GMT"
-   },
-   {
-    "title": "Trump après la déroute. La chronique de Douglas Kennedy",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmxTa01pNHQyWkVicUpOMzVPcXM3QnhIZVZ4Vm90emVPc005SDRtMmdISXRMeFpydUdIU25ueUY2OERuMXRvZXMtcjlBa0pEQ3lLbEtrVnRxYjJzMEZVcEhTaFEyazQ0TGdQd3J3UkwtNEEtSWpxVmlfeGc4V2FFS0RnWTV5ZHVCWjFWbWZWbDBXbm84Ukxucmh5cDh4X0NyOWQ5anpZR1FYaldReEV4N3NjMV90MEUwR1BCam5VWXZHUThpNHlXYTZ6dw?oc=5",
-    "source": "La Tribune",
-    "source_url": "https://www.latribune.fr",
-    "published": "Mon, 30 Nov 2026 17:00:16 GMT"
    }
   ],
   "Italy": [
@@ -857,18 +857,18 @@
     "published": "Mon, 30 Nov 2026 06:57:25 GMT"
    },
    {
+    "title": "USA 2028, chi prenderà il posto di Trump? Ecco le ipotesi del New York Times",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3lWb1lZdUxWVlpRa3JNRUkxcnNNSk1RWVowRk5ubHpMa3g4QThyWFdsMkU3NHp3OWk3aHNPNE9RMDdxS2cwd2hZUDZHTmZwNVpEMU9EZE5iZEJkMzBLWWJOUi02VU84bjl5ZjM1ejF1VmNBdnNud2VFcmliNTNTZ0EwenJBY1h1MGFPTHdvcllGc2lqdUR0MDRnS3V4WmdJdW5GaVY3WVdEMmZCWlJWbA?oc=5",
+    "source": "Corriere del Ticino",
+    "source_url": "https://www.cdt.ch",
+    "published": "Sat, 28 Nov 2026 22:33:00 GMT"
+   },
+   {
     "title": "Trump: dati sul pil Usa falsificati prima del voto di midterm. E chiede un’indagine",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQXpheE8yd0hCNFhMVXpmajJMRmRQNGQ0MGhFOHVWeGVoYVJIcUd3UVBhcjIyb2J0am4ydE03d2ZaUnFfV3VrZ0ZsMUNVSUpxcG9sXzBqNXZwbHpmOGtzdzBQamtqUWZld1RKWjN3YjNkbGR3RmMzSS1odnJBQ3B3UUZrenRONG5zOXF5NVFnMTRiUF9zanNFRjR3aEtucDRKRnRKS3JrTGk1RjJQUmZFRnFyTFYtWE15QmJNQWkyXzYwZEJTbkN5QUN4eG16Zw?oc=5",
     "source": "Milano Finanza",
     "source_url": "https://www.milanofinanza.it",
     "published": "Thu, 26 Nov 2026 16:26:00 GMT"
-   },
-   {
-    "title": "Messico, un migliaio di migranti verso il confine con gli Usa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHFfd2ROcG9GMWVDZC1WYzM5U2M1cUQ5ZFVyS3RKaldGcS1rLXI2cmtTRl9DbnNBYmxNNFlSMGNCZ3o3M0lvdEpwNHVySlFwZHdtWFNKemtRYnVnc0paRFhxd3lDVTVzVnNBbHItcno2ZUIyYThZUUptOENHbWV2OVJ0Wk14cUJGNXlGX2QxNkdhYXMzOWt0UnljMm5OSG8?oc=5",
-    "source": "Il Sole 24 ORE",
-    "source_url": "https://stream24.ilsole24ore.com",
-    "published": "Tue, 24 Nov 2026 10:14:47 GMT"
    }
   ],
   "Canada": [
@@ -880,11 +880,11 @@
     "published": "Tue, 24 Nov 2026 19:15:40 GMT"
    },
    {
-    "title": "US midterms 2026: live results",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
-    "source": "The Economist",
-    "source_url": "https://www.economist.com",
-    "published": "Sun, 29 Nov 2026 21:51:00 GMT"
+    "title": "Comment and analysis: US presidency - major midterms swing gives mandate for wide-ranging investigations",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFNoVE1Sb3owZEpiRlU5UGo1Q0VtOU5BVndqMnN1MW0tYmxfVkt6RmNfaE1ZMnVVWlpoNlBxT1hWdEhlek9FZmJsajctaTNmU242eGxUQ1owZUhMdmhFczZXby1Jc2RSTHJkSHJrN25wQ29hOEZrcnJWeXdQN1U4Y1RfZkFQXzJwcEdrVlAwSnBNUkIwN1UyZGpIbFlFMTRXTzlYMHZB?oc=5",
+    "source": "International Bar Association | IBA",
+    "source_url": "https://www.ibanet.org",
+    "published": "Tue, 24 Nov 2026 17:20:14 GMT"
    },
    {
     "title": "Visualized: how Democrats swept downballot races and tipped the balance of power in the US",
@@ -892,6 +892,13 @@
     "source": "The Guardian",
     "source_url": "https://www.theguardian.com",
     "published": "Wed, 25 Nov 2026 14:23:00 GMT"
+   },
+   {
+    "title": "US midterms 2026: live results",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
+    "source": "The Economist",
+    "source_url": "https://www.economist.com",
+    "published": "Sun, 29 Nov 2026 21:51:00 GMT"
    },
    {
     "title": "Geopolitics, AI boom impacting institutional investors in wake of U.S. midterm elections: experts",
@@ -908,25 +915,18 @@
     "published": "Fri, 27 Nov 2026 21:39:38 GMT"
    },
    {
+    "title": "Backlash against data centers helped Democrats win the midterms",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnUtVUVYb0lnd1dMQVF3X1hoNnZXSHJnd3puNWxwRmF3bWM2LVNHcnY5MndsNm5zVmJWNkVJVHdiUXRCbUVMN1FZNUhETWVVQktORUxIYzJBQk5aZVU2S01iTk9mS0oxU3hxbGNWLWs1Z21WcF9xTGZ3TFJMWXNrOFlMWTJWbWxkZnlleUZuektYZ1FremlOTVU4RWxwVEU?oc=5",
+    "source": "The Conversation",
+    "source_url": "https://theconversation.com",
+    "published": "Tue, 24 Nov 2026 13:11:51 GMT"
+   },
+   {
     "title": "US midterm elections 2026: Our final call",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5",
     "source": "Focaldata",
     "source_url": "https://www.focaldata.com",
     "published": "Thu, 26 Nov 2026 00:00:00 GMT"
-   },
-   {
-    "title": "U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5",
-    "source": "Britannica",
-    "source_url": "https://www.britannica.com",
-    "published": "Sat, 28 Nov 2026 08:00:00 GMT"
-   },
-   {
-    "title": "U.S. Satisfaction Drops to 18% as Republicans' Mood Sours",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWURkZC1nRE1iWWt2cjMwblRmUmdia0NFTHprNFRsd3hPcXN0ZkNUdWp4WlhjMm9rTUJPbkFVYmFwRDAzTVNqNk90OUp3VUY4QjFmYVE4WkhZM0ZlTUJuekRyWkxiazFmUktxRlZNM0FSZmFlczI2UGVORTVoRkxKUGlWYUMzeExlSVE?oc=5",
-    "source": "Gallup News",
-    "source_url": "https://news.gallup.com",
-    "published": "Mon, 30 Nov 2026 09:18:28 GMT"
    }
   ]
  },
@@ -942,6 +942,13 @@
      "published": "Sat, 28 Nov 2026 05:51:07 GMT"
     },
     {
+     "title": "Setting the Story Straight: Party Turnout and Voters of Color",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOGNselBGUUZZNjE1cVByM3BNX2tGV0RGemt1OGtRYUlKaU9xT25zSmhYQUtHRXQ5SWhkSk9icGg3QUllU2ZuOFZHU0ROTzRGZHlvazkwSXB4NldQRnFyR3E2RFJPMTVJdDQxMmlYd0pLbkJV?oc=5",
+     "source": "AAPI Data",
+     "source_url": "https://aapidata.com",
+     "published": "Tue, 24 Nov 2026 22:00:43 GMT"
+    },
+    {
      "title": "Results for Women Congressional and Statewide Executive Candidates in Election 2026",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5",
      "source": "CAWP",
@@ -949,52 +956,52 @@
      "published": "Tue, 24 Nov 2026 16:30:00 GMT"
     },
     {
-     "title": "Voter turnout surged in many states in the midterms, but not in Arkansas",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDB1Rml5X0ZUdy11blozWU1ncUJkSWxhbWVIRXBVN0VDdHZUdHJfX2lDYlcyeXBTbE12N3daLXQ5VUtUWGNYcThJeE1MeThmckhqakRFUllLeEtKejJMNVhXN1pmbDNqS25GLW0tMUgyYlIzUi16dmc5b0pMdDc2UmoydmNTR2pucHBzY19ON29kdGZVZC1nbmRzN0p0YklHTkJ1Tkp6ZEdVRGNlV3FHdUhn?oc=5",
-     "source": "Arkansas Advocate",
-     "source_url": "https://arkansasadvocate.com",
-     "published": "Fri, 27 Nov 2026 11:09:14 GMT"
+     "title": "Visualized: how Democrats swept downballot races and tipped the balance of power in the US",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5",
+     "source": "The Guardian",
+     "source_url": "https://www.theguardian.com",
+     "published": "Wed, 25 Nov 2026 14:23:00 GMT"
     },
     {
-     "title": "2026 Texas Midterm Election Results",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
-     "source": "AP News",
-     "source_url": "https://apnews.com",
-     "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+     "title": "New Post-Midterm Survey Finds Credit Card Interest Rates Barely Register Among Voters’ Priorities for 2027",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNWpBV0FfbTFhQ0drUk9yMDhldEhLVDdfWk1Yb05maTdTdU05YlhERzFUajJOSld2NkZVUlNWZ0FieVdtYW1PeUF5OWtXZHhGdmF3dkhJY292ODBRVjRaNkwwU3JPMkxDZ2phMGN5d0E2NEEzXzZoeW00OFUwN0t4OFRIU3N3Q09wR1JEQ0JnZnlMd0lQUVJkZ1VIbUNESkRUdjgzQjNiOTdkamZOcHBTa2VMY1NDUWg1SkxZWXVaQXc1Tl83M0RaSU1peXVpdk1RaW5Ib3lEa0h1VEdwYzl2VFRB?oc=5",
+     "source": "consumerbankers.com",
+     "source_url": "https://consumerbankers.com",
+     "published": "Tue, 24 Nov 2026 14:31:47 GMT"
     },
     {
-     "title": "WATCH: 2026 Election Results and Speeches",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMnZ6NEswbVVLQm1hYXQ0MnFkdUZNMkJlbGtxak0wUFFWS2ZUQlRfamZvVUZXVktHWVVRekRfUVZwQThLVU5zV2x2STlhUQ?oc=5",
-     "source": "C-SPAN",
-     "source_url": "https://www.c-span.org",
-     "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+     "title": "More people searched for news during the midterms, survey finds",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHhxYnAybjktQTNDZV9XSHVudExHVWk0NjEtQ1RYdnhHdk52WWZEakQtNWM3bTNKenZvWGpmVlMzWTJvQVFSTUxmVTM4QUhLQmxIQ01vS09LR2ExemdqOUVhdG11ckxHTGxka05meXFyQWlYdF82MDdNRzc5R01QWDhJNlo2NW1ENnBOX3RRdXFKRjg4N3JnLTZOVDdHYUR1cThBQ2plLUV1LVk?oc=5",
+     "source": "NPR",
+     "source_url": "https://www.npr.org",
+     "published": "Thu, 26 Nov 2026 09:44:05 GMT"
     },
     {
-     "title": "US midterm elections 2026: Our final call",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5",
-     "source": "Focaldata",
-     "source_url": "https://www.focaldata.com",
-     "published": "Thu, 26 Nov 2026 00:00:00 GMT"
+     "title": "Local Choices, National Stakes: Taiwan’s 2026 “Nine-in-One” Elections | Data Dive Issue No. 36",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeVZseFhFeFFuM3VWb1l0MWZ3XzIwRFRGM2Z3ekIxNjQtWWdacGEyalVTSXgtTnNGOGRPTFRJQmFSbVZUQ2ZpajkzdldQSzNRVkdHTFR0a1VfeURqemo0b001aGJWSDlpbEtvTjlsdy13cXVaZkxIMjQ1dk8wcWdWYjlUeGpkWVJkSnBPTGNnY3RyRkoxZGhCcjZMLXlveEFGY1VURTlfYVRjQQ?oc=5",
+     "source": "Asian Network for Free Elections",
+     "source_url": "https://anfrel.org",
+     "published": "Sat, 28 Nov 2026 02:27:41 GMT"
     },
     {
-     "title": "Analysis: New and infrequent voters helped El Paso Democrats widen 2026 victory margins",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa3p2d0FDTGlfMlZMSXdfaTcwZFhEWVhvV0RET21IaHc5OHl3XzE4N0pTOXRhaG5vM3VpcUt6SXd4YXpjbHBCVFkxTXZuMzhRVVpKekxsZVBtdzAteUxydERNY3BOSHlCMlJWWV9taEplZFhqSzkyUzJSSFNhQ2o4WkdhaXFueTNES044YnlPY2cxTlNBSEdfZGFodTJiQi1OTFFrN3JnUWtkaGRWYjVjVHV5QkxIQVpnVUhBVlJFT2xjVHRfMHV2dEh6dw?oc=5",
-     "source": "El Paso Matters",
-     "source_url": "https://elpasomatters.org",
-     "published": "Sun, 29 Nov 2026 14:00:00 GMT"
-    },
-    {
-     "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1h6S2owdkRyNUYtZjlkb2xrSTdIeGVhMUZQQWM3NFpCa2JvZE1VQ1JGUjVWSWFYNk5ZZmVURV9meERmNGdJNFJvNTB6ZzhtNU9jOHhvME1fS3ZHU1lCeXpBa3NpUndiZm5HVWhMOW9vRzZrNER1NUFlSTd6Ymo1YzduVU5ONlJRTk10Smt5eTZyR1U?oc=5",
-     "source": "The New York Times",
-     "source_url": "https://www.nytimes.com",
-     "published": "Fri, 27 Nov 2026 15:47:49 GMT"
+     "title": "Comment and analysis: US presidency - major midterms swing gives mandate for wide-ranging investigations",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFNoVE1Sb3owZEpiRlU5UGo1Q0VtOU5BVndqMnN1MW0tYmxfVkt6RmNfaE1ZMnVVWlpoNlBxT1hWdEhlek9FZmJsajctaTNmU242eGxUQ1owZUhMdmhFczZXby1Jc2RSTHJkSHJrN25wQ29hOEZrcnJWeXdQN1U4Y1RfZkFQXzJwcEdrVlAwSnBNUkIwN1UyZGpIbFlFMTRXTzlYMHZB?oc=5",
+     "source": "International Bar Association | IBA",
+     "source_url": "https://www.ibanet.org",
+     "published": "Tue, 24 Nov 2026 17:20:14 GMT"
     }
    ]
   },
   "polls": {
    "label": "Polls and forecasts",
    "items": [
+    {
+     "title": "2026 U.S. Senate Election Results",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+     "source": "AP News",
+     "source_url": "https://apnews.com",
+     "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
     {
      "title": "2026 Texas Midterm Election Results",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
@@ -1012,13 +1019,6 @@
     {
      "title": "2026 Midterm Election Results: Senate, House and Governor Races",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
-     "source": "AP News",
-     "source_url": "https://apnews.com",
-     "published": "Fri, 27 Nov 2026 08:00:00 GMT"
-    },
-    {
-     "title": "2026 Virginia Midterm Election Results",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5",
      "source": "AP News",
      "source_url": "https://apnews.com",
      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
@@ -1071,18 +1071,25 @@
      "published": "Thu, 26 Nov 2026 00:15:38 GMT"
     },
     {
-     "title": "Issues and agenda of the new US Congress",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2syX0ZSU2hrUVlsRWNjTEFERHV1bWRHNG9LQktVek5QamlXREYzdFRSYjJfemdXMm9zaGVpU1FNRmROVlRKR3JwVUFpWFRzS0FiYWtqZkRibmVFbDhsdHNuM0RrcTZHdWpLQUZHcGR0Uk02RHdfTzR1Z3QwMVFxT2VRSEMtYmFMNERHa3RlVzgxTEVTMnRBYlBB?oc=5",
-     "source": "Mayer Brown",
-     "source_url": "https://www.mayerbrown.com",
-     "published": "Wed, 25 Nov 2026 08:00:00 GMT"
-    },
-    {
      "title": "This Week in Immigration: November 27, 2026",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5",
      "source": "Boundless Immigration",
      "source_url": "https://www.boundless.com",
      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+     "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+     "source": "NBC News",
+     "source_url": "https://www.nbcnews.com",
+     "published": "Sat, 28 Nov 2026 05:51:07 GMT"
+    },
+    {
+     "title": "Issues and agenda of the new US Congress",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2syX0ZSU2hrUVlsRWNjTEFERHV1bWRHNG9LQktVek5QamlXREYzdFRSYjJfemdXMm9zaGVpU1FNRmROVlRKR3JwVUFpWFRzS0FiYWtqZkRibmVFbDhsdHNuM0RrcTZHdWpLQUZHcGR0Uk02RHdfTzR1Z3QwMVFxT2VRSEMtYmFMNERHa3RlVzgxTEVTMnRBYlBB?oc=5",
+     "source": "Mayer Brown",
+     "source_url": "https://www.mayerbrown.com",
+     "published": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
      "title": "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio",
@@ -1097,13 +1104,6 @@
      "source": "CNN",
      "source_url": "https://www.cnn.com",
      "published": "Sat, 28 Nov 2026 10:00:15 GMT"
-    },
-    {
-     "title": "The midterms haven’t changed the Supreme Court",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWJoWWhpYUk0VFpld0plQ0pneHpHdUVHX0VLR3hTZHVBTHVkdFhvclJJeDV6N2kzbldJdnJuYzlKWS1USEVZeGFrSk84VGNNcUVKOHRBZG5MdFR5YUVfWU92bnRGYThjRFQxWUdPOU1kZXlSRU00Zm8wNXBERHNNalo1MVFZVS02cVd1UmpRZko?oc=5",
-     "source": "The Washington Post",
-     "source_url": "https://www.washingtonpost.com",
-     "published": "Thu, 26 Nov 2026 03:17:12 GMT"
     },
     {
      "title": "Colom presses for tech jobs to go to Americans",
@@ -1259,7 +1259,7 @@
     "published": "Tue, 24 Nov 2026 22:30:00 GMT"
    },
    {
-    "title": "ABS-CBN News. . Taiwan's voters were choosing mayors and county chiefs on Saturday (November 28) in an election that will gauge party support ahead of the island's 2028 presidential vote, with China paying close attention despite not figuring as a major c",
+    "title": "ABS-CBN News. . Taiwan's voters were choosing mayors and county chiefs on Saturday (November 28) in an election that will gauge party support ahead of the island's 2028 presidential vote, with China paying close attention despite not figuring as a major campaign issue.\n\n #ABSCBNNews",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEZXRnBWNmhLaEV5SlVnekZRZnV6VmdSdy1QaU1TTU9ybHBRM0hlSURnTkxOZXk2R1RxN2VycWt0aVI0VjhCSHc4V1FERmNFUjNMeVdTcThhdWgxdG9sdW1ORGpCdnE1aVlKSVc1cFFEaDlKcXBvMVNneG5rV2d5R1RNUEQ5ek4tTHBuWU9ZNjZNb213S0htZS1zYldmT3FFWjJ4R0UyN2ltaXZLR2NiRHZoQVh0czlXWEJJWHM3VUtvS1ppajg0dWplSTNVMGR3NE1GblRnY3E?oc=5",
     "source": "Facebook",
     "source_url": "https://www.facebook.com",
@@ -1370,32 +1370,11 @@
     "published": "Sat, 28 Nov 2026 10:00:00 GMT"
    },
    {
-    "title": "2026 Election Center",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5",
-    "source": "MS NOW",
-    "source_url": "https://www.ms.now",
-    "published": "Sat, 28 Nov 2026 03:01:00 GMT"
-   },
-   {
-    "title": "Backlash against data centers helped Democrats win the midterms",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnUtVUVYb0lnd1dMQVF3X1hoNnZXSHJnd3puNWxwRmF3bWM2LVNHcnY5MndsNm5zVmJWNkVJVHdiUXRCbUVMN1FZNUhETWVVQktORUxIYzJBQk5aZVU2S01iTk9mS0oxU3hxbGNWLWs1Z21WcF9xTGZ3TFJMWXNrOFlMWTJWbWxkZnlleUZuektYZ1FremlOTVU4RWxwVEU?oc=5",
-    "source": "The Conversation",
-    "source_url": "https://theconversation.com",
-    "published": "Tue, 24 Nov 2026 13:11:51 GMT"
-   },
-   {
     "title": "Democrats have now flipped 48 House seats. Here are all the districts that changed control in the midterms.",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
     "source": "CBS News",
     "source_url": "https://www.cbsnews.com",
     "published": "Tue, 24 Nov 2026 20:18:42 GMT"
-   },
-   {
-    "title": "Democrat Flips Tennessee House Seat in One of Biggest 2026 Upsets",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdk5hNXRwQktrZW91VW5WOFpSMHFjWlJTTVpUUVotaVlYTTVzbFp1dy1reUkzODl1d0c2NVZBa1NVSl9hMmdWZnVucGJHMUJfZVNQRDhxOE5NeENUaDM3YUtYYjVXOVRrcnlWSHEteTl5ZzRULXl6X2NENkUwZ1NXalk2MGZUQS1aZHRQRlZKa1VjWTNqQTgtNnRWdjM1SVJY?oc=5",
-    "source": "The New York Times",
-    "source_url": "https://www.nytimes.com",
-    "published": "Tue, 24 Nov 2026 17:15:51 GMT"
    },
    {
     "title": "Midterm Elections 2026: Congress Polls, Charts and More",
@@ -1405,11 +1384,18 @@
     "published": "Sat, 28 Nov 2026 05:51:07 GMT"
    },
    {
-    "title": "Final 2026 midterm election results: Democrats flip another seat to expand their historic House majority. What they can and can't do next.",
-    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPNkZwRUg3ZmJNa0VZbEVlT0JZZDJXYU9ScmpjZTJTaThaVTlvV3RwR2NHaUNLbFRtdGw3UjVLLU1qVjZ5Z2JPYjBfeG8yT1dHcC1hMWUxNm1nTUswdWZRcEJQeTRES2xBdGRvZjU4ci1EbFFjbmxDRTdrMVZxR1V1X3VzZGdwNTVZN2UtS2NoNmVNRnh6QXdBME1YbDhuNjBFVUZNcFhobzUtcHduWHR1VW54ZjZvdlZmLUZEWDFJQm1IaWRWbXdwTGxZTmRCa19nSXpYTWxjdkRuLWwzVDFBS1pJT3FlVHRjUlZRdXJDYVlrSkhENWFjYV9VcDAxY2ZhU0d3WGlJSWh3MURzbTJyS3ItLVptRVlzdXhHd2R6QWNHLU9XNVc5WWVlVGdBMFU5XzBlcjBKc0tidw?oc=5",
-    "source": "Yahoo",
-    "source_url": "https://www.yahoo.com",
-    "published": "Wed, 25 Nov 2026 17:14:00 GMT"
+    "title": "2026 Midterm Election Results: Senate, House and Governor Races",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+   },
+   {
+    "title": "Corruption powered their blue wave. Can Democrats now prove they can fix it?",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmNvdnhfV0ZtUlZuX0NScDdiV29CS3F4QV9fYkc4ZEdXbVJwYVdGLVJHY21ZZXF0cm9pTFMybXN1bng1a2NLMk5OUVl5cHdXeXVlZTJHYm50VW41dk5nX215bEdwNDE3ejd6aEJEcHc2eFlTRTdIR1hoUU9EWmFxd2pn?oc=5",
+    "source": "MS NOW",
+    "source_url": "https://www.ms.now",
+    "published": "Sat, 28 Nov 2026 10:00:00 GMT"
    }
   ],
   "party_R": [
@@ -1939,11 +1925,11 @@
     "published": "Wed, 25 Nov 2026 21:53:18 GMT"
    },
    {
-    "title": "Troy Jackson backs Sen. Chris Van Hollen for Senate majority leader",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVElnSnBlMFdXVnBORWFlTml2T0J2ZGMtSzllV2w0ZzRwYmstYVpYNW1KOXVHNlBYb2VocTVWS05Xak43Y1VNcThJX1BpUG5GSlo5NHF1NndEdkthVUowVmZmcW5sN3I3ZXJiZDQ0ZlJ5ckhVcEk3d0oyRkhZN2Y5LS1tbGNLMnk2akVIS2J5NGNXaHBSNnZ4Sk9R0gGuAUFVX3lxTFB3Ymk2S3ZDT2V5amltNC1VY3Y0M1dPb2lhWncxYVhEbXRfeHhJbE55cVZha2JOeUNiS0ZBTC1GMGlxNGxNRHlnaGhSeFVZY2NwRzVlSHNRZm13WlVwQ2M0b29ySlpvLVowZXdlTV82TXFESjdXazdpdmxNSFFHeTZMYXZ2anBxTjcxeTg2cmN3WXlRdXNsRVFjRktVbEhPSW9FM0xkR1BmMTFsWDZSQQ?oc=5",
-    "source": "WABI",
-    "source_url": "https://www.wabi.tv",
-    "published": "Wed, 25 Nov 2026 21:57:00 GMT"
+    "title": "Maine’s Troy Jackson announces he’s supporting Chris Van Hollen for Senate majority leader",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2VjSGRrWjF2Z2tmVkxIaVdORmh3dVVFS2kxMzVpOHBxQmVCakx2MkFVWDZqRF8yM3lxZlRTN0J2YzlwVExQMkoxVnNRREtfd0NWRjZ1OExZSVo2ZXRNZlR0ejk2eHRvQ3dFeThvWFNiZlBYbFg4a3FUT2lMMEVfQ09n?oc=5",
+    "source": "The Boston Globe",
+    "source_url": "https://www.bostonglobe.com",
+    "published": "Wed, 25 Nov 2026 15:07:00 GMT"
    }
   ],
   "Susan Collins": [
@@ -2037,10 +2023,10 @@
    },
    {
     "title": "5 people who could run for president as independents",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmJ4VERDX0VYLVNCWWZTRVMwNjlhbWZLWmpBSmhkUE5wYVVhNGgzdGt0SDhDNGF5NnlDNk9SVlZnQWV3cVFBODAtRFZEbEFNOE1xal9rUzJVT3hoWUIyckRCN2czckRMS2xsSFY0X1lEbXlGTjlhbE1yRFBQVnBIaGxKdElCSExfanA4dy01TFJMSHF5U3ln0gGXAUFVX3lxTFBKYnhURENfRVgtU0JZZlNFUzA2OWFtZktaakFKaGRQTnBhVWE0aDN0a3RIOEM0YXk2eUM2T1JWVmdBZXdxUUE4MC1EVkRsQU04TXFqX2tTMlVPeGhZQjJyREI3ZzNyRExLbGxIVjRfWURteUZOOWFsTXJEUFBWcEhobEp0SUJITF9qcDh3LTVMUkxIcXlTeWc?oc=5",
-    "source": "WSAV-TV",
-    "source_url": "https://www.wsav.com",
-    "published": "Sat, 28 Nov 2026 12:01:53 GMT"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmo0LWszSlF3NTlfOUg0M3FJal9KR19IaThnMkUxS2lUckVIVjc1YjE4bmxSemdTTDJvampYZTd4cC10ampoa2tzZ1I3c09rQ0NMUHhkQ2VtTzBia0lYVnh5V0ktWHlJNGRpZXZkd0otc09LU0lJb3oyWXJNdS1hNW9nZS1KOGw4TXNyZ3BwMWpRXzVvRVVFWk9Cc9IBmwFBVV95cUxQbmo0LWszSlF3NTlfOUg0M3FJal9KR19IaThnMkUxS2lUckVIVjc1YjE4bmxSemdTTDJvampYZTd4cC10ampoa2tzZ1I3c09rQ0NMUHhkQ2VtTzBia0lYVnh5V0ktWHlJNGRpZXZkd0otc09LU0lJb3oyWXJNdS1hNW9nZS1KOGw4TXNyZ3BwMWpRXzVvRVVFWk9Ccw?oc=5",
+    "source": "The Hill",
+    "source_url": "https://thehill.com",
+    "published": "Sat, 28 Nov 2026 17:00:00 GMT"
    },
    {
     "title": "The 'blue tsunami' reached Nebraska. Why didn't it make a bigger splash?",
@@ -2184,6 +2170,13 @@
     "published": "Sun, 29 Nov 2026 18:59:00 GMT"
    },
    {
+    "title": "2026 Michigan Midterm Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdVd0QWRXZVllV2lQR0pxamw0TWZ2ZjhBNlY4aGh2TmVETUhGSHlQdm1nV2pqVkhyZmZzWVJaUTNUdmttZXM0VF96OHFMR0dQdEdrNnhBSHVlTDZISHd4c0s3aE9MQU1BdEdoOQ?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+   },
+   {
     "title": "Michigan Board of State Canvassers certifies midterm election results",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTIwSDQ5RUV6OEc1UGpCeW80UGVkNTAyWHlnN2RhdHRTRFh5dWNUTFRFZ3JteXMwZ0J4Y21tcnlSb0cwaWxzaXc1LUdxN1BmemtySDdyNkYxMGxHdDlBT1V6TF9oTXAtS3Z4VU5maTZrbWs3QjV5dzYxRHpyX3gyOVdYY24xdmhKM1VCQURJYm9Ib3ota2sxT1ZBanA?oc=5",
     "source": "CBS News",
@@ -2196,13 +2189,6 @@
     "source": "Yahoo Sports",
     "source_url": "https://sports.yahoo.com",
     "published": "Sat, 28 Nov 2026 23:10:08 GMT"
-   },
-   {
-    "title": "Israel should not be a Jewish 'ethno-state,' Michigan senator-elect Abdul El-Sayed insists",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Rdm43WjhmZm1ja3NCMU9iQUhVdzNyOExkdHpTQVFXbGNwejI4X01mTjMtQ1BEUE5kRTJkREtVTWJUYXJZX1dWTHNDWFdQRktMSG9XUDV2MkdGYVpXQlprZ01yYWNqcGhSeXc?oc=5",
-    "source": "The Jerusalem Post",
-    "source_url": "https://www.jpost.com",
-    "published": "Tue, 24 Nov 2026 09:03:59 GMT"
    }
   ],
   "Alani Bankhead": [
@@ -2378,6 +2364,13 @@
     "published": "Tue, 24 Nov 2026 22:12:52 GMT"
    },
    {
+    "title": "North Carolina 2016 Election Results",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1MG12RGJwaGRtdTFfTndIUGZkelBNUHphTmF4bXp3ODVLX2RlVzJNYVVsVkp2U0JEYmlpMDU3RG1JLVVONTZQMHpCTU1aUmtMczdVMUdzcWVXTDBBTGQwZ1pHMmg1bzBSVzRIWWRiZjE?oc=5",
+    "source": "MultiState",
+    "source_url": "https://www.multistate.us",
+    "published": "Fri, 27 Nov 2026 06:13:24 GMT"
+   },
+   {
     "title": "Scoop on Coop: What was U.S. Senate candidate Roy Cooper up to as a UNC student?",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNWNON0pjSUticGdhTGdVRm9QU0M3ajhGWWk0eWpaYmNpZXdVR1kxaFljWXVrQjgzTWFzaDZjeXZxczlqVGk0d2V2WTZxd3FEU2FLa2JQRnE2RWJhMFhWZUpuSC1ybHNsNTNrdWhPYk52ZWVtclRVN3lBWm5LY2ZvbnJkS2hOdmRGYmpkbzdqcHc4c0V2LUhKR19uWUNReVpzOUtsaTVnTjhyOVlSNDMtWUFXd2lrbWxsNUt5emxJSGp6OWk5RnFj?oc=5",
     "source": "The Daily Tar Heel",
@@ -2390,13 +2383,6 @@
     "source": "Raleigh News & Observer",
     "source_url": "https://www.newsobserver.com",
     "published": "Mon, 30 Nov 2026 20:07:27 GMT"
-   },
-   {
-    "title": "Early voting pushed Alamance County’s ‘blue wave’ to shore",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTFjMEtQNFQxVkpUUVRqY2VlV01zYjFmU3N1MzV2cG84OFBrX19RejU3aGxiZXlGQ1ROVVF4WklyR0lUeXRnSjR0RnBqLTB1MEw5Tnd2Y3JPUmhpd0g0ZmxEYmxXbWotcEJPT20wcXJ3NFpWN3NDeVAySUpGWEFrMjdmUlFSRG9jQUdfMWpRRVNtTTRvWWVPeVIyV3NWUjBUMEJReWVn?oc=5",
-    "source": "Elon News Network",
-    "source_url": "https://www.elonnewsnetwork.com",
-    "published": "Wed, 25 Nov 2026 03:11:11 GMT"
    }
   ],
   "Michael Whatley": [
@@ -3037,13 +3023,6 @@
     "published": "Sat, 28 Nov 2026 10:05:00 GMT"
    },
    {
-    "title": "UPDATED: Holscher turns to veteran legislative aide, attorney as chief of staff",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHltaUVYazYxVWNzX1hIS3QxOG5KcU43N2tISmxPOGF3andTX21GZnd1Z19rNS1WZDhrMnh4TXZxdFJ4SXZmSUZCVUlBbVZVTUVYdGRDUjBJdkNHamhRbkUtelJINjNGWUpKVVRZcjVNRmFIbEtMN0NuMTIyQTBiY21SY0o5NEpNN2hfNVhrNDBObjRiNnNNVmVDMm9yQXJUendQTk5CMA?oc=5",
-    "source": "Sunflower State Journal",
-    "source_url": "https://sunflowerstatejournal.com",
-    "published": "Tue, 24 Nov 2026 18:18:30 GMT"
-   },
-   {
     "title": "Hamilton, Holscher name chiefs of staff",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMUHNBZ2pjdXVKTDdfLXhQeHZxSGF6VTFNdFg2eHQ1QW5Ma2Q4dklEYkJNREFzeTZDb0xwckFWMzdVWkNoeVZ2ZVk4OGxWdXNKVHBpVS1RUGpiY0FyTTJzel9PQmRCa0lBbFcxVmdSdVptZ252dlJ0U0tR0gF_QVVfeXFMTUJPaWx4SGs1dnFLbWloZkRNa2U0MTJDUHJHYXFKdzZRV1hNMXJZcC1OLU9WVHo4SmdmZElBdzl3LUxPR2xicjZDUTVWVFdjMWdQV0pXZEZGZFhwS1pSVGoxNG9PcjFXRFpBZ25NR2pVTENGZmlBYWI5b0k4YWR4TQ?oc=5",
     "source": "KSNT 27 News",
@@ -3058,11 +3037,18 @@
     "published": "Wed, 25 Nov 2026 15:53:00 GMT"
    },
    {
-    "title": "Christmas tree arrives at Kansas governor’s mansion as lieutenant governor opines on economic work",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUtNdF8zeWJRTDJsblJiV0tXS21YcVpjdS1wLVdDWkpjcmJ1eWVRQkF3enZfNlVXS0NNNkxpbnFtQkxVYk5MTzF4anBET2EyT2xkNUtnbWdCZm5qQ2RnX01VZUlIdElhenlOMDF2TUp0OWhuOVpnNEw1SmRyb2ZWRWEycENpd2Q3T1FiMmdYclpfaVVhQlZvenhsWGllLXotRjBUTUlrWENMODJUUVJKVW0wa1F6LVZmbnljbUJ4cTZKRTRFVnpqNW5CM0hLbC1Hdk1n?oc=5",
-    "source": "Kansas Reflector",
-    "source_url": "https://kansasreflector.com",
-    "published": "Wed, 25 Nov 2026 03:19:43 GMT"
+    "title": "Kansas Governor-elect Cindy Holscher names chief of staff",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUJrU05meVRqNDdTMW1UamRGdmMwaU00OHpncFY3a0xDZXpTS1VzbEFCUVNMam5pZGFpZ3hCUHZqN2l3UUtmRl9pRTNDdmpqdUJzbmFadWtpLU9QUzlkbXh2a1VwUENBSk5UamVKSnhQLXRiRFBxUk93M21JRWJJYVZ3U1JWU1ZsWE1ycDlTeko0a0otamNMNlJyWC0?oc=5",
+    "source": "Yahoo",
+    "source_url": "https://www.yahoo.com",
+    "published": "Tue, 24 Nov 2026 21:29:00 GMT"
+   },
+   {
+    "title": "Holscher Names Sheedy Chief of Staff",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVnJhUXgyU2l1TEZFSGRBUVVRa2lYRlBuQlhfSEdWNm5JSm9tZE5yTGc5M3U3LWlWYXA0eFc2TGV4enZRQjZHUzI1ODNBRG5KNzZQYktNV2xKNnA4RTdLbGp0dWwxS0R4TnFPNEJxOWxRRjk5cDk3dDNNV3pKQzRTZ2lDRDJQR1h1OUZWTkVQTWEwRklU?oc=5",
+    "source": "Wisevoter",
+    "source_url": "https://wisevoter.com",
+    "published": "Tue, 24 Nov 2026 23:54:30 GMT"
    }
   ],
   "Ty Masterson": [
@@ -3111,13 +3097,6 @@
     "published": "Mon, 23 Nov 2026 21:58:34 GMT"
    },
    {
-    "title": "Inside Iowa Politics: What former governor Chet Culver expects when Rob Sand becomes Iowa’s next governor",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWkxpSWFVTXpsVmRvek5helJ3RklPazlzNG52WFhjWUNpWnA2M0VkSXppNklXbzVSbkZLbnIyUHlUWHJ5S1g5d3pTVW5OZHdLbnA2ZWlOSU1ncTZrdVNvX0Z6aGpBNlRWcWVibWM4dVdQTjlfNm5uZnJiLUpWbkp6WDQybXNaRUxnY2pHYlh3N2x1bkM5ZHY4NU1fckR6S0NNQ2oySkwwOWRRM2p1ZWRBZkpVdXAyM1Zza09jV1Z3Y2VwcEdvZFHSAdoBQVVfeXFMT1hCZGk0cFk2bDRETHVaVDZ4WmRqNEU3Mld0UW5jdlVWRGJEUVJEOXQyc1ZKYnVIRVJUZVVfNUVnbFJReUxSdUNnRmhyYUVERHU5dTA5Wmp6NldaVXAtZU1HNVlKZTZtRFNDVEU2TDA3d2owbGJrbXI3ejZRcEk0VXFxamRSLXI2V2lmUl9CejllVjRPekdsSDJKdGJkaVY3Q3JuWi1ZTmRkNDBhZW1uRHV5akl2dXV4MEMxMjB6RU9pRTVmSlRpM2ZkQnVENEJEaC1ldDROZ0FsQlE?oc=5",
-    "source": "KTIV",
-    "source_url": "https://www.ktiv.com",
-    "published": "Wed, 25 Nov 2026 19:45:00 GMT"
-   },
-   {
     "title": "Iowa Governor Election Live Results 2026",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hbi15bExZTHNkekUwbEFhc0JDRDFnWWt0LTVTM0ZqaFY0ZkVUVWJXNzhtbmQ4c3pyNGtxQkowZGJacTh4M2x5cWNKZENXcGNIWUxlV1lwVk5RNm9BeVJIcTZmaWNBRjZYYU52RGVrZnRkREE?oc=5",
     "source": "AP News",
@@ -3130,6 +3109,13 @@
     "source": "weareiowa.com",
     "source_url": "https://www.weareiowa.com",
     "published": "Tue, 24 Nov 2026 00:00:00 GMT"
+   },
+   {
+    "title": "Blame detonates between Trump, Sand over Iowa lead munitions plan as Gov. Reynolds stays silent",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQamxIclBWS2tHTW00RlZHdDJENXJaaHlCemRFZjdwMVRJcEVYMzJNaHBQOGZ5OVEzdzhwdzh3RVgwbENseXl1OTZhU09pNVlqU2FmMm1ib2JobzBDd0x6NmZ0T2hZSXhMMmlLOXNaUmJTMlBsOUdvN2s5eVlBVUNVUGEtZDFwNGFWckZXN0ZqWUVxOE54Z0FiLXk3cHVMZEZCcHlsblQzQkRYMFlaQ2tyVlVOVzdGbnctaFNYSUFKSWtyN0NVdjk2M1BKYlJQZw?oc=5",
+    "source": "KMTV 3 News Now Omaha",
+    "source_url": "https://www.3newsnow.com",
+    "published": "Tue, 24 Nov 2026 01:58:25 GMT"
    }
   ],
   "Zach Lahn": [
@@ -3259,13 +3245,6 @@
     "published": "Tue, 24 Nov 2026 21:36:22 GMT"
    },
    {
-    "title": "Commentary: A wake-up call for Wisconsin Republicans and a call to deliver for Democrats",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTlVOUlNEVFpmR0tsM1VqQ0ZCdjdCM2l4UExRVzB2ZEpRRndzTjlrLWZNVFc2Nld0MzFDc0FaWXg3bmZvU0lvdFV4WXhUNFpRRXVPVnVPZ2QtUG1VN3hiN0QxQ0JSX2laajk2TjNINGhURF9UVEN4bjNaVk1QbGs3ZUhYMlZVME1aeHZrd252WWl2ZkpsX2RUSDQ0cVFZN3YtSWN2ekFOU0VtYmVZQ0NzN2NNN1hqMG40NlE?oc=5",
-    "source": "Wisconsin Examiner",
-    "source_url": "https://wisconsinexaminer.com",
-    "published": "Mon, 30 Nov 2026 09:02:43 GMT"
-   },
-   {
     "title": "Criminal justice advocates outline reform agenda for Wisconsin’s Democratic trifecta",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOajJSQUQ5VFR6TmtVRjNhMnhmd3VhOVpEd1lPOFg3TVpPMmVPYS10N1hMN0FjeTJ4VXhESWRzLTh1ZzJvbzBZdE1Ca0dKTkdYQUlwTzlja3NqNy1sQmxpNmNkQmZXOHh0aVZfRGRBR1ZBcWViS2pzOG03c1k4YjZqQ3JiSjQ2R3pkeHlBM1RyU2UxeHpMbUkzNU9HNmoyMVFXWndvNUtQUU4zRDZUQjBiOTVGQjY3el9IWlcwdC1n?oc=5",
     "source": "Civic Media",
@@ -3278,6 +3257,13 @@
     "source": "Forbes",
     "source_url": "https://www.forbes.com",
     "published": "Wed, 25 Nov 2026 15:53:00 GMT"
+   },
+   {
+    "title": "Applications open for Wisconsinites to serve on Crowley state boards and commissions",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWXFrVjVmcWFsZ1ZVYVAxZEJHR013WWJqbjMzM0I3WTFKYkJpdm5KRGhuWFhhMnZ2OUtyVF9kMy1FV3QzRk83VWF2TjBNNkdHczF3TjBNTTNMX1hSQWNuTWRzSklYdTJ4RkJtNEFHY0dScG9nMTV1YUtWMFdnY0JpLXRydHdLZjNKM2N3YVVPZnU3aERnbC1PUEs1TVFsaC0xd05VTVpFWEEyRExMeXpYc1lFcFk0cFktNkx1M0k0SjU2QzlnVl9zbnJnM1RYOG1DeFhKdmREbmFPNnBXMGJZTko1TUM2SU84WUVuTWx6QlBUeTYwN2ZNdXRILUV2bnVDYklDal82cGlyU0ZHQ01laXlvVmdPcXB6MGc?oc=5",
+    "source": "WLUK",
+    "source_url": "https://fox11online.com",
+    "published": "Tue, 24 Nov 2026 00:47:00 GMT"
    }
   ],
   "Tom Tiffany": [
@@ -3384,11 +3370,11 @@
     "published": "Wed, 25 Nov 2026 19:01:00 GMT"
    },
    {
-    "title": "Commentary: Gov.-elect Benson: Choose public care over corporate greed in Michigan's mental health system",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ1VoLTRxRXViUFJRNl9pU3NaenNfUHU4MDViN1pTZDFobnZlQ2VqMmVXNjBJUk1VYkxwVk13NzFTa19aeVVmSlhKdmNDNV9WZlVpZ2JPdklXczBkSWZuQm1jcFNsMFdfTGRjMFZ6a3FEY1FVSTlQbFhkSENEX3dheE40OWhzek1kOVB4MHR3N0dPaWZmaE1pbWhjbmFpVW54WUtUOHc5NmhNa1FaZHlkaFNiY204RHVDblhwelR3N2R0VThtY2ktVDVB?oc=5",
-    "source": "Michigan Advance",
-    "source_url": "https://michiganadvance.com",
-    "published": "Mon, 30 Nov 2026 13:06:51 GMT"
+    "title": "Benson transition responds amid criticism of members connected to anti-Proposal 2 lawsuit",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDNZVjh2WkNSUFVGYldLUUlVQ0FXOFZJRXNUN01ldko3ekVQNUl4N0R0b0ZHTTdVcHdzZ0dwakFRWWlXT0RGOUtYSmxIR1NNVUhSTGFrZGptU3dDaXdUcXRVWk1oV1lGNU9yY0dKRUZDLXoybVhZNEdiQVgzUlVLbS1jcllJdUxRZXVJajVZZklEbEpwVWF4NzZvWmF4UXIxOG9XcUFXdVZ5ejFvUEJwQkR4OE9hLW5CUUV2Z18xR3pfbmVScWNjMDJsRQ?oc=5",
+    "source": "WWMT",
+    "source_url": "https://wwmt.com",
+    "published": "Tue, 24 Nov 2026 01:36:14 GMT"
    }
   ],
   "John James": [
@@ -3481,6 +3467,13 @@
     "published": "Wed, 25 Nov 2026 04:35:00 GMT"
    },
    {
+    "title": "Drazan Concedes Governor's Race",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94SVNKQlhQazJTaURib3ktdmlRSjdmRGp0aG95VjVTTUQtZVhjcWJHalFpZzdIX1B6N3hFSDVCQnEwbVBtZjc2bGUwV0J3RlQ0WnBoYkFsM2ZYSU0?oc=5",
+    "source": "KBND",
+    "source_url": "https://kbnd.com",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+   },
+   {
     "title": "Oregon Elections: Who Led In Prediction Markets",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzFxUnZPZTVkeXZZZzh3dW0ybnNVQmZXWGNQV3pSem54bWo3TUNkZ0JIRWdDT3dXSkFsYUo5SC1YakVSSVlPMU5lZmJCQlEwOWVLeUFaQmt4alZwM1hCc2FiYnZzd1Zmajh6VmMzTUtQa0xZVUJvdzhYUzJwcUxraEs2ZEZDU2VRd09tTg?oc=5",
     "source": "Forbes",
@@ -3493,23 +3486,9 @@
     "source": "Central Oregon Daily",
     "source_url": "https://www.centraloregondaily.com",
     "published": "Sat, 28 Nov 2026 00:31:10 GMT"
-   },
-   {
-    "title": "Oregon Health Plan members can keep coverage through June 2027, health officials say",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTHB6SHN4MlQxZm93d3RJeW1ZaW9zeVRnbWZnQ2Q0T3pTMm9WSTVVeThRS2ZnNHZwNGMtMVR6NlY3R1NxdVhLM1lQc0RBUks2anplN2YtSzg1dmVHaWlmYlVuTzdWT2ZYWWFjWE5hMlpjaG9ET2w2S21lLUlhZnBUR1BlaWtYM1Z1NVhXRG9kTnBnU0I4dF95R2lpTmd4TFlWTEx2M19kbHFJTEJIMjBsc2d5azNDY2NQSkxwY09wTWcxRXJWU1JEaWVGQ1lLV3ZBbTlDMWRjMzI5WTZGcjkyTnB6aGJqQU02eVpMTktMLVh1RlFtYk0zLWNUQkZRY0tORDBZ?oc=5",
-    "source": "AppleValleyNewsNow.com",
-    "source_url": "https://www.applevalleynewsnow.com",
-    "published": "Tue, 24 Nov 2026 23:07:00 GMT"
    }
   ],
   "Deb Haaland": [
-   {
-    "title": "New Mexico Governor Election Live Results 2026",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84azU2SWpWUkNtR1ctZGR6VVJZYnhEc2Fzek5vSmdsbWt3WVdiTEZEMWlYaktsd3V3N0l5Z29IdVlxeldta0w2NzNYbFpBUHFYY2xzcHlOam1wV1hzcENreFZNelg0dS1kODd5ZG5GdGowYllkYy1Sb2hIcw?oc=5",
-    "source": "AP News",
-    "source_url": "https://apnews.com",
-    "published": "Tue, 24 Nov 2026 08:00:00 GMT"
-   },
    {
     "title": "Governor-Elect Deb Haaland Launches Inaugural Website",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ1dfazFhRHRXaXNhbzN2Z3daaWFOWU4teGFWaGFCREs1Q1poZmxud0tFaTZHeHFyczFPMEVZOUFSNW11SGxZZEdFR2t2Z2s3Q01XVnFSNUwwQVFUM3lXSF9LZU84RlIxcG9Mc2VFSVZMbnNJbDhUM0pOY3VpMGNGUm1sTGRKRlhrS2ZFeVpZRnlFSC15bU9HdjJidnE0ckJRQmxiR3VXdG1vd1ZyS0ZTbWZqTl9kOXNSX1FkLUxpWW5hS0xrZDJCLTRCSkFOdGRsSVRSS3lkYXB4UkJjNVdicjdOamMySlNpTHhZ?oc=5",
@@ -3537,16 +3516,16 @@
     "source": "Ms. Magazine",
     "source_url": "https://msmagazine.com",
     "published": "Wed, 25 Nov 2026 22:39:05 GMT"
+   },
+   {
+    "title": "Governor-elect Deb Haaland selects 3 new members of her administration",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1F5OHFMNmpiTmI3WkhsdnVFblRmYnNjU1pIREMzOVNtdFJadHFQXy1jOGllRVFMbkZFSXdrR0FPQ2QyNEoxZHJQX0tJU0k0WE5NcnhtMlNQYkQyaUdOalRJNi1ra1pQTElMZ2NFU1I4Z29aOE1waEEzVko3VDlnS2syS0RUaXVlVHhr?oc=5",
+    "source": "Yahoo",
+    "source_url": "https://www.yahoo.com",
+    "published": "Thu, 26 Nov 2026 00:39:00 GMT"
    }
   ],
   "Gregg Hull": [
-   {
-    "title": "New Mexico Governor Election Live Results 2026",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84azU2SWpWUkNtR1ctZGR6VVJZYnhEc2Fzek5vSmdsbWt3WVdiTEZEMWlYaktsd3V3N0l5Z29IdVlxeldta0w2NzNYbFpBUHFYY2xzcHlOam1wV1hzcENreFZNelg0dS1kODd5ZG5GdGowYllkYy1Sb2hIcw?oc=5",
-    "source": "AP News",
-    "source_url": "https://apnews.com",
-    "published": "Tue, 24 Nov 2026 08:00:00 GMT"
-   },
    {
     "title": "US Midterm Elections Produce Historic Wins For Indigenous, Minority Candidates",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWk8xU0psLS1Bc0NqSm4ybldtZ09hZFhaQlFuRm1nZHU5TGhMWUM1Sy1vTlpZckJQXzQwaGh1ZkV4bjBOMmVFZlBoekJDQTJfVDNfY24xWnpXcG5KR2ZNR18tZ01lcC1PWkZlTFpzV0ZmVUxNOHZSWUtRVVNNUGZPa195b2dNVzZSZHYxcGhMQThZQ1gyMzdvWVVQSG1kTFFxR1E?oc=5",
