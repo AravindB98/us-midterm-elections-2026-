@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T18:07:35Z",
+  "updated_utc": "2026-11-30T18:22:36Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -154,7 +154,7 @@
       "lean": "Nonpartisan / unrated",
       "status": "live",
       "house": 7.0,
-      "senate": 95.0,
+      "senate": 95.2,
       "as_of": "2026-11-30"
     },
     "metaculus": {
@@ -225,7 +225,7 @@
     },
     "senate": {
       "value": 84.4,
-      "median": 85.5,
+      "median": 85.6,
       "n": 4,
       "min": {
         "value": 75.0,
@@ -236,11 +236,11 @@
         "source": "PredictIt"
       },
       "share_favoring_dem": 100,
-      "stdev": 10.8,
+      "stdev": 10.9,
       "by_type": {
         "forecast_model": 76.0,
         "prediction_market": 87.0,
-        "crowd_forecast": 95.0
+        "crowd_forecast": 95.2
       },
       "sources": [
         "midtermforecast",
