@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T22:52:54Z",
+ "updated_utc": "2026-11-30T23:05:55Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -319,7 +319,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Florida",
-   "source_revised": "2026-11-28T23:10:27Z"
+   "source_revised": "2026-11-30T22:59:54Z"
   },
   "Michigan|Senate": {
    "state": "Michigan",
@@ -456,7 +456,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire",
-   "source_revised": "2026-11-27T20:31:00Z"
+   "source_revised": "2026-11-30T22:59:03Z"
   },
   "Louisiana|Senate": {
    "state": "Louisiana",
@@ -1323,19 +1323,19 @@
      "name": "Katie Hobbs",
      "party": "Democratic Party (United States)",
      "votes": 1434824,
-     "pct": 55.63,
+     "pct": 55.67,
      "party_code": "D"
     },
     {
      "name": "Andy Biggs",
      "party": "Republican Party (United States)",
      "votes": 1094393,
-     "pct": 42.43,
+     "pct": 42.46,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Arizona_gubernatorial_election",
-   "source_revised": "2026-11-28T21:44:56Z"
+   "source_revised": "2026-11-30T22:55:52Z"
   },
   "Michigan|Governor": {
    "state": "Michigan",
