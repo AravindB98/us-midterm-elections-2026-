@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T16:54:29Z",
+  "updated_utc": "2026-12-01T17:09:32Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -154,7 +154,7 @@
       "lean": "Nonpartisan / unrated",
       "status": "live",
       "house": 7.0,
-      "senate": 99.0,
+      "senate": 99.3,
       "as_of": "2026-12-01"
     },
     "metaculus": {
@@ -179,7 +179,7 @@
   "ensemble": {
     "house_dem": 58.5,
     "house_n": 4,
-    "senate_dem": 84.9,
+    "senate_dem": 85.0,
     "senate_n": 4
   },
   "senate_projection": {
@@ -224,7 +224,7 @@
       ]
     },
     "senate": {
-      "value": 84.9,
+      "value": 85.0,
       "median": 87.5,
       "n": 4,
       "min": {
@@ -232,15 +232,15 @@
         "source": "Kalshi"
       },
       "max": {
-        "value": 99.0,
-        "source": "PredictIt"
+        "value": 99.3,
+        "source": "Manifold Markets"
       },
       "share_favoring_dem": 100,
       "stdev": 11.8,
       "by_type": {
         "forecast_model": 76.0,
         "prediction_market": 87.0,
-        "crowd_forecast": 99.0
+        "crowd_forecast": 99.3
       },
       "sources": [
         "midtermforecast",
@@ -251,7 +251,7 @@
     },
     "conclusion": [
       "House: Democrats slightly favored (weighted average 58% Democratic across 4 fresh sources; 50% of sources favor Democrats). Range: 7% (Manifold Markets) to 94% (Kalshi). Sources disagree substantially, so treat this as uncertain.",
-      "Senate: Democrats favored (weighted average 85% Democratic across 4 fresh sources; every source favors Democrats). Range: 75% (Kalshi) to 99% (PredictIt). Sources disagree substantially, so treat this as uncertain.",
+      "Senate: Democrats strongly favored (weighted average 85% Democratic across 4 fresh sources; every source favors Democrats). Range: 75% (Kalshi) to 99% (Manifold Markets). Sources disagree substantially, so treat this as uncertain.",
       "Expert raters (Cook, Fox News Power Rankings) see the Senate as closer than most models: Cook calls Democrats slight favorites and Fox rates Senate control a toss-up. Polling errors of 3 to 5 points in one direction have happened before, which would change the Senate outcome."
     ]
   }
