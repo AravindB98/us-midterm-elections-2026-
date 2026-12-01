@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-01T23:24:09Z",
+ "updated_utc": "2026-12-01T23:39:09Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -98,20 +98,20 @@
     {
      "name": "Adam Hamilton",
      "party": "Democratic Party (United States)",
-     "votes": 571573,
-     "pct": 51.18,
+     "votes": 572401,
+     "pct": 51.17,
      "party_code": "D"
     },
     {
      "name": "Roger Marshall",
      "party": "Republican Party (United States)",
-     "votes": 511360,
-     "pct": 45.79,
+     "votes": 512385,
+     "pct": 45.8,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas",
-   "source_revised": "2026-12-01T19:59:37Z"
+   "source_revised": "2026-12-01T23:29:27Z"
   },
   "Iowa|Senate": {
    "state": "Iowa",
