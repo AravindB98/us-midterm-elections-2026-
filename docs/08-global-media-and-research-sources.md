@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-01T19:23:39Z**.
+> Latest headlines refreshed: **2026-12-01T19:38:39Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -47,11 +47,11 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 **Verified 2026 midterm coverage:** [NPR: competitive Senate races ranked (Oct 30, 2026)](https://www.npr.org/2026/10/30/g-s1-149975/2026-midterms-senate-map) · [Fox News: what's at stake (Nov 1, 2026)](https://www.foxnews.com/politics/everything-know-house-senate-control-ballot-measures-2026-election-day-poll-closing) · [Forbes: latest polls (Nov 1, 2026)](https://www.forbes.com/sites/saradorn/2026/11/01/latest-polls-in-2026-midterms-democrats-lead-nearly-all-key-senate-races/)
 
 **Latest headlines (auto-updated):**
-- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
-- [2026 House Election Results by the Numbers](https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3ZSbFdfdGpEblNNbFhlc0VJTExGYlpMYzA1VmxkcUdJY1B4YWFCdWhOOWs5LTM3TVB3Tl9YNHptTnNObDFJNTcxbFZqSlVmTGlBbjEwTjhIbXAyeHE2bG5jU0k3a2tXY3FIUDBZbWt3MS1kLTVuSlhkQ0ZsY29SdC0tZklnRnYzVldWWTdhRjNjY2NLZHJWX21waw?oc=5) (Cook Political Report)
+- [Setting the Story Straight: Party Turnout and Voters of Color](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOGNselBGUUZZNjE1cVByM3BNX2tGV0RGemt1OGtRYUlKaU9xT25zSmhYQUtHRXQ5SWhkSk9icGg3QUllU2ZuOFZHU0ROTzRGZHlvazkwSXB4NldQRnFyR3E2RFJPMTVJdDQxMmlYd0pLbkJV?oc=5) (AAPI Data)
+- [2026 New York Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5) (AP News)
+- [Visualized: how Democrats swept downballot races and tipped the balance of power in the US](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5) (The Guardian)
+- [US midterm elections 2026: Our final call](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5) (Focaldata)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [Democrats have now flipped 48 House seats. Here are all the districts that changed control in the midterms.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5) (CBS News)
-- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 
 
 ## India
@@ -71,11 +71,11 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 **Verified 2026 midterm coverage:** [VIF: Run up to the Halfway Verdict: America's 2026 Midterms (Jul 30, 2026)](https://vifindia.org/category-articles/21732) · [National Herald: Electoral storm gathering over Trump](https://www.nationalheraldindia.com/opinion/electoral-storm-gathering-over-donald-trump-us-midterms) · [ThePrint: US midterm elections topic page](https://theprint.in/tag/us-midterm-elections/)
 
 **Latest headlines (auto-updated):**
-- [Trump says Houthis trying to drive up oil prices ahead of US midterm elections](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnFkTjdENFdsRFU2VFd0WnE1Qk5NdF82NGZkNm0tVXo3VDZGZGlQcUhsNXdoc2RTVy1pdEdiYVlUR3BSSjRnRTNoN21qeFZtMlF1Q0FacFVZSlIyRkFNc3draDlGQ0s0TzAwY3o1RWVwcEY4Sy1OYWhNaUlULXFqUE1FTUZidTRwSERzRV9DY2FEb2Rqb01NT2JqWHpkZ2RPZVRhZkw1aw?oc=5) (DD News)
-- [Bluenami – Republican rout in midterm election](https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGFBNUJSSVQ3aVdqOHNGQjBQNnh4bDl3ZEVrcER6VUtIV0NoUDJ4MDRueEpOQ2g5aGFLNmhocmZxLW9OMi1uUVAxRGFMbDJfWF8yREc4N3ZQakx5RDBXdGMwNnpFYmNZTmt6dVJYSkJIYmhNSWJjaDBoUlVRa3IwdC1WQmJzR0UxSU5sN0x5MFNVeHNnUGRMQ3RvQWxoakg1TzNMSEJJWVFjbkp5MDQ2TFlpUlpsdHRvOG1COE130gHEAUFVX3lxTE1PVURjVU5tWHk2MmJNUEVhckhjRW02eEZyZ0NBRkc3cFVZY05KY21YbFFYUnh3emI1RkhSWURCenFLSHFaVW5mc200eW1xeGxuNHFuckNpRlJrVEJqck9mZ0ZLd19nUHJnU1NZaHRpU250Y0VpbFRGRE1IZ2syNzdFSnFDekhmV2RiTGltZy11SDdoOTBwMnYxMm43WncxY0lQNGt2MzAyZ2lFRFdHREs4ZDFub0FYUFRhQ1RZak5JYVhTTlA?oc=5) (The Hindu)
+- [U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5) (Britannica)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [Visualized: how Democrats swept downballot races and tipped the balance of power in the US](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5) (The Guardian)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [US midterm elections 2026: Our final call](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5) (Focaldata)
+- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 
 
 ## China
@@ -99,7 +99,7 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [美国中期选举与制度性纠偏](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95ZU1PX3ZSMnJFMzAtUEh5UzFNeHh5d240bDZXSmdJWnlsZy1oMG1FbjA1amFubElzWlZGWnVabmJva3NOb1cxYlJIM3Bzd1c2alZZUk9EQXJfSXBOeW55Vjln?oc=5) (财新)
 - [中期选举脚步渐近 特朗普酝酿“大招”：据悉考虑削减资本利得税](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42RjZHWU1Jd2JsZE1JVThUZHhOZHhabkZhWmM5NXJwdGNIVDEwNzVsRUM0QXdkX1BlTkw2UUZ3WkJ4Ym5YYnJiRw?oc=5) (财联社)
 - [美国中期选举：投票日临近局势紧张](https://news.google.com/rss/articles/CBMimAFBVV95cUxOblRDQldaY3l6VWJXTl9tZmRvcWhtZmh5Z25YWVhZZEVGQ0FqS2JNTmhreVJoSUhYTGVhYTBJWl8yeWg1U3hXYk9ZTm0yNUdUOWIxSE41bHk0OUZSRUN4dTVadWIzSWwwWXBfdm1GMGtYT2JQa2JPY1N4TGZ0dHhLOWlJYmc5bENMUWdITDBHcEpzSFA0cUJMeg?oc=5) (VOV World)
-- [美国中期选举后共和党失利与民主党夺回国会，特朗普影响力受挫，两党对华科技管制趋紧](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WVEVZdTJuWjZqSGRRT2RrWW5HcmFSNUVyWVg1MDkzaGhWMm5EY3VndmhIMmh5V0thLVd2eXdxUEZveVF4X2ltWGIxRWNXMGVvUXBnWA?oc=5) (虎嗅)
+- [美国中期选举牵动金银走势！民主党若横扫国会，白银或迎更大反弹-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE15UVloRmRNdm5TVGNNdjVRRmprdGpma3RmaVFha1hoOWMtVDE5c2FlRGdKNUdrWVZVeVdFcDhhZXhCbk1VUWM5TV85TGJ2bTA?oc=5) (金十数据)
 
 
 ## Indonesia
@@ -164,10 +164,10 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
-- [US Midterm Elections and the Rest of Us](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOFhPckNtMVJHejZHSVRJblhaRkJ1cERZeFlfd3ZCaExjQVcyM1AxcUNBYV9kd3pyNVAtZkE0Zm13Sl9UenVNVndfQlkyenpSbXJzVlhoeFFWcTlFQl9RSkxtUjVJMmRFSjU4a2RYWEtMSFFLNFhUVzZhRWxCZzdvU2JPOHBFZw?oc=5) (THISDAYLIVE)
 - [Visualized: how Democrats swept downballot races and tipped the balance of power in the US](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5) (The Guardian)
-- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
 - [Excitement As Four Nigerian-Americans Win US Midterm Elections](https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNGQWtfOFQtOUlibGFla09SZnY0NTREaUFIMVliclNHOGRNMFhjYnlaQ1ZSSHJOaWZoMEl3M2hlTDJkcWJsSzZSRlBvOE5rUFl1dTBhcXZpNFduU2gybXNTTlNVMHRYMG5lVi1iZzB3ejIwamhKM1RvNHpkcVVyaGtoak1OZWRRcGdzMkx3?oc=5) (LEADERSHIP Newspapers)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## Brazil
@@ -205,11 +205,11 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 **Research and think tanks:** [Bangladesh Institute of International and Strategic Studies (BIISS)](https://biiss.org/) · [Centre for Policy Dialogue (CPD)](https://cpd.org.bd/)
 
 **Latest headlines (auto-updated):**
-- [Setting the Story Straight: Party Turnout and Voters of Color](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOGNselBGUUZZNjE1cVByM3BNX2tGV0RGemt1OGtRYUlKaU9xT25zSmhYQUtHRXQ5SWhkSk9icGg3QUllU2ZuOFZHU0ROTzRGZHlvazkwSXB4NldQRnFyR3E2RFJPMTVJdDQxMmlYd0pLbkJV?oc=5) (AAPI Data)
-- [Visualized: how Democrats swept downballot races and tipped the balance of power in the US](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5) (The Guardian)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
+- [2026 New York Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5) (AP News)
+- [U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5) (Britannica)
 
 
 ## Russia
@@ -229,9 +229,9 @@ _Note: State media present the official Russian government view; independent out
 **Latest headlines (auto-updated):**
 - [#ПРОМЕЖУТОЧНЫЕ ВЫБОРЫ В США](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSEFtNGxuZ0dFZm9UZmtyeW9yMkRuVXNCenNSdVc4a3U5cGZIR1hYWXNMRDBScGVuNi05YnpZaHZ4Rnlja2RCV2ZLTVFobW5DNUZkaVRpeGRaRlBGSFZBUDc1c1VYRHNTUmxZekRjRklodVdyWmQ1amZSSVdFLVhOOGVnS3N5dzBfQU8yNEhDN3I2OXdkbGlGTXhwZnk5Q2xsNVlYcXlISWhMcDdGY3ZfOFpiN3dabGEwSzAwT3ZkaURzemRiUFQ4eDItOFlxR09EY1ZpWUtGTjdsRy1FNGlITmhac1JQS1NVZ2VrY0VRRjRnaFhmWEdpYzhELVY?oc=5) (Вот Так)
 - [Актера Мэттью Макконахи назвали возможным кандидатом в президенты США](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXFsQWQtZlh6Q3g0SnVOSmN4b0UyU1BXTkx3bE14QU14aktOZzdfckdpZm91NlRBTElFLURMWC1wenhUZ0kzWVZVMjBJUnRHM1kxSDU4d0szSE9FcmlFOTVVNEg5NHZRXzFXbW1RMWUtdGhMUVdOUnhMUnZtYXZPeTN6QmZIWm1Ud0VKaG43bDM0RGo4MXRWVnB4RFVjeDhwVlk4QkFqWGFoU3Zq?oc=5) (Европейско-Азиатские Новости)
+- [«Какого хрена, Трамп?!»: Сет Майерс высмеял президента в эфире NBC после подрыва в Айове](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BUm1hZWZzVHEyck5XcUNVTXk3MW8yQlFncFV4aThOeE53eEpOcnVhRjhsQjVKUzJ6MVRpbmRsWjM2YW4tNWRJc2ZRT1ZKVEtOWVVVR0xLWDM0cm5XUEFqU2lNOEJkcFRwaE9HVw?oc=5) (RTVI)
+- [Живой товар. Игорь Карней – о белорусской политической "работорговле"](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVEweDMwbERWRklMSmE0NXJhUDZyNm1IOUNDSXJad1BKUHN0NUZQVThESEQzWWZUS3NYa2NkN1pwOTMwV1pPSXlmeHV6aTZKUDQ4OXY1ZXFOR3ZzQ2p3MVN5MnZVUVJjTWhDWFR6bHc1N3piRFlwRE8zaEExUHlvdnM2WmpFSkktVDJmTS1DYU5nTU1Hbkg5c0xCcFNsTVdobEJGRW0tSzFHZ9IBrAFBVV95cUxPTXdhU09jY21FMXpXWm5kQndZdUw5V1pkREtxNDNQOFdWMmR2UFVXaDlBSWxOTnJlVmRNSU1pQTR3WWt1b09RQ3dDZXdPeHRLaXdqcU15MXNPOUlHeEJrWEVQLWJONk96dkRBQXBwLWpXSXVYSUZNWmNCNWZZNDNvWkI1Sno3OWdmd09nZEk1dGlYRzh4UzRHYThOV3VWZGJpMWw1eHZPaVpuM2ct?oc=5) (Радио Свобода)
 - [«Преднамеренная ошибка». Трамп утверждает, что в США перед выборами опубликовали «фальшивые» экономические данные](https://news.google.com/rss/articles/CBMixAFBVV95cUxOckFDcGlBczBkSmIwTGdTbnF6U2FqUEpRcVFFSi1lVzNxQXhXZk04cC1zSWxXZVJ0OGFvT2JGVUk3T1Myb0ljX1ZLYktGUXFfTldLalM2M0lmV3l4bXR5T3JMNU5NeVZfXzBrSGl0ZDJZUlE5TTNNS2NpTUtENGx3NFR0a2NnSDVBaW41QThLYzdSWlUwLU1hZDBfcDlCbGRUeDlCZS1kWFBzMjVQSmt2RDlXWlU4bFdrTTJQTS0zcG82Tnl30gG0AUFVX3lxTFB5eDlUTlB1UDc4TVhjY2lLdzBfZjlUUlk3QW1aTGN1TlFpQ25WcUotaHJhbWt0RURnY29sNThXbW5ocEFYQ0VKb19uM3NzRXVVeTZIV1kzaVZreko3bGdvTmVZNVBCTVJJaUpRWUpsTGlWUEtWT1ItdnBmLWQzbEt0RHE3Tk1XNVo0ZGlISmpfQ09SeWYteWsxTkxHeWtEbVhNbXF0RmRlbjIyTU4zVGk3cXR4Tw?oc=5) (NV)
-- [Предвыборный год в США: S&P 500 рос в 27 случаях из 38, в среднем +10 %. Но до 1968 года эффекта почти не было](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xUER3Yk5oSFIydkdGa1dTZVY2ZFptTVBrWERveUN2UkMyMmc3Y0t2ZlQzUEc4NU42NnV2QjlEM1J3djhoOXdNODJ4YWRydw?oc=5) (Smart-Lab)
-- [Трамп теряет поддержку собственных избирателей? - Мир титул сервиса новостей - агенство Тасним новости](https://news.google.com/rss/articles/CBMiuANBVV95cUxOdGRnd3FLeEI0OEdTdDhrWHd5RU9aVG5yRkJ6QkgyUnZrVkR0UWU1M29xMGM3SGw1TG9lVHdhTVZRWTY4ZFQyTGxCanVRZ1F3ZWFoeTlTdi1WUl9CYlNCeTkzMDFtekhWX1hNaWs0UE5nYzlsMHJzaDl2UUExeDAxNjNXRVVsQlIwN2xhN2UzYmIwX2JYdmt6ZGxzQnpVM0FzbWpYZUVqTGUyMUgzVUNXOHZBM3lpNVBJcmc4NXg2QzlCeUcwWEpObkMtTmJGbjFGeDVIR1kzc3NuTXlpQ3lsZlgyeXI2Q3NlZnduYmZzQlIta2lLbmtRRFVxYkdRQ2l2RnZSaXUzTGFPbkctMGxITUdGVDRDQjdQVXlyNW1HSU9oQjlPZmtBNVVmRXZxT2lKMEpvTkxKTVZGSk1tZm8xOVkwc1Z2NDdXY2RfTjdmUGxGZzVCWnMyTU9BdXRwSWRiQ0ktcTR0MUJMTHF5NDh4V016T3JlU3M4b1d6elpmMkJsckJWVTliTzg4alRzSENqVDBRTTVYRy1vQzJUM0prOGlpVjhJUEg2clBXNVliRmhtNWtuYmVfXw?oc=5) (Tasnim)
 
 
 ## Ethiopia
@@ -277,7 +277,7 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [US-Midterms: Donald Trump verbreitet Verschwörungsmythen zu Wirtschaftsdaten](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGZVRmw3aVVHaEdaQUVqcGZRUVhqLW9lQmI0WmdzWlE4SWdnalBmekI0R2JuZXhuTmlUOGxGdUs5V1hzVkhkemlKeUdWZzJ1WkVuZWF1Xzc5cmVrS0ZnN09GY19veFNGRjFsTkkwT1ZNR2pFVEM2QVFyTmZKZXdjaGhoMDhZUWVZOXZEcDZjNHkyOE9ONEF2NUEzVC1fV3YtSFVfRW15dFpUVEd6TldLUURrWU9zZDEyTjg2d0IwV0JLWEZNY0NIbGFuOGRMUk5MdVJYNGdic2c2TDQ?oc=5) (Spiegel)
 - [Gemäßigt mit Zuckerguss](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzVYMTI2THZSam9kR2QxQmFmdEtBRzM5X3JiOFBqYWE4U3h0Sk1yQkstUlNqclkyOTdxMDhITGpKbTY1ZnpvTkxMVzd3WnJYRVNERUh2Q0tKZlVzZXYtNGEyaWU1aXJxRzhtN3ZFM1pKeS1lVUlCQ3UyNElIc3h2WlV0QkFPT0syaGU4Zmpmb2o?oc=5) (IPG Journal)
 - [Zwischenwahlen in den USA: Alle Ergebnisse im Überblick](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkRlN3prZjNQemxWSm9oSkstZUh0WW10MFotNUUwOFloempMeWp3b1YyaEdGRjdqNU5EZjdvNTBXcWlFX1RtLWtBSkRvb3g4cjBZMWJmYWtmSDlsX3BWdHE3TkJsZ1FaT0tqZHk1cHUzVmlDQ3QwUzlzQ0RFXzhPOGJIRks2OGR2cjRSNjE0TjlCN1JGU1pQRDljUlM0Qk5LZWxPbmYzX0tEcFd0UHpOb0hMMlpxYzdmblcwOWFwbzBXVDA3SGdKT1l0Wi10dlZ3MkdPel84VVhYZGY4RWZfRER1RHR4WGR1?oc=5) (RND.de)
-- [Zwischenwahlen USA: US-Demokraten wählen neuen Mehrheitsführer](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpHeENXLXZ4MzlNVE9SVTdiT3JvREl2U014bU9ya29OUmpHN1NiUXd3bnJQckR0ZHBCcUFfLWdDcmU2c1BfaW9XNVhIdU5JMGlMSDBFdkNJMFFkT2t1V3Y3aGpCTlZja2JZeGpvMURCVF9BSDdJZ3Qyc1Y1S21jRW5WLUFTbXYyNjN6UXdB?oc=5) (FAZ)
+- [Das neue Amerika und darüber hinaus kennenlernen: November 2026](https://news.google.com/rss/articles/CBMic0FVX3lxTE5rRFdRbGxIakIwLTNGT0x2NjNVcFhtcktrZmM1LXNhU2xhQl9zRi1waDRkOG9RNnA1QVQxMHIwOG0wZC1lNUhBR0dyUWZwb2RXb09MM0wzMXQ4QlRPZTFpRHVESUQwX1BFOUsyRXFaaW9FVm8?oc=5) (Ipsos)
 
 
 ## Japan
@@ -297,11 +297,11 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 **Verified 2026 midterm coverage:** [Nikkei Asia: China issues fade in US as midterm voters focus on prices (Oct 29, 2026)](https://asia.nikkei.com/politics/u.s.-midterm-elections/china-issues-fade-in-us-as-midterm-voters-focus-on-prices)
 
 **Latest headlines (auto-updated):**
-- [米民主党が下院で259議席獲得 1992年上回る大勝、残り3議席](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GRXpEUkxoUFF0Um9ENWtzcHdPSGdKRHJYNjlnSTBKdDhqaHU1dE1uUWFuUVdIM0ZhbjZHc0UxaGRpYjU3ZjRHNWZHaWhpQ1JQNWtEbm1XSDZWUElHemFfRWlGLUlScU9pbE9tbw?oc=5) (日本経済新聞)
-- [米民主党が下院で２５９議席獲得、１９９２年を上回る大勝で「今世紀最大の多数派となるだろう」](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiaHJIQmFHVEZ3M1RUbGEwTUpBN05rallGVWJPaUY1MDhrazV6bkEwU2w2dHI3QU9URWxWOXNDeG45b0JqLUdOYld3TGJwd1dfbndIamdDczl4QXBrU2ZhazZR?oc=5) (読売新聞)
-- [中間選挙“大敗”トランプ政権残り2年の「決められない政治」の行方、景気対策の出遅れリスクとFRBの難しいかじ取り](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rdTQ2T2RUR3pnYTloZmI0Wl9JbnE2UzlWNmlGSkpSaV9oTGlQYlBQZnJkUkJ3NVBsWEhSM3I4dHBQSWFGbjZfdi1veXo?oc=5) (ダイヤモンド・オンライン)
 - [米中間選挙で破った「3割の壁」 トランプ政権最大の「レガシー」は](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Kczd6MFdfSUpNODJBOVo0STVEaHBfQktjdnJlam5sZXY4QlFrWXVSUnRxNVdhVWs0OUdycUhOdVF1eW16LWxmbHdJdHFPRjM0dTE2OXF5Sl82Zzg4UjF1UnQ1WVhFc00?oc=5) (朝日新聞)
+- [米民主党が下院で259議席獲得 1992年上回る大勝、残り3議席](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GRXpEUkxoUFF0Um9ENWtzcHdPSGdKRHJYNjlnSTBKdDhqaHU1dE1uUWFuUVdIM0ZhbjZHc0UxaGRpYjU3ZjRHNWZHaWhpQ1JQNWtEbm1XSDZWUElHemFfRWlGLUlScU9pbE9tbw?oc=5) (日本経済新聞)
 - [「2026米中間選挙」(3) 佐橋亮・東京大学教授](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92azVtM2VVaTVyeE1SRmFBWkplcU9PMThBblFkVVczSnFNeHNfYlQzZUt2cnczVzl0NkhVNlJHNU1zd1VuTmYwdDR6RnRDY19ENXVFS2lmdVJLY3Q5MktOTVVOU052dw?oc=5) (日本記者クラブ)
+- [中間選挙“大敗”トランプ政権残り2年の「決められない政治」の行方、景気対策の出遅れリスクとFRBの難しいかじ取り](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rdTQ2T2RUR3pnYTloZmI0Wl9JbnE2UzlWNmlGSkpSaV9oTGlQYlBQZnJkUkJ3NVBsWEhSM3I4dHBQSWFGbjZfdi1veXo?oc=5) (ダイヤモンド・オンライン)
+- [米民主党が下院で２５９議席獲得、１９９２年を上回る大勝で「今世紀最大の多数派となるだろう」](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiaHJIQmFHVEZ3M1RUbGEwTUpBN05rallGVWJPaUY1MDhrazV6bkEwU2w2dHI3QU9URWxWOXNDeG45b0JqLUdOYld3TGJwd1dfbndIamdDczl4QXBrU2ZhazZR?oc=5) (読売新聞)
 
 
 ## United Kingdom
@@ -344,8 +344,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Midterms aux États-Unis : comprendre les résultats des élections américaines avec des cartes et des graphiques](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPODlxYzFtd1d5VzlQSk11bjNZSWlMTjNEU0wzVXJEUGpkeERDX1F3SHRuaTQ3UXNLYVlVOEVhVWFyeWx3b2JiemZCOTdmZktodWQteUJwSW0ydVgtMVpUbFFhdld6ZXpHTzhxMjFnNklFUm5iZ1RvbnczSndSQ3lLWE1aeUFYVWhSYm5LdXhJZjV3eng1UzhIZFc5VHFhZVlQN1NGdWxkRExxRW1WQ3d1T3NjSk9vc3BYaW91UnNYVDRGNXZ4aElqMVhpZGdENmIwTFE4VWN3c3hQWjJRQmtuT3pfaVRWM1JyMjh2cg?oc=5) (Touteleurope.eu)
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
 - [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
-- [Etats-Unis : le vieux routier Chuck Schumer réélu à la tête du camp démocrate au Sénat](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNHdyOWMwdkZaX1pXQ2Nxa3EwYS0waGR4aHlXLXhKZERPUS1mUmtRd2EybWY2X0dhTDNIaEpPMWlCd1h5UWxoUjVET0pSMnlpRERBSWF4M3A3bFBEMzdaY1N2OU54SDJQNlNjVGRHQ3I4SWotWHUyazJwbHltNVk2ajFlWGtPRkpON0M5b0JkM1ZfMTNIempRVlpuSFJwcnVUNjNsc201NmdBQnVHU3I4RmR3LWNQaWgyaHRkOFFyN2FPM1E4Y2ZXeFlsbGp1aE5Xd2FfbENnSlFqOVNicXlNQTk0NVpyV2VtMUtsODFZS1BheVc4ZWlIZzZHYjBRbjA?oc=5) (Libération)
 - [Les démocrates reconduisent Chuck Schumer à leur tête au Sénat, malgré une fronde progressiste après les élections de mi-mandat](https://news.google.com/rss/articles/CBMipwJBVV95cUxQOG5aTXp6WHFqV3dKaWNTZkJBSG5GWFhsUFdNTnpwd1pjLU9SdUxJQlBPZ1NLdFB0VFNxUVctVXpLTGdCR0RwNHBFNS1nTGdnSmVVSWhla0h6ME11cFM5QjItQ09SSDFac29DdFNmQzRDNzR4UDFaOHI3UFVialBnaG01MjhsVi1VQ1NZbElPY2J4eWU3cDFnYVJGNDNTQnNDcmtybkR1RWZlLVM3ekJYc3VjZ3Q1S2hyc3Jmbm5TQTdQbnRha3NiUmdZclpRV2RuNU5KRldubGxWN1RXanE0MkpnVEhFYWRwek5mZEJMbm5QNEZLN1hjcm5WMkxrRXlrS1RxdUY4VUZHZGNFV0YySkpRNGpaYi1OWXFOUDhHVERFcUxYM2Nr?oc=5) (Le Monde.fr)
+- [Etats-Unis : le vieux routier Chuck Schumer réélu à la tête du camp démocrate au Sénat](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNHdyOWMwdkZaX1pXQ2Nxa3EwYS0waGR4aHlXLXhKZERPUS1mUmtRd2EybWY2X0dhTDNIaEpPMWlCd1h5UWxoUjVET0pSMnlpRERBSWF4M3A3bFBEMzdaY1N2OU54SDJQNlNjVGRHQ3I4SWotWHUyazJwbHltNVk2ajFlWGtPRkpON0M5b0JkM1ZfMTNIempRVlpuSFJwcnVUNjNsc201NmdBQnVHU3I4RmR3LWNQaWgyaHRkOFFyN2FPM1E4Y2ZXeFlsbGp1aE5Xd2FfbENnSlFqOVNicXlNQTk0NVpyV2VtMUtsODFZS1BheVc4ZWlIZzZHYjBRbjA?oc=5) (Libération)
 
 
 ## Italy
@@ -395,11 +395,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Research, studies and surveys
 
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
+- [Setting the Story Straight: Party Turnout and Voters of Color](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOGNselBGUUZZNjE1cVByM3BNX2tGV0RGemt1OGtRYUlKaU9xT25zSmhYQUtHRXQ5SWhkSk9icGg3QUllU2ZuOFZHU0ROTzRGZHlvazkwSXB4NldQRnFyR3E2RFJPMTVJdDQxMmlYd0pLbkJV?oc=5) (AAPI Data)
+- [Visualized: how Democrats swept downballot races and tipped the balance of power in the US](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2E3WnVrOWkwRmN0LUdiZjB0MFJacnVZYWFJeW1qcjc1LWphWl9OT0JBZ0o2blQxN2FmZ090b0EwUkRKR01PZS00TmV1SzREVjYyNi1USmVYZXlEN3Juc3FYUjlBWGpvN2hXYlRraXQxbzY1cVE4UmxDVjRGOUt5NG8wcU92MnN2RFBtYjhQOUZycWxzc2dFZFhZTTZCUlp4NURzRDktOGtXSEE?oc=5) (The Guardian)
 - [Midterm election analysis: Is Iowa a purple state again?](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdEoxUzVlOHBxcl9rdXpTTkcyUVJvMHV2TFA4d2FBc25ZaFpVelRoNlhkN1I2TjFfZGZtZmVjODlmT2pYSnVDaVQ4emVCUW1YYWhkWGl5UmVjMU1iek41Q0xhZEZVejluN1RNMnBTZFpwZDlxVkQ4OUJuTmlyb1FXR1NrSktGaHZFVWR3TGI5RXVja0lkY0ZDNUYxS0JneUJWQThZZXJsMWZkQ0RxdHFSclBDb204SjBXV2tzNEdra1ladHMyNVJXdXExODhpbGlmRm5CZWRlTkVsdmFVZnhlZ3plLUZLV3M?oc=5) (The Gazette)
 - [2026 House Election Results by the Numbers](https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3ZSbFdfdGpEblNNbFhlc0VJTExGYlpMYzA1VmxkcUdJY1B4YWFCdWhOOWs5LTM3TVB3Tl9YNHptTnNObDFJNTcxbFZqSlVmTGlBbjEwTjhIbXAyeHE2bG5jU0k3a2tXY3FIUDBZbWt3MS1kLTVuSlhkQ0ZsY29SdC0tZklnRnYzVldWWTdhRjNjY2NLZHJWX21waw?oc=5) (Cook Political Report)
 - [How Americans Followed the 2026 Midterm Results](https://news.google.com/rss/articles/CBMifEFVX3lxTE1TX21TRE1mb1BNYkphcXVIRzlfWXFJck5idUczeGhiRlo1RHJmdExuWDZqUDJuOUctXzRSYUsydUtlMklzUE9fSXhSZmxmWU5DWHVFdTZyWk1pOXdlRVlBR3ptVDlxektkRkJDZFY2RXRSaTZLODBnUVlwS20?oc=5) (https://ssrs.com/)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
-- [US midterm elections 2026: Our final call](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5) (Focaldata)
 
 ### Polls and forecasts
 
@@ -407,8 +407,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [US midterm elections 2026: Our final call](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5) (Focaldata)
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [2026 Mississippi Midterm Election Results](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMUprSkJTbVc5cUtIT0hsZzlyaFdMcE1mTlBnMk9rTUZmd0M3RGRzZ1hFd29CS0NsSjVhY2dscXVZMVZ2Z3VjTTBaLVZtam1DdjdOeWxjNHRGS3NvdE9VWHZ0SUMxQUZYMkphTzNsekw?oc=5) (AP News)
-- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
 - [2026 New York Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5) (AP News)
+- [2026 Arizona Midterm Election Results](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5) (AP News)
 
 ### International students and visa workers
 
@@ -425,8 +425,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [Political Law Playbook - November 2026](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkpjVHl0bHJxQmN1VjNNV1ZVMm9Sd1NEbWppZkpyeElIb0lZTTVJaEJOZmM3M1R2TVM3LXJDVVk1b21FVXhqTEJzcV9RTzIxY0lhbGNpcDhCZW9XVE5RckZfQ01VdGF2RjktanBUdHZNcHJsWWNHaG8ycmM4UDdCS2tSTm00VFBORW8zTkluVWx5U1NhdFhJUHVUV3dnb01uQy1YdHdKUDJOREZ1eTZjeFk5MENmcWRmSTBwcDJ2QlJ5Zw?oc=5) (Dentons)
 - [U.S. Midterm Elections | Process, Historic Trends, Importance, Gerrymandering, & History](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dkVGakttMENzZkdzeWdPVTB1UEtOZklRdEwtQVg3X0RwUTBwRnA3U0RxMnBXMzRiek11MHlOWXdTWWVzcjFHSGl1N3RpbDNtczhCSzZxd1dtNGV3VEE?oc=5) (Britannica)
+- [Immigration and the U.S. economy: Highlights from our webinar](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXbG94c2t0SlpfV2pieDNzWnJZd3BPYkhNazBUaUM5Zm1mN0Fuc2NrZUhiM3Z0YTdnMzdCTlRGWm5ZOEZJQXpmVV9lR0FEdjdTR0xhMlhhN3dnNzdVY2FTMmtfcFltYVlzaUFGdU9QLW10Z1lZU0hreTNYbE1OZw?oc=5) (The Journalist's Resource)
 - [Trump Demands Probe Into ‘Fake’ Economic Figures](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGRpUW5STmF4ZTFGU1puYVJKd0xyUHE4THZ6RWpIbnJobVJqd01KeDNUNDhHdUFLRmVBd2MteGhuVlRIQlBIaDN5U1ZsMXpXSmhNVzRZWVcwWUI2X01WRzZDUnRBOXVFNHJVYV85b2hnVkFRRGdxUUw0NDdjZ0FoSkExUEs3b2w1X01wLVNPVlltbUVHOEJDZ25lZ01WVjNlQkpQR3h1UjgwdktBTzAwbW9XSlJQaEk?oc=5) (Time Magazine)
-- [31% of Americans are volunteering – marking a 24-year high](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHVvRGdQcnUxT01NaUFLNE8wS0dZbU5qRUhQSGJXcVN3cWFQemMzNFVlN1BySHViS3hFR3ZOUUQ3N0d5VTVBRXZqY0EyOFZlSGRsSFlacE44T1FfWllMeXpubVIzVXZGZ3pOeHVGaUl4SmZqbDZTeFpPQmpod2JZUG9IdU9NbVlVMTRydFNxbktHVkxs?oc=5) (The Conversation)
 
 ---
 
