@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T23:25:56Z",
+ "updated_utc": "2026-12-02T23:40:56Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -781,20 +781,20 @@
     {
      "name": "Bill Hagerty",
      "party": "Republican Party (United States)",
-     "votes": 1138436,
-     "pct": 55.08,
+     "votes": 1138901,
+     "pct": 55.07,
      "party_code": "R"
     },
     {
      "name": "Marquita Bradshaw",
      "party": "Democratic Party (United States)",
-     "votes": 886974,
-     "pct": 42.91,
+     "votes": 887622,
+     "pct": 42.92,
      "party_code": "D"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee",
-   "source_revised": "2026-12-02T23:11:44Z"
+   "source_revised": "2026-12-02T23:28:43Z"
   },
   "Idaho|Senate": {
    "state": "Idaho",
@@ -1589,7 +1589,7 @@
     {
      "name": "Ned Lamont",
      "party": "Democratic Party (United States)",
-     "votes": 772249,
+     "votes": 772250,
      "pct": 59.56,
      "party_code": "D"
     },
@@ -1602,7 +1602,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Connecticut_gubernatorial_election",
-   "source_revised": "2026-12-02T19:51:40Z"
+   "source_revised": "2026-12-02T23:36:32Z"
   },
   "Tennessee|Governor": {
    "state": "Tennessee",
