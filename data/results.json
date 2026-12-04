@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T18:44:26Z",
+ "updated_utc": "2026-12-04T18:59:26Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -742,7 +742,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Virginia",
-   "source_revised": "2026-11-27T19:52:28Z"
+   "source_revised": "2026-12-04T18:51:49Z"
   },
   "Colorado|Senate": {
    "state": "Colorado",
@@ -1674,20 +1674,20 @@
     {
      "name": "JB Pritzker",
      "party": "Democratic Party (United States)",
-     "votes": 2575452,
-     "pct": 60.82,
+     "votes": 2582134,
+     "pct": 60.79,
      "party_code": "D"
     },
     {
      "name": "Darren Bailey",
      "party": "Republican Party (United States)",
-     "votes": 1516799,
-     "pct": 35.82,
+     "votes": 1520909,
+     "pct": 35.81,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Illinois_gubernatorial_election",
-   "source_revised": "2026-12-04T09:24:05Z"
+   "source_revised": "2026-12-04T18:52:58Z"
   },
   "Oklahoma|Governor": {
    "state": "Oklahoma",
