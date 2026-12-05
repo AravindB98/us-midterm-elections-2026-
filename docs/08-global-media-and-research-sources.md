@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-05T17:01:28Z**.
+> Latest headlines refreshed: **2026-12-05T17:16:28Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -50,7 +50,7 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
+- [2026 Mississippi Midterm Election Results](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMUprSkJTbVc5cUtIT0hsZzlyaFdMcE1mTlBnMk9rTUZmd0M3RGRzZ1hFd29CS0NsSjVhY2dscXVZMVZ2Z3VjTTBaLVZtam1DdjdOeWxjNHRGS3NvdE9VWHZ0SUMxQUZYMkphTzNsekw?oc=5) (AP News)
 - [Plurality wins in the 2026 midterms](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GS1FFbEZoaFd6NDlYTzFwZ1lPZ25TX01JSDgxQXkwVzh1a25CQzdJaHYzOUNrWllwN0NhUkVCNi11QkNsTlNoSXdVUlBiOEJ2ZW10N0RxVzhnTVJCTG45a0NtTFRTMmtY?oc=5) (FairVote)
 
 
@@ -164,8 +164,8 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
-- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Excitement As Four Nigerian-Americans Win US Midterm Elections](https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNGQWtfOFQtOUlibGFla09SZnY0NTREaUFIMVliclNHOGRNMFhjYnlaQ1ZSSHJOaWZoMEl3M2hlTDJkcWJsSzZSRlBvOE5rUFl1dTBhcXZpNFduU2gybXNTTlNVMHRYMG5lVi1iZzB3ejIwamhKM1RvNHpkcVVyaGtoak1OZWRRcGdzMkx3?oc=5) (LEADERSHIP Newspapers)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
 - [Democrats secure 260 seats in US House – the most in more than 30 years](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjUzMW9aS1N5ZmtwZ2lJb0pQRWhVTHNsUjVpbEJSaFFNNy1EZTlteUV0cC1WcXhKeHdHUEhzS1NXc3hOaVUxZ2dXaGMxSmJPemxYeEo2MlVJZjVjZ19KcGtQOFhzQnRvcTBWMmVjX2t3VGR1c1pGVTZkT3NSQjJGVU1aSUNFQ1RMOTRzb2prQjBKTm9pZENRT0hfRjZmQWJEdWFkUjB4UmJ2SjBxV3dN0gG0AUFVX3lxTE55UkF0Z0VDSkxJNF9TUmI0SUhYeGpZdklhbGFOMFcwdFdqQWpEbEM2aDZLZ1BtbkljWkU4T2ZpMFRqZ3NOM1RtdVotZllZc2hzbDkxd0NaZnRQMzVkYVdPZXZPb01CLTlOeE5CdkFqYmpERWp2U25tcEd4YTZ4NmVXTjR1cl9EazNvMnFMX1VUVnJhRHVoOWx4QUdHX185blVVS1p3aFdGNHR6TjJQaVVvRmI4ZQ?oc=5) (Al Jazeera)
 
@@ -342,8 +342,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 
 **Latest headlines (auto-updated):**
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
-- [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
 - [Après les élections de mi-mandat](https://news.google.com/rss/articles/CBMibkFVX3lxTE1QT3NYdmNZQnVrQ1R2NHhkSmMxOHpIeTZYSV8tMXY4X1k3NktQZlpqSXBqSVhoRlktMFN0WFpsa3NuajlLN1NKYnExQTFPSmpXaEJJVGktSm1sc2tlN3FqRzdJUmM2RVhMUUlyWVB3?oc=5) (IRIS - Institut de relations internationales et stratégiques)
+- [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
 - [Résultats des midterms 2026 : la carte interactive État par État](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3RMT0V3MXFPNktvQ0RraTBiTXo5V0h0YnJrTHNDRjlCT2k1MWRzNy1fQ04tQlEzYWVvdmZiS1hvejZyZ0ZJTEZ2Y2xuVjZYbDdjM1ZNVUU4aXJicE5zVmZFU0hKU242NXNUdXVJdlV1WGtWODVxMGtZVjMtMEZxQmh1NlFTYTNO?oc=5) (France 24)
 - [Élections américaines de mi-mandat 2026 - Carte des résultats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzkyYzFscE1RZ3EzZ1pSYnMyNGtQZmh2LTNfMHp4YW1sekVabnhuZEJSTXlSR1NyUjYwN3hfdUhINDFfU0xnTDZ6a0VMWGRPOU5neFBBQnhXbVZQZW9fd2VEUWU4NUhBN1QyYzdrZDFPdDVzaW1pVklLTXZKNldmbkxn?oc=5) (RFI)
 
@@ -422,7 +422,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Census and election data
 
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
-- [Yesterday, WA Secretary of State and I certified the Nov 2026 election results for Washington state. It's an important moment showing our democracy at work. I want to thank everyone who voted, and our 39 county auditors, their staffs, and the many volunteers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbThSMlhFM1ZxekFmYVVuWjZyc3ZfUWJLeF96dHdfTXMzS0dsT0dvNHNlRjFWSDlwU0dsaUswd3d1VDRudnprN1lIakZTMG41VzgyY2xfOUFYQ1pZdUs5VjJGQWRDY1ZwcTYtN1ExT19OQ1ZpUjVPeWZQTG85YWdZbW5OTXk5MVlPMlBXNUNxWTFVQzUydXVadko5Qm9zWVZ4UUNjS3RUQTJnSGt5NngxU25PVFBjekNUdTVoZHhsbjZ6RHdpWVU4WTBKTFI3S2h4Mzc2bWRfclQ?oc=5) (Facebook)
+- [Yesterday, WA Secretary of State and I certified the Nov 2026 election results for Washington state. 
+
+It's an important moment showing our democracy at work. I want to thank everyone who voted, and our 39 county auditors, their staffs, and the many volunteers who ensure that our elections are run safely and securely and that your votes are counted and voices heard.  
+
+Secretary Hobbs and I also got the chance to talk some Washington political history trivia — video from the event on TVW.](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbThSMlhFM1ZxekFmYVVuWjZyc3ZfUWJLeF96dHdfTXMzS0dsT0dvNHNlRjFWSDlwU0dsaUswd3d1VDRudnprN1lIakZTMG41VzgyY2xfOUFYQ1pZdUs5VjJGQWRDY1ZwcTYtN1ExT19OQ1ZpUjVPeWZQTG85YWdZbW5OTXk5MVlPMlBXNUNxWTFVQzUydXVadko5Qm9zWVZ4UUNjS3RUQTJnSGt5NngxU25PVFBjekNUdTVoZHhsbjZ6RHdpWVU4WTBKTFI3S2h4Mzc2bWRfclQ?oc=5) (Facebook)
 - [What Happens When Women Have a Seat at the Table](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3F5Z1NwUi1EUGFTOWlrbmdLYWE2dTZXLWN4RFNXSUZ0bDdRUGhPZFRTaXNOdzcxTnlvUXliYWMyUmJYcFE1VF9BekFkOHZ5OUxfek5jVlFKbzRQZFpRb3ptZmYycl9NVGRQaUx5Vi1tUUdrOU5WSVdZXzNyVklDNE8tN0Y4RWpkaE0tUmFR?oc=5) (Time Magazine)
 - [Immigration and the U.S. economy: Highlights from our webinar](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXbG94c2t0SlpfV2pieDNzWnJZd3BPYkhNazBUaUM5Zm1mN0Fuc2NrZUhiM3Z0YTdnMzdCTlRGWm5ZOEZJQXpmVV9lR0FEdjdTR0xhMlhhN3dnNzdVY2FTMmtfcFltYVlzaUFGdU9QLW10Z1lZU0hreTNYbE1OZw?oc=5) (The Journalist's Resource)
 - [Political Analyst Discusses 2026 Midterm Results](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVpYUFRlNmtPeXlGU0lmRWRGczJkbm13QWxFNncyT1BiWERrM0tzdVBvT3dGbXd6Mm9BMGEwX0VpRjJKZ1duV3lPaDNuQkswRTh6LWtDN2lBZ2NaWnFfbVZSTDR6a2pwcEtlMUc4NGhEWnBFTzBkeUtwZFVpbm1NWU1hMFJ2S1dCYl9JQm9B0gGTAUFVX3lxTE9PQ2tfWmViVHdGVnpUVGpxaUxnUFVmSncyNHpZVG5YdGVXLVVpaXlNcmhTY3dpRktBQVdsOVh1ZlFqVDZ3N0U5QjdWWEpYR0otdXM4S21BNTM5RW0xTWN6VFp5dWtfZ2ItUElaajRHSnR4TzJSbFVsZWJIb2Z6d09Pam1WbnFwN0laeXVjQWxRU3hSdw?oc=5) (South Kern Sol)
