@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-05T03:15:26Z**.
+> Latest headlines refreshed: **2026-12-05T03:30:25Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -95,11 +95,11 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 **Verified 2026 midterm coverage:** [CGTN: Voters focused on economy, U.S. global conflicts ahead of midterms (May 1, 2026)](https://newsus.cgtn.com/news/2026-05-01/Voters-focused-on-economy-U-S-conflicts-ahead-of-Midterm-elections-1MMcEg8ZI2Y/share_amp.html)
 
 **Latest headlines (auto-updated):**
-- [2026美国中期选举](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc3N2QVYyT29uVHh3OUJoQUF1dUgtUjhEOUZRaVJ4bHZLWmwyeWV5VFFqZktxb3p3cVFvNXVQLXBvSWlRQzlTS2Fua2wtc3U1V0hTSzZwLXJHRXNKUUE?oc=5) (美国之音)
 - [美国中期选举与制度性纠偏](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95ZU1PX3ZSMnJFMzAtUEh5UzFNeHh5d240bDZXSmdJWnlsZy1oMG1FbjA1amFubElzWlZGWnVabmJva3NOb1cxYlJIM3Bzd1c2alZZUk9EQXJfSXBOeW55Vjln?oc=5) (财新)
 - [列国鉴丨记者观察：中期选举后 美国两党重新布局](https://news.google.com/rss/articles/CBMid0FVX3lxTE8xS1FZVHhUYjQydlRtVC1HZUxTb19EdWw3NDR4WmtKeXFuZEQ2N2N2bGZUTVNCc0tqTmU5UTgwYUREYUZSOTBUVFVFR3hrWXFEa2ZkX2NqSDQ2SE45SFdzQ3h0NFpHTEVOcEw5N0FXMzBUYkE1LWFF?oc=5) (新华网)
 - [中期选举脚步渐近 特朗普酝酿“大招”：据悉考虑削减资本利得税](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42RjZHWU1Jd2JsZE1JVThUZHhOZHhabkZhWmM5NXJwdGNIVDEwNzVsRUM0QXdkX1BlTkw2UUZ3WkJ4Ym5YYnJiRw?oc=5) (财联社)
 - [美国中期选举后共和党失利与民主党夺回国会，特朗普影响力受挫，两党对华科技管制趋紧](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WVEVZdTJuWjZqSGRRT2RrWW5HcmFSNUVyWVg1MDkzaGhWMm5EY3VndmhIMmh5V0thLVd2eXdxUEZveVF4X2ltWGIxRWNXMGVvUXBnWA?oc=5) (虎嗅网)
+- [美国中期选举结果如何影响特朗普政府的关税和贸易议程？｜全球贸易观察](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRWdwTWl6TlNPWUgyTkRtdDJ1THZ5a0plMkVFS1ZEcFRSNldOY010aEgyalRwd0xnNlZWbU1KOWhPQTJNTTRTRWJUOXJXVlZ1QzZV?oc=5) (第一财经)
 
 
 ## Indonesia
@@ -276,8 +276,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [DPAM: Nach den US-Zwischenwahlen rückt Resilienz in den Fokus | Investments | Aktuell](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVplM2RXQk4zbzNpNnMxVW9vcUdvekplVV9GSHktYUM1U19DUm9zc1o2VmpDRFdzeGM5UVAtQ1plYTVBQ2xQV1JrSVlhc2ZRWDZiVHlRTDlPODVsNTk2V2RjYUhaZUJaY1dseUhuN2V5bVFoMGtMcXVmaXRPNVBrMmIzY0U3UmJTTGs3SXVrS1NzR1ltYzQ4MHprakJBT3VDQm1LVmdrVQ?oc=5) (investrends.ch)
 - [Zwischenwahlen USA: US-Demokraten wählen neuen Mehrheitsführer](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpHeENXLXZ4MzlNVE9SVTdiT3JvREl2U014bU9ya29OUmpHN1NiUXd3bnJQckR0ZHBCcUFfLWdDcmU2c1BfaW9XNVhIdU5JMGlMSDBFdkNJMFFkT2t1V3Y3aGpCTlZja2JZeGpvMURCVF9BSDdJZ3Qyc1Y1S21jRW5WLUFTbXYyNjN6UXdB?oc=5) (FAZ)
 - [Nach verlorenen Midterms: JD Vance fordert Republikaner auf, nicht länger »Wunden zu lecken«](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMHZuMEN0N3pGejhaTWdPYlp3bkVhU3Z0clA4d1EtbmctRlNUSllVOEtBbktLWmFiRUw0VUplR09kWjFCR0pjZHZoS2IxaXkxeWIzOFJGVUExTGszYmRwTi00UzJfNGh5SFNWRy13STB1ZEhTV2ZHTG9odVVQMUpXVlZQcHVYRFhVeFZUSm9LUkszZ1dVSU5hOEtSWlFQbGxPelh0bE5QcUJZbC12eGNQMkZEVzdLbVlLRDZZYTVTeDhkaHV6TW1mcnF6X1dyMlpwQ2RIZC1YeV9QbFdHaE80RmN3?oc=5) (Spiegel)
-- [US-Midterms stehen an: So entwickelte sich der S&P MidCap 400 rund um die Zwischenwahlen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRaWXpIV1hmVmVGb0E5dDctOUd3ZFBmVkM4UzNZbzlTVnkzSXJMRThjR0t4S0d0M2IweFNoZEhLaG9vME5CQVBDMXVWdVpWZWVFc3hwVHdnNEpHbU1KeGt5ZEZ2RWhiVHpjbTNiVXMtaVJDZUFXWlZ6T2lTWGpkQ2tQY1RGd3hPV3BkUmhqZkYtWUE0cWZkZmN1V3p5a0RtMWY2ZHpDMDZPaHhGMTBSVHNlcUMySmVSbTAxYTdUZ3YwQ0RXaEpCLQ?oc=5) (ETF Stream)
 - [Tucker Carlson & Co. rechnen mit Trump ab: Dieser Vergleich dürfte ihn schmerzen](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkViVUVDWmFpZTlLUEVPbzNUMG5PckxvLUg5cFozamRfSjNzdnNMNm5LMzdBdG9SOXVHck5TVklhU05ObWlMcllMWGRFUUdGRENUZUx4ZHh2Rmx4dmZNSHF1YlRWeDI5cUwxNE5xVDJ1TW1Ha3VBUTlrM0pTcU1NMzhGWWN5djY3Y2R3ZDNaWkVzTmR6V2hqSUVhdlZHdXlYNm9qdVlR?oc=5) (der Freitag)
+- [«Lame Duck Session» im US-Kongress: Lahme Enten in Washington](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTG9ZWFFGdl9adVdac1p1dVpHVTVtMHpMMXdwUkxMaVFSZXM1TUI0WlU4RUFUMkNHWXpzbzBkSTlRR0pBUWZYMTI1TDhCOEZzNVllcERYZURUYVc4b3BHZFdwd0tsQXRHUTF2SnhtZEstbTdjRFl3NHU0TU05dEFxazV6OGRxeHdCQmNsYlBwbGg0djVCR0dCNkJyQUR6ckVYaTFUY1JlUGRVQQ?oc=5) (SRF)
 
 
 ## Japan
