@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-05T03:00:26Z**.
+> Latest headlines refreshed: **2026-12-05T03:15:26Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -276,8 +276,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [DPAM: Nach den US-Zwischenwahlen rückt Resilienz in den Fokus | Investments | Aktuell](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVplM2RXQk4zbzNpNnMxVW9vcUdvekplVV9GSHktYUM1U19DUm9zc1o2VmpDRFdzeGM5UVAtQ1plYTVBQ2xQV1JrSVlhc2ZRWDZiVHlRTDlPODVsNTk2V2RjYUhaZUJaY1dseUhuN2V5bVFoMGtMcXVmaXRPNVBrMmIzY0U3UmJTTGs3SXVrS1NzR1ltYzQ4MHprakJBT3VDQm1LVmdrVQ?oc=5) (investrends.ch)
 - [Zwischenwahlen USA: US-Demokraten wählen neuen Mehrheitsführer](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpHeENXLXZ4MzlNVE9SVTdiT3JvREl2U014bU9ya29OUmpHN1NiUXd3bnJQckR0ZHBCcUFfLWdDcmU2c1BfaW9XNVhIdU5JMGlMSDBFdkNJMFFkT2t1V3Y3aGpCTlZja2JZeGpvMURCVF9BSDdJZ3Qyc1Y1S21jRW5WLUFTbXYyNjN6UXdB?oc=5) (FAZ)
 - [Nach verlorenen Midterms: JD Vance fordert Republikaner auf, nicht länger »Wunden zu lecken«](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMHZuMEN0N3pGejhaTWdPYlp3bkVhU3Z0clA4d1EtbmctRlNUSllVOEtBbktLWmFiRUw0VUplR09kWjFCR0pjZHZoS2IxaXkxeWIzOFJGVUExTGszYmRwTi00UzJfNGh5SFNWRy13STB1ZEhTV2ZHTG9odVVQMUpXVlZQcHVYRFhVeFZUSm9LUkszZ1dVSU5hOEtSWlFQbGxPelh0bE5QcUJZbC12eGNQMkZEVzdLbVlLRDZZYTVTeDhkaHV6TW1mcnF6X1dyMlpwQ2RIZC1YeV9QbFdHaE80RmN3?oc=5) (Spiegel)
+- [US-Midterms stehen an: So entwickelte sich der S&P MidCap 400 rund um die Zwischenwahlen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRaWXpIV1hmVmVGb0E5dDctOUd3ZFBmVkM4UzNZbzlTVnkzSXJMRThjR0t4S0d0M2IweFNoZEhLaG9vME5CQVBDMXVWdVpWZWVFc3hwVHdnNEpHbU1KeGt5ZEZ2RWhiVHpjbTNiVXMtaVJDZUFXWlZ6T2lTWGpkQ2tQY1RGd3hPV3BkUmhqZkYtWUE0cWZkZmN1V3p5a0RtMWY2ZHpDMDZPaHhGMTBSVHNlcUMySmVSbTAxYTdUZ3YwQ0RXaEpCLQ?oc=5) (ETF Stream)
 - [Tucker Carlson & Co. rechnen mit Trump ab: Dieser Vergleich dürfte ihn schmerzen](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkViVUVDWmFpZTlLUEVPbzNUMG5PckxvLUg5cFozamRfSjNzdnNMNm5LMzdBdG9SOXVHck5TVklhU05ObWlMcllMWGRFUUdGRENUZUx4ZHh2Rmx4dmZNSHF1YlRWeDI5cUwxNE5xVDJ1TW1Ha3VBUTlrM0pTcU1NMzhGWWN5djY3Y2R3ZDNaWkVzTmR6V2hqSUVhdlZHdXlYNm9qdVlR?oc=5) (der Freitag)
-- [«Lame Duck Session» im US-Kongress: Lahme Enten in Washington](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTG9ZWFFGdl9adVdac1p1dVpHVTVtMHpMMXdwUkxMaVFSZXM1TUI0WlU4RUFUMkNHWXpzbzBkSTlRR0pBUWZYMTI1TDhCOEZzNVllcERYZURUYVc4b3BHZFdwd0tsQXRHUTF2SnhtZEstbTdjRFl3NHU0TU05dEFxazV6OGRxeHdCQmNsYlBwbGg0djVCR0dCNkJyQUR6ckVYaTFUY1JlUGRVQQ?oc=5) (SRF)
 
 
 ## Japan
@@ -299,9 +299,9 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 **Latest headlines (auto-updated):**
 - [米中間選挙、民主党得票数が3割上回る 反トランプうねり52年ぶり大差](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZNWVfdF9tRjdlM2p5ZTdzekJpZDhlUG92NG83WlJYTTRjQ0kxc0hlbThJVmh5alB4eWZIYXpvcTRSZHpwRVJyUTk3UF94S0FTMGtkem9aRHJPMkt3RldkZXdaX0VlR1MzMXIzeQ?oc=5) (日本経済新聞)
 - [共和党大敗、それでも「米国第一」は終わらない 中間選挙から読む「トランプ後」と日本の針路](https://news.google.com/rss/articles/CBMiakFVX3lxTFB1akdXRUgxLXpRRnVGR2hqMFFQMFN5RWVFYUNMcEV3MHVLWlgtdW9nMmJ0VHprWXA5b05VWk9xLU5OS0NyYjRRVW4tSUhRdVhrWmZQcjdGSWRScFFzd09rbndDdVUwUWZwWGc?oc=5) (MRI 三菱総合研究所)
-- [トランプ大統領が「不正選挙」戦術を封印せざるを得なかったほどの敗北…アメリカ中間選挙の深層](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15UzNhMjZuN0k1WWlWb1ZvS1RMWlRXallUS0J5cFpGcTZCUDM4ZEx4ZXJDS3N3QTFsTmtkeGdCSFhuenktWGROa3pEMzJmZ05SYmlj?oc=5) (東京新聞)
 - [米中間選挙で民主党が上下両院を奪還…データセンターへの反発がアメリカのAI開発を鈍らせ、株価乱高下を招く理由](https://news.google.com/rss/articles/CBMif0FVX3lxTE9TT2wzZVZJNGJBN2ljdTFablhSV1VYanQ5UGlpMjRsUTU3RFBVc3M5TTZwd1dJVTljQm8yS3JNSWF6WTZMdFJUNkpFNWJ5VUJNb2QzR3R4TkI0RzVreGlheTBvd2ZFbE5uXzdMdEhRTk9QR2RFSjMycDFFdnlKR0k?oc=5) (Yahoo!ニュース)
 - [「米中間選挙での共和党大敗と戦争の影響」 中東フラッシュレポート（2026年11月前半号）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HUjQ5RDVlcEFHbWRIY0dmQ3Q0NktfcC1BUnNaMEpHZ1AySUlwUWZ1WFpXYUlrTzZ6ZDBaTUdBSEMzSlNndTFHX0xxMkIxbjZsME5FNGx2Mjh2ZEZGSGR1cw?oc=5) (住友商事グローバルリサーチ)
+- [トランプ大統領が「不正選挙」戦術を封印せざるを得なかったほどの敗北…アメリカ中間選挙の深層](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15UzNhMjZuN0k1WWlWb1ZvS1RMWlRXallUS0J5cFpGcTZCUDM4ZEx4ZXJDS3N3QTFsTmtkeGdCSFhuenktWGROa3pEMzJmZ05SYmlj?oc=5) (東京新聞)
 
 
 ## United Kingdom
