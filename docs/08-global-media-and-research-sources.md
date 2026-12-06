@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-06T00:17:23Z**.
+> Latest headlines refreshed: **2026-12-06T00:32:23Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -119,9 +119,9 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 **Latest headlines (auto-updated):**
 - [Pilkada Jadi Pemilu Sela](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm93Z19NeDgwTTNpMGY5YXJ0d1RlTTgyeUZqU3luQWlVaDhTNVdEYUQ2TjZMYjhvN3Y2MVdCd0NDMy1EUjNZRkd0cVNJRWdzcnlSSk9tMG5mdHZYaW1aQjBTRDcyRHlDUzVyeTB2VFJQTFRjNzNldFpyRHZORXBSNUN1VmNiMWZDT0JDeHpiRQ?oc=5) (Kompas.com)
 - [Trump Dihukum Pemilih! Partai Republik Keok di Pemilu Sela, Demokrat Kuasai DPR dan Senat](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFoxbHZQTThnT1RXbHdrdnNUVms3NEptWnFIcXRZdVRtckl0U3FHcWp1UkVBYXgzTEtWWkdURzA0blRBdzlRMlhiWHVKem1ESkJZTWFqR08tWU5nb0llR0FnaTN0Rnp6TnVmM2w2d2RCd1FlRW50bm03Y0lWLXJ3cHlhZUhJQ25TaGZ2Zkk1akw3VzY4Y05Kb1VEOC00SVluTWNTT3FldmdvLTRnQXZEd3JDVzc?oc=5) (Mediakarya.id)
-- [Elon Musk Kucurkan Rp8,95 Triliun untuk Pemilu AS, Siapa Penerima Terbesarnya?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXZXbUl2TFI0QXdodWtVdFcyUDlXRFNwaTJLYmhobjFCVFFqRDZVeW1XdnNWeWtxZl9kamdOa251elZucnpVQ3pMTGlIWjFscklOdjI3QU1ENG0zeldtV3Y3WmtKWHVJc3I4b2xENHdPRlNNdnljQmdOZXAyV19GQkFJbVBrSnV5ZlFCUUVLT1ItMW12cDJWYVN4dTVTMTNFUGIySVBmdS1HeWFNZGthY3ZPeW9SQdIBqAFBVV95cUxQbHI5NXM0bmhhUGZLX3N0M1BwTDViNHZQN1NIVHhFMFd4ZUdiVWtoRm41MGVleHBsemZzVGF0WExfekpoRm9ob0FFd2kyYWUyekgyeEpwbFM0X0U1X3JyOVZnZnJrMk1tSUh3b1R4VkN4WjQ5aUNBNDFIMUZBalF2dzFPNXpvWHl5dUpLeXdJWmdJODRodG45SDVSeEZWTGlVZ1BlRktzTnM?oc=5) (kontan.co.id)
-- [Presiden Brasil Sangat Bahagia Kubu Netanyahu dan Trump Tumbang](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0gweGRyRWJILXkza1Uyb3g4eXpJaUVBRzZYZi1qY3JWekw4bURrUEgwMm5ET1J4cDVEYUJMb0R1U1RoOWFFd0xhNWhDbmREQUdVbEVLTkVCM2JRLU0zZmRqN2hybU44YWVRX0VEbXZwQzY5bjJlOHJXTE40VTE3UUV1UXRrRjNfLWtwZmcyTQ?oc=5) (suaraislam.id)
-- [Demokrat Rebut Kursi Senat AS dan Guncang Pasar Global](https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmd5aGpUR3pfVmVWeEh4ZV9sY3pPVjMyeVZxOUw3ZWh3SzdQOEJrWFVwbjRTcWF1dDZLcjJCeWpLazNZZHdIcHhtSGtLSjA3TGdER1Q1eW1BZTg5Qkt4dGpqd2RBQlVzNlNaNndWeDUxa3VmWXJFY2NQMmFVcWpNaVRMdXE0Zw?oc=5) (Lensa Hukum)
+- [Harga Minyak Dunia Turun 20 Persen Sepanjang November](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fblk4RDRLNFVaeV9YNE1PYWp0NTZhSGZCUi1jQ2hYaU9sd3BBcmdyaVpvNlVGczRmenYwc1pOSHh4YTBDaWlqaGJSZEYxenpLeVFYTUkzYmJaT0FnMk0xZmlMM04xamZD?oc=5) (www.suaralandak.co.id)
+- [IHSG Berpeluang Lanjut Rebound pada Perdagangan 3 November](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMzhQSVlXTlBLZExtZUNUbDJPdWctLWJYcUVtWEFQTjRRc0xuV3VGblZVM1lFQmc1N201TXFVd2Rhc2ZVcEVYZ29xRWJyVVdTWWFJ?oc=5) (شبكة تواصل الإخبارية)
+- [Kapal Tanker Rusia Putar Balik, Pengiriman 300.000 Barel Solar Gagal](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KdTMwakJjQjlUOFUwYnVMdGViMTJKQ2FxYV9TQ3VTZHdkNDBJVkVqLXI1QzhrOXdYUExFVGhWZ0pWV2kxNG5Icnk5NTVxNXp0WURB?oc=5) (شبكة تواصل الإخبارية)
 
 
 ## Pakistan
