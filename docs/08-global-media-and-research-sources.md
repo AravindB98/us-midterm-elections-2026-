@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-06T04:47:25Z**.
+> Latest headlines refreshed: **2026-12-06T05:02:24Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -49,9 +49,9 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 **Latest headlines (auto-updated):**
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [Plurality wins in the 2026 midterms](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GS1FFbEZoaFd6NDlYTzFwZ1lPZ25TX01JSDgxQXkwVzh1a25CQzdJaHYzOUNrWllwN0NhUkVCNi11QkNsTlNoSXdVUlBiOEJ2ZW10N0RxVzhnTVJCTG45a0NtTFRTMmtY?oc=5) (FairVote)
+- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 
 
 ## India
@@ -74,8 +74,8 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [US Midterm Elections Results 2026, Democrats Lead in House Race](https://news.google.com/rss/articles/CBMigwFBVV95cUxQczdRT0lDVW5mZ0JOQzM2VmJlZEF1TE9nUm8wY3lsR19fdkdJTG1sTW1NTjgzTGlmZEZFXzZWTTB6VzhHLUUwS1pwampUVVRLdXFxN0tLSjNJamFxaFhzSW5PcmxSYWQ2ZUw5cUNHNkhtR290VWoxM1VYUHlQWWkyNzF4Zw?oc=5) (Vajiram & Ravi)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
-- [US midterm elections: comment](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNcW56VVZjWnJ3Um9VVHNxUFdZNkdMV1plU052a2xhRzhXZXdYdl9TV2FDM3BjVkhWLTBQS09tOV9TenJyNE15YWZZRFViUzVjUm92WjhUVjdYQW5GX0kyZmFLbmZDX3lyLUxCOG9zMkVZTk1BdDZ4eHdWTQ?oc=5) (Energy & Climate Intelligence Unit | ECIU)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
+- [US midterm elections: comment](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNcW56VVZjWnJ3Um9VVHNxUFdZNkdMV1plU052a2xhRzhXZXdYdl9TV2FDM3BjVkhWLTBQS09tOV9TenJyNE15YWZZRFViUzVjUm92WjhUVjdYQW5GX0kyZmFLbmZDX3lyLUxCOG9zMkVZTk1BdDZ4eHdWTQ?oc=5) (Energy & Climate Intelligence Unit | ECIU)
 
 
 ## China
@@ -119,9 +119,9 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 **Latest headlines (auto-updated):**
 - [Pilkada Jadi Pemilu Sela](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm93Z19NeDgwTTNpMGY5YXJ0d1RlTTgyeUZqU3luQWlVaDhTNVdEYUQ2TjZMYjhvN3Y2MVdCd0NDMy1EUjNZRkd0cVNJRWdzcnlSSk9tMG5mdHZYaW1aQjBTRDcyRHlDUzVyeTB2VFJQTFRjNzNldFpyRHZORXBSNUN1VmNiMWZDT0JDeHpiRQ?oc=5) (Kompas.com)
 - [Trump Dihukum Pemilih! Partai Republik Keok di Pemilu Sela, Demokrat Kuasai DPR dan Senat](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFoxbHZQTThnT1RXbHdrdnNUVms3NEptWnFIcXRZdVRtckl0U3FHcWp1UkVBYXgzTEtWWkdURzA0blRBdzlRMlhiWHVKem1ESkJZTWFqR08tWU5nb0llR0FnaTN0Rnp6TnVmM2w2d2RCd1FlRW50bm03Y0lWLXJ3cHlhZUhJQ25TaGZ2Zkk1akw3VzY4Y05Kb1VEOC00SVluTWNTT3FldmdvLTRnQXZEd3JDVzc?oc=5) (Mediakarya.id)
-- [Elon Musk Kucurkan Rp8,95 Triliun untuk Pemilu AS, Siapa Penerima Terbesarnya?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXZXbUl2TFI0QXdodWtVdFcyUDlXRFNwaTJLYmhobjFCVFFqRDZVeW1XdnNWeWtxZl9kamdOa251elZucnpVQ3pMTGlIWjFscklOdjI3QU1ENG0zeldtV3Y3WmtKWHVJc3I4b2xENHdPRlNNdnljQmdOZXAyV19GQkFJbVBrSnV5ZlFCUUVLT1ItMW12cDJWYVN4dTVTMTNFUGIySVBmdS1HeWFNZGthY3ZPeW9SQdIBqAFBVV95cUxQbHI5NXM0bmhhUGZLX3N0M1BwTDViNHZQN1NIVHhFMFd4ZUdiVWtoRm41MGVleHBsemZzVGF0WExfekpoRm9ob0FFd2kyYWUyekgyeEpwbFM0X0U1X3JyOVZnZnJrMk1tSUh3b1R4VkN4WjQ5aUNBNDFIMUZBalF2dzFPNXpvWHl5dUpLeXdJWmdJODRodG45SDVSeEZWTGlVZ1BlRktzTnM?oc=5) (kontan.co.id)
-- [Presiden Brasil Sangat Bahagia Kubu Netanyahu dan Trump Tumbang](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0gweGRyRWJILXkza1Uyb3g4eXpJaUVBRzZYZi1qY3JWekw4bURrUEgwMm5ET1J4cDVEYUJMb0R1U1RoOWFFd0xhNWhDbmREQUdVbEVLTkVCM2JRLU0zZmRqN2hybU44YWVRX0VEbXZwQzY5bjJlOHJXTE40VTE3UUV1UXRrRjNfLWtwZmcyTQ?oc=5) (suaraislam.id)
-- [Demokrat Rebut Kursi Senat AS dan Guncang Pasar Global](https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmd5aGpUR3pfVmVWeEh4ZV9sY3pPVjMyeVZxOUw3ZWh3SzdQOEJrWFVwbjRTcWF1dDZLcjJCeWpLazNZZHdIcHhtSGtLSjA3TGdER1Q1eW1BZTg5Qkt4dGpqd2RBQlVzNlNaNndWeDUxa3VmWXJFY2NQMmFVcWpNaVRMdXE0Zw?oc=5) (Lensa Hukum)
+- [Harga Minyak Dunia Turun 20 Persen Sepanjang November](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fblk4RDRLNFVaeV9YNE1PYWp0NTZhSGZCUi1jQ2hYaU9sd3BBcmdyaVpvNlVGczRmenYwc1pOSHh4YTBDaWlqaGJSZEYxenpLeVFYTUkzYmJaT0FnMk0xZmlMM04xamZD?oc=5) (www.suaralandak.co.id)
+- [IHSG Berpeluang Lanjut Rebound pada Perdagangan 3 November](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMzhQSVlXTlBLZExtZUNUbDJPdWctLWJYcUVtWEFQTjRRc0xuV3VGblZVM1lFQmc1N201TXFVd2Rhc2ZVcEVYZ29xRWJyVVdTWWFJ?oc=5) (شبكة تواصل الإخبارية)
+- [Kapal Tanker Rusia Putar Balik, Pengiriman 300.000 Barel Solar Gagal](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KdTMwakJjQjlUOFUwYnVMdGViMTJKQ2FxYV9TQ3VTZHdkNDBJVkVqLXI1QzhrOXdYUExFVGhWZ0pWV2kxNG5Icnk5NTVxNXp0WURB?oc=5) (شبكة تواصل الإخبارية)
 
 
 ## Pakistan
@@ -164,10 +164,10 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
-- [Excitement As Four Nigerian-Americans Win US Midterm Elections](https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNGQWtfOFQtOUlibGFla09SZnY0NTREaUFIMVliclNHOGRNMFhjYnlaQ1ZSSHJOaWZoMEl3M2hlTDJkcWJsSzZSRlBvOE5rUFl1dTBhcXZpNFduU2gybXNTTlNVMHRYMG5lVi1iZzB3ejIwamhKM1RvNHpkcVVyaGtoak1OZWRRcGdzMkx3?oc=5) (LEADERSHIP Newspapers)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [US midterm elections: comment](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNcW56VVZjWnJ3Um9VVHNxUFdZNkdMV1plU052a2xhRzhXZXdYdl9TV2FDM3BjVkhWLTBQS09tOV9TenJyNE15YWZZRFViUzVjUm92WjhUVjdYQW5GX0kyZmFLbmZDX3lyLUxCOG9zMkVZTk1BdDZ4eHdWTQ?oc=5) (Energy & Climate Intelligence Unit | ECIU)
+- [Excitement As Four Nigerian-Americans Win US Midterm Elections](https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNGQWtfOFQtOUlibGFla09SZnY0NTREaUFIMVliclNHOGRNMFhjYnlaQ1ZSSHJOaWZoMEl3M2hlTDJkcWJsSzZSRlBvOE5rUFl1dTBhcXZpNFduU2gybXNTTlNVMHRYMG5lVi1iZzB3ejIwamhKM1RvNHpkcVVyaGtoak1OZWRRcGdzMkx3?oc=5) (LEADERSHIP Newspapers)
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## Brazil
@@ -398,8 +398,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Survey: After the Midterms, More Americans Are Confident in Our Elections](https://news.google.com/rss/articles/CBMidEFVX3lxTE9FdDZreG8tQ1ZDS0xSeEcyODdONGNhOEo2dk9XYWk1blFNbFdBUDlOMHhNWGxlbU5hb0Y0VVBxZGZqblphdGZCUHdZWjViWTlfMjJtMXBfSkJCdDZTSDZram8yeVp3YzZ0aU1hRVA5TGJDenNs?oc=5) (States United Democracy Center)
 - [Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3djVXA2bEJpdnRHVmYxeGxQZ1dIWFlOd2RMdnZNeElYZHYyRXh5dEhycUFRanhKRXRmcnVrUUtwbVBYVTA3b004YndPM09hWVE3OS01UmlSZmN1ZkY3Yk44MmRER1dNUXo0Tk5XX3I2eW5PU1RSbUQyX2pzTk1MUHFmMTZNc1ltV2RReDQxbHBHc2VJWUFXTmJvbHEwQ2MwT1FFdVpOaURaNWhYLUtWTWs2b25VNFRXeVN2cmY5dzM4bUt5cG5HLWZGUVh6aXl0TDlmVjI2NHNucjdEOUxaUw?oc=5) (Pew Research Center)
 - [Health Policy Implications of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMW5NczN4clVLMkpUZjdLSDZLbmFCUmFXQjVySDEwMzdJNTdRUjgySVlfdENzMDJkc0hmbEI2U0JXVXlMbEpKNGdyY2RfWnk1ZTlCYTNfOExaQ240NmtTNUpHcndPN0RCZTRkT2tkb0cxZlFkLWhYVGRrd3F1MXgxVG4wZlc2TEd0WkdzeHdwUzZsSDMtTEwweno5NA?oc=5) (Johns Hopkins University)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [How Americans Followed the 2026 Midterm Results](https://news.google.com/rss/articles/CBMifEFVX3lxTE1TX21TRE1mb1BNYkphcXVIRzlfWXFJck5idUczeGhiRlo1RHJmdExuWDZqUDJuOUctXzRSYUsydUtlMklzUE9fSXhSZmxmWU5DWHVFdTZyWk1pOXdlRVlBR3ptVDlxektkRkJDZFY2RXRSaTZLODBnUVlwS20?oc=5) (https://ssrs.com/)
+- [U.S. Satisfaction Drops to 18% as Republicans' Mood Sours](https://news.google.com/rss/articles/CBMiigFBVV95cUxNWURkZC1nRE1iWWt2cjMwblRmUmdia0NFTHprNFRsd3hPcXN0ZkNUdWp4WlhjMm9rTUJPbkFVYmFwRDAzTVNqNk90OUp3VUY4QjFmYVE4WkhZM0ZlTUJuekRyWkxiazFmUktxRlZNM0FSZmFlczI2UGVORTVoRkxKUGlWYUMzeExlSVE?oc=5) (Gallup News)
 
 ### Polls and forecasts
 
@@ -413,8 +413,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### International students and visa workers
 
 - [Senate Upholds FAIR-Supported Nonimmigrant Visa Reforms](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEt3QWd6S0k1V3pNbFF2M3dLYUcyWm01YnNUdlJrN1MxMWtGd05TWnNTdlM0Y0hSQ3FJM0NkcFNRRkwxdmswU3o5cUV1YTJPeGVQT2htY3o5cjFRS1Z1bnV4OUg3Nm1ZN0dMVFpveVlVdDJndm1GbTlWTjEzbXpkdWs3UTcyZnRfZVV3ME1rVm96YWZfejhMNFR1ZFgyd210?oc=5) (Federation for American Immigration Reform)
-- [The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1JS2YzNzRFQXNBaG9EYVlVampFMW9nbGVySFhpNW1qOWhzLTk2aVRjYjBKQm1VYmhmMDhYVlJYZ19oenFVUmFUc1JmcjM5dDVyeGctU3lBLVdBdndOZENSSkIwNWlDV3JBVS1uRk5NRGZaUXU2RjhvaHVRMjlrSm5USmhjRkJ1anlLX0dvdlBiTHpjLXZ5WXZwS2JveVNvandXcFVnNzNTbFVRdWpHSE9ETmQtLUN5N0E?oc=5) (Reddy Neumann Brown PC)
 - [The H-1B Program Needs Radical Reform to Protect American Workers – AFPI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUE3NHZySFU4d0ctLXFHMVNTZkNTUFVHaW9fb0lRNVJnenVYcmFyeTloU0JTZFpZMHJyY2M2SkwxNzU1SmpSaUlINjY3ME5VTnN5azdWU096SVVkc2VDY3F0T2RWSUtBZm9Fc1pJTTBZLVBySWdmVmtEN05PYVJVRl81RGtOWjJ3cWNTOU1vWjlZOW56WTNieHh4WWFwOXNQYWxwMW5ZWUVFQQ?oc=5) (americafirstpolicy.com)
+- [The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1JS2YzNzRFQXNBaG9EYVlVampFMW9nbGVySFhpNW1qOWhzLTk2aVRjYjBKQm1VYmhmMDhYVlJYZ19oenFVUmFUc1JmcjM5dDVyeGctU3lBLVdBdndOZENSSkIwNWlDV3JBVS1uRk5NRGZaUXU2RjhvaHVRMjlrSm5USmhjRkJ1anlLX0dvdlBiTHpjLXZ5WXZwS2JveVNvandXcFVnNzNTbFVRdWpHSE9ETmQtLUN5N0E?oc=5) (Reddy Neumann Brown PC)
 - [Policy Backgrounder: 2027 Outlook: The Battle Over America's Workforce Is Just Beginning](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbG9uNFVOM3NhOEZqUk9uazY2WV94eDh6eXRQUUQ0TjFQY2ZMeE1UQ2pKMnIwUUM1T1h6XzBKZC1UWWVWazIwaHR5R0t6RU1nN3VfU1h2UlFvOUxNNG5IMHNNZ1hfV01FaU1EOHJTb0M1Ynl1QUFtY1hnLUZRZ0lUc1dvNVJXdW9BeW1FbFZtUngwdDRtekd0VE1ZQ3ZzSW12VlUzU25LR05qUjBaSENrOG9IYVZ0cXZlWkYyTHFBdi1McDNLbjAzTmtLM3c?oc=5) (The Conference Board)
 - [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [Despite Midterms Shake-Up, Companies Should Continue to Prepare for Enhanced Scrutiny of Immigration and PERM Programs](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjUzN0JacmVQTl91N2o4NEFtcDc4NmhySG9BZ1BuNEpaZjZOR2o2VzJyQUFuaFlRZEVhVUQ5YWFsbEtEa1M5ZGFkbDUyeE1RaC1PX2swcWRVY3RSOU80TjdFZHk5UHl6bF9SNFRGZ3MwZ3BjSVpkZmdSOERSanZmdTV1N0g?oc=5) (JD Supra)
