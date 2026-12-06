@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-06T19:18:55Z**.
+> Latest headlines refreshed: **2026-12-06T19:33:55Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -277,7 +277,7 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTZBUTFiWm9ROE5Kc2FYWHBXZ2ZnbU1tXzZ4YnEwX0M5Z3pHdWdCc09QM1l5Rng4d1JGVFlzMzNkYXpGcW1GTXZZV1RtTmFiQnVkQ09veUp4U0pscEFwemVpNEc0YlpxbWppZHNNOHc5OU80R3MtWGZFcXY0X1lpMktHSjM3MDUtdURMdzE1ZEFMUFhaTnB4T1ZRNUJPZHF3TGNROHQ1T0JIN05QQWdVYTZVTzNaQ1pBcFZj?oc=5) (The Decoder)
 - [DPAM: Nach den US-Zwischenwahlen rückt Resilienz in den Fokus | Investments | Aktuell](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVplM2RXQk4zbzNpNnMxVW9vcUdvekplVV9GSHktYUM1U19DUm9zc1o2VmpDRFdzeGM5UVAtQ1plYTVBQ2xQV1JrSVlhc2ZRWDZiVHlRTDlPODVsNTk2V2RjYUhaZUJaY1dseUhuN2V5bVFoMGtMcXVmaXRPNVBrMmIzY0U3UmJTTGs3SXVrS1NzR1ltYzQ4MHprakJBT3VDQm1LVmdrVQ?oc=5) (investrends.ch)
 - [Zwischenwahlen USA: US-Demokraten wählen neuen Mehrheitsführer](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpHeENXLXZ4MzlNVE9SVTdiT3JvREl2U014bU9ya29OUmpHN1NiUXd3bnJQckR0ZHBCcUFfLWdDcmU2c1BfaW9XNVhIdU5JMGlMSDBFdkNJMFFkT2t1V3Y3aGpCTlZja2JZeGpvMURCVF9BSDdJZ3Qyc1Y1S21jRW5WLUFTbXYyNjN6UXdB?oc=5) (FAZ)
-- [Nach verlorenen Midterms: JD Vance fordert Republikaner auf, nicht länger »Wunden zu lecken«](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMHZuMEN0N3pGejhaTWdPYlp3bkVhU3Z0clA4d1EtbmctRlNUSllVOEtBbktLWmFiRUw0VUplR09kWjFCR0pjZHZoS2IxaXkxeWIzOFJGVUExTGszYmRwTi00UzJfNGh5SFNWRy13STB1ZEhTV2ZHTG9odVVQMUpXVlZQcHVYRFhVeFZUSm9LUkszZ1dVSU5hOEtSWlFQbGxPelh0bE5QcUJZbC12eGNQMkZEVzdLbVlLRDZZYTVTeDhkaHV6TW1mcnF6X1dyMlpwQ2RIZC1YeV9QbFdHaE80RmN3?oc=5) (Spiegel)
+- [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 
 
 ## Japan
@@ -395,8 +395,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Research, studies and surveys
 
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
-- [Survey: After the Midterms, More Americans Are Confident in Our Elections](https://news.google.com/rss/articles/CBMidEFVX3lxTE9FdDZreG8tQ1ZDS0xSeEcyODdONGNhOEo2dk9XYWk1blFNbFdBUDlOMHhNWGxlbU5hb0Y0VVBxZGZqblphdGZCUHdZWjViWTlfMjJtMXBfSkJCdDZTSDZram8yeVp3YzZ0aU1hRVA5TGJDenNs?oc=5) (States United Democracy Center)
 - [U.S. Satisfaction Drops to 18% as Republicans' Mood Sours](https://news.google.com/rss/articles/CBMiigFBVV95cUxNWURkZC1nRE1iWWt2cjMwblRmUmdia0NFTHprNFRsd3hPcXN0ZkNUdWp4WlhjMm9rTUJPbkFVYmFwRDAzTVNqNk90OUp3VUY4QjFmYVE4WkhZM0ZlTUJuekRyWkxiazFmUktxRlZNM0FSZmFlczI2UGVORTVoRkxKUGlWYUMzeExlSVE?oc=5) (Gallup News)
+- [Survey: After the Midterms, More Americans Are Confident in Our Elections](https://news.google.com/rss/articles/CBMidEFVX3lxTE9FdDZreG8tQ1ZDS0xSeEcyODdONGNhOEo2dk9XYWk1blFNbFdBUDlOMHhNWGxlbU5hb0Y0VVBxZGZqblphdGZCUHdZWjViWTlfMjJtMXBfSkJCdDZTSDZram8yeVp3YzZ0aU1hRVA5TGJDenNs?oc=5) (States United Democracy Center)
 - [Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3djVXA2bEJpdnRHVmYxeGxQZ1dIWFlOd2RMdnZNeElYZHYyRXh5dEhycUFRanhKRXRmcnVrUUtwbVBYVTA3b004YndPM09hWVE3OS01UmlSZmN1ZkY3Yk44MmRER1dNUXo0Tk5XX3I2eW5PU1RSbUQyX2pzTk1MUHFmMTZNc1ltV2RReDQxbHBHc2VJWUFXTmJvbHEwQ2MwT1FFdVpOaURaNWhYLUtWTWs2b25VNFRXeVN2cmY5dzM4bUt5cG5HLWZGUVh6aXl0TDlmVjI2NHNucjdEOUxaUw?oc=5) (Pew Research Center)
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 - [Health Policy Implications of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMW5NczN4clVLMkpUZjdLSDZLbmFCUmFXQjVySDEwMzdJNTdRUjgySVlfdENzMDJkc0hmbEI2U0JXVXlMbEpKNGdyY2RfWnk1ZTlCYTNfOExaQ240NmtTNUpHcndPN0RCZTRkT2tkb0cxZlFkLWhYVGRrd3F1MXgxVG4wZlc2TEd0WkdzeHdwUzZsSDMtTEwweno5NA?oc=5) (Johns Hopkins University)
@@ -422,11 +422,15 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Census and election data
 
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
-- [Yesterday, WA Secretary of State and I certified the Nov 2026 election results for Washington state. It's an important moment showing our democracy at work. I want to thank everyone who voted, and our 39 county auditors, their staffs, and the many volunteers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbThSMlhFM1ZxekFmYVVuWjZyc3ZfUWJLeF96dHdfTXMzS0dsT0dvNHNlRjFWSDlwU0dsaUswd3d1VDRudnprN1lIakZTMG41VzgyY2xfOUFYQ1pZdUs5VjJGQWRDY1ZwcTYtN1ExT19OQ1ZpUjVPeWZQTG85YWdZbW5OTXk5MVlPMlBXNUNxWTFVQzUydXVadko5Qm9zWVZ4UUNjS3RUQTJnSGt5NngxU25PVFBjekNUdTVoZHhsbjZ6RHdpWVU4WTBKTFI3S2h4Mzc2bWRfclQ?oc=5) (Facebook)
+- [Yesterday, WA Secretary of State and I certified the Nov 2026 election results for Washington state. 
+
+It's an important moment showing our democracy at work. I want to thank everyone who voted, and our 39 county auditors, their staffs, and the many volunteers who ensure that our elections are run safely and securely and that your votes are counted and voices heard.  
+
+Secretary Hobbs and I also got the chance to talk some Washington political history trivia — video from the event on TVW.](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbThSMlhFM1ZxekFmYVVuWjZyc3ZfUWJLeF96dHdfTXMzS0dsT0dvNHNlRjFWSDlwU0dsaUswd3d1VDRudnprN1lIakZTMG41VzgyY2xfOUFYQ1pZdUs5VjJGQWRDY1ZwcTYtN1ExT19OQ1ZpUjVPeWZQTG85YWdZbW5OTXk5MVlPMlBXNUNxWTFVQzUydXVadko5Qm9zWVZ4UUNjS3RUQTJnSGt5NngxU25PVFBjekNUdTVoZHhsbjZ6RHdpWVU4WTBKTFI3S2h4Mzc2bWRfclQ?oc=5) (Facebook)
 - [How the blue wave touched down in Champaign County: a closer look at local election results](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNyVzFYc09oQ0gtaW12Ml9NZ2FVYXFzOXZBYU9raV9kS1paX0wzY2hyaXFfOGxXNlBvY25PeE5kM00xeWZxSk8wSHJpQm1YdGFKRFJFTWp6REdtcElXcUVta0RwQy0tWWpocXdSUkpKQjFVMDQ1aEEwMGVlUTY3TG1jYlJuS0FOaTlCcUlRaG8xcjg?oc=5) (IPM Newsroom)
 - [What Happens When Women Have a Seat at the Table](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3F5Z1NwUi1EUGFTOWlrbmdLYWE2dTZXLWN4RFNXSUZ0bDdRUGhPZFRTaXNOdzcxTnlvUXliYWMyUmJYcFE1VF9BekFkOHZ5OUxfek5jVlFKbzRQZFpRb3ptZmYycl9NVGRQaUx5Vi1tUUdrOU5WSVdZXzNyVklDNE8tN0Y4RWpkaE0tUmFR?oc=5) (Time Magazine)
-- [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
 - [Immigration and the U.S. economy: Highlights from our webinar](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXbG94c2t0SlpfV2pieDNzWnJZd3BPYkhNazBUaUM5Zm1mN0Fuc2NrZUhiM3Z0YTdnMzdCTlRGWm5ZOEZJQXpmVV9lR0FEdjdTR0xhMlhhN3dnNzdVY2FTMmtfcFltYVlzaUFGdU9QLW10Z1lZU0hreTNYbE1OZw?oc=5) (The Journalist's Resource)
+- [Political Analyst Discusses 2026 Midterm Results](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVpYUFRlNmtPeXlGU0lmRWRGczJkbm13QWxFNncyT1BiWERrM0tzdVBvT3dGbXd6Mm9BMGEwX0VpRjJKZ1duV3lPaDNuQkswRTh6LWtDN2lBZ2NaWnFfbVZSTDR6a2pwcEtlMUc4NGhEWnBFTzBkeUtwZFVpbm1NWU1hMFJ2S1dCYl9JQm9B0gGTAUFVX3lxTE9PQ2tfWmViVHdGVnpUVGpxaUxnUFVmSncyNHpZVG5YdGVXLVVpaXlNcmhTY3dpRktBQVdsOVh1ZlFqVDZ3N0U5QjdWWEpYR0otdXM4S21BNTM5RW0xTWN6VFp5dWtfZ2ItUElaajRHSnR4TzJSbFVsZWJIb2Z6d09Pam1WbnFwN0laeXVjQWxRU3hSdw?oc=5) (South Kern Sol)
 
 ---
 
