@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-06T00:32:23Z**.
+> Latest headlines refreshed: **2026-12-06T00:47:24Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -230,8 +230,8 @@ _Note: State media present the official Russian government view; independent out
 - [Демократы США показали лучший результат на выборах в нижнюю палату за 36 лет](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWJIY0FyZ1pLQXVhaEpFS2hxMDhFSFFHTDRIVENSdVlfdGhWRWZ4a0oxbklwamJCT2piV2dHY1kyU1ZaZ2lVNUtqQ0xkRXdmb3M4TGYyU2JYU0MyU1cza2owMzVJbHNRcnVuZ1d6RDBPSmEzRkpTZkkybkRrNjc2T1NOYVJ1VU9SVTRJTGdBU3NKOUh4Rl9hOTFCcl94aDJVVkpBdkZLaVp1M0xtaG9zRTB1elVydXZDWUMwU0tjYXVDOVJBenZz?oc=5) (rosbalt.ru)
 - [Историческое большинство: демократы получили 260 мест в Палате представителей после победы в Миннесоте, республиканцы могут получить 175 — CNN](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHkyZkMzMHVqMFpOSUFpb0NpdDFmOHhCd3N1MExNYkhpMF9WMVRnWUJpY3hSQy1vbjByMU9JU2J6LWhCQVJ3cjdvSTFmdEhJWXFLVUVWb1d0cHJIUG1pYUJaNEFVY0tGMFNHWEVHWG1vaUpkaFV5VFppNm9CYkE3R2FkSG90SlptUkxnU19FWkg2WFY0aEFDeDFGT0hxSUFWZ0EySEZuTlc5QlBNTDFvVVFua3V5dFRaTVMtV0FGb3FxQmxROHlvTExGcm9fVjNQNDRzX2FjaUvSAcgBQVVfeXFMTlpHeEo2LVFxSUZrVXNndm1VSkFRZnJKRDEyWFExYXRJSjQxWVN6SmFmSFRuLUplUXJycmhJdmU0cVR0Xzl5VmsyQTdkbENScUJQQk9mRGI5MkxSUEJBc3dickhBQ1ZBaU5lWDBJUXB3UldleF91aE1ZbklNcDBDVDRTQ3Q5NUFJaXF3WnVaTTVYV18zZjRxR1NSTUNMYUd0ZU9ta3hDLW9ZbGZMWFVxRTI3NWpXN2FiazRwNWgwSF9NOWJJbllQeHg?oc=5) (NV)
 - [Актера Мэттью Макконахи назвали возможным кандидатом в президенты США](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXFsQWQtZlh6Q3g0SnVOSmN4b0UyU1BXTkx3bE14QU14aktOZzdfckdpZm91NlRBTElFLURMWC1wenhUZ0kzWVZVMjBJUnRHM1kxSDU4d0szSE9FcmlFOTVVNEg5NHZRXzFXbW1RMWUtdGhMUVdOUnhMUnZtYXZPeTN6QmZIWm1Ud0VKaG43bDM0RGo4MXRWVnB4RFVjeDhwVlk4QkFqWGFoU3Zq?oc=5) (Европейско-Азиатские Новости)
-- [Промежуточные выборы в США - Трамп сохраняет влияние на донорскую базу республиканцев: что это означает](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX0k4MnI2eXNNWG1tQkIteDVRSExTQ09KOTQ5T1lzVVk1R2VTSlZHcDdlVVpoVW5UbnNpSXYtZXZkS3Q0Y0t3ZEV2VW01bTB6c0c2NE0wV1dOWHhCWmZ0OHZzNWlWQjN0UUZqM2J3OWlzLXNST1NUcWZLaHFSeUxrMkNPem9RekEzNDF4clZqYmhJOERmSVhvLTRxelhaTFJqY19vb1pmM1hmMXNoOXZoNXdLYnI4MDJoRGVuSm1KTDk1R3o1cENVRHgwd0FvTHFfR200VElQMHJ1WlVINm1vQVhETDhvc0txb1BYajQxcw?oc=5) (Дзеркало тижня)
 - [Трамп теряет поддержку собственных избирателей? - Мир титул сервиса новостей - агенство Тасним новости](https://news.google.com/rss/articles/CBMiuANBVV95cUxOdGRnd3FLeEI0OEdTdDhrWHd5RU9aVG5yRkJ6QkgyUnZrVkR0UWU1M29xMGM3SGw1TG9lVHdhTVZRWTY4ZFQyTGxCanVRZ1F3ZWFoeTlTdi1WUl9CYlNCeTkzMDFtekhWX1hNaWs0UE5nYzlsMHJzaDl2UUExeDAxNjNXRVVsQlIwN2xhN2UzYmIwX2JYdmt6ZGxzQnpVM0FzbWpYZUVqTGUyMUgzVUNXOHZBM3lpNVBJcmc4NXg2QzlCeUcwWEpObkMtTmJGbjFGeDVIR1kzc3NuTXlpQ3lsZlgyeXI2Q3NlZnduYmZzQlIta2lLbmtRRFVxYkdRQ2l2RnZSaXUzTGFPbkctMGxITUdGVDRDQjdQVXlyNW1HSU9oQjlPZmtBNVVmRXZxT2lKMEpvTkxKTVZGSk1tZm8xOVkwc1Z2NDdXY2RfTjdmUGxGZzVCWnMyTU9BdXRwSWRiQ0ktcTR0MUJMTHF5NDh4V016T3JlU3M4b1d6elpmMkJsckJWVTliTzg4alRzSENqVDBRTTVYRy1vQzJUM0prOGlpVjhJUEg2clBXNVliRmhtNWtuYmVfXw?oc=5) (Tasnim)
+- [Промежуточные выборы в США - Трамп сохраняет влияние на донорскую базу республиканцев: что это означает](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX0k4MnI2eXNNWG1tQkIteDVRSExTQ09KOTQ5T1lzVVk1R2VTSlZHcDdlVVpoVW5UbnNpSXYtZXZkS3Q0Y0t3ZEV2VW01bTB6c0c2NE0wV1dOWHhCWmZ0OHZzNWlWQjN0UUZqM2J3OWlzLXNST1NUcWZLaHFSeUxrMkNPem9RekEzNDF4clZqYmhJOERmSVhvLTRxelhaTFJqY19vb1pmM1hmMXNoOXZoNXdLYnI4MDJoRGVuSm1KTDk1R3o1cENVRHgwd0FvTHFfR200VElQMHJ1WlVINm1vQVhETDhvc0txb1BYajQxcw?oc=5) (Дзеркало тижня)
 
 
 ## Ethiopia
@@ -250,10 +250,10 @@ _Note: US election coverage is limited; international wires (Reuters, AP, AFP, B
 
 **Latest headlines (auto-updated):**
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
+- [2026 Election Center](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5) (MS NOW)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [Beijing Sees Signals of U.S. Decline in Midterm Elections](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3ZnaE5PYnE5VXI3QjNKZHBIZ3JLNXVKX0tvNWJrNWNYUUVId2Yya1JtRWF2Y3A4YlF3dDdSSW1xRGtrNFNXQjU0QjBfc3hpb0NVc000VFp5RXJHcFBNYm40MTR3aFpiSzc5VmpBbG5aSno4TGRfZjJpOTFfRDJzZUlIaURjdw?oc=5) (The Jamestown Foundation)
 
 
 ## Germany
@@ -344,8 +344,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Après les élections de mi-mandat](https://news.google.com/rss/articles/CBMibkFVX3lxTE1QT3NYdmNZQnVrQ1R2NHhkSmMxOHpIeTZYSV8tMXY4X1k3NktQZlpqSXBqSVhoRlktMFN0WFpsa3NuajlLN1NKYnExQTFPSmpXaEJJVGktSm1sc2tlN3FqRzdJUmM2RVhMUUlyWVB3?oc=5) (IRIS - Institut de relations internationales et stratégiques)
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
 - [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
-- [Résultats des midterms 2026 : la carte interactive État par État](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3RMT0V3MXFPNktvQ0RraTBiTXo5V0h0YnJrTHNDRjlCT2k1MWRzNy1fQ04tQlEzYWVvdmZiS1hvejZyZ0ZJTEZ2Y2xuVjZYbDdjM1ZNVUU4aXJicE5zVmZFU0hKU242NXNUdXVJdlV1WGtWODVxMGtZVjMtMEZxQmh1NlFTYTNO?oc=5) (France 24)
 - [Élections américaines de mi-mandat 2026 - Carte des résultats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzkyYzFscE1RZ3EzZ1pSYnMyNGtQZmh2LTNfMHp4YW1sekVabnhuZEJSTXlSR1NyUjYwN3hfdUhINDFfU0xnTDZ6a0VMWGRPOU5neFBBQnhXbVZQZW9fd2VEUWU4NUhBN1QyYzdrZDFPdDVzaW1pVklLTXZKNldmbkxn?oc=5) (RFI)
+- [Les élections de mi-mandat peuvent-elles faire dérailler le boom de l’IA ?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejEyRkF4RWhsTVhlSDRTT2NqNlF3U2pKQlhGX3cycG1DZkVqOEJkX2ZLaVMzbld3cDZCZ1RIUkgtQmljeW5pdmNmWHZQVEMwSkMyVzU3ZVZXNUZCZ1NKbGFiWHhJMG1wS0U5d1FneG5Wc042R0RyaEFFWGU1cVZXazZuakVVTUhxQ1ZmM2R1dll0b2tZbDFGN2tUN2NJT1htYVZBbw?oc=5) (Conflits : Revue de Géopolitique)
 
 
 ## Italy
@@ -406,9 +406,9 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
-- [2026 Illinois Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LQjZMX0ZQd2E1UEdLWTZmWHBrWWVsY3NKdmQ1WjJBSzg5MXVNazVDVEl6VFdJeUV6cVVXTHpENjdRa2lRd3pvLWg5eHZSa2VtUlVDLXZUYmc3bEg0WnUyRXZNNUc5Y2l1dmhOZg?oc=5) (AP News)
 - [Mississippi U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE40QzF6VWVSbVp6Zkx1Q0I1OGU4aG5UVTdmMDM5UTdIVTNDd0t5RmJ1RHUxVW9DMmVialI4TWxCMERpUy1pTk1la01IS1ZVdFJJUnJGNmdBX29GU2M5ZlVqaDJ5VFctbUZtRXpLbVlpNGlYNDdkdkM0UEhod0Jmdw?oc=5) (AP News)
 - [2026 Virginia Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5) (AP News)
+- [Alaska U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMid0FVX3lxTFBGX0liOGNkRTQzMDBlYmZKUTIzLV9fVDlrLWZFZ3FvUThwQkRPdHVrY1ctczFGVXlrU1BNMDgtbXVJekZkQnNrVDZuOU8zSkpsR2xNd3lLWk9pQndSZGNfclJ2QW54X2Fpdk0teUNHMno5RmpqWDYw?oc=5) (AP News)
 
 ### International students and visa workers
 
