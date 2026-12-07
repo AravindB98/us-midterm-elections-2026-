@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T17:35:50Z**.
+> Latest headlines refreshed: **2026-12-07T17:50:51Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -345,7 +345,7 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
 - [Résultats des midterms 2026 : la carte interactive État par État](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3RMT0V3MXFPNktvQ0RraTBiTXo5V0h0YnJrTHNDRjlCT2k1MWRzNy1fQ04tQlEzYWVvdmZiS1hvejZyZ0ZJTEZ2Y2xuVjZYbDdjM1ZNVUU4aXJicE5zVmZFU0hKU242NXNUdXVJdlV1WGtWODVxMGtZVjMtMEZxQmh1NlFTYTNO?oc=5) (France 24)
 - [Élections américaines de mi-mandat 2026 - Carte des résultats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzkyYzFscE1RZ3EzZ1pSYnMyNGtQZmh2LTNfMHp4YW1sekVabnhuZEJSTXlSR1NyUjYwN3hfdUhINDFfU0xnTDZ6a0VMWGRPOU5neFBBQnhXbVZQZW9fd2VEUWU4NUhBN1QyYzdrZDFPdDVzaW1pVklLTXZKNldmbkxn?oc=5) (RFI)
-- [Les élections de mi-mandat peuvent-elles faire dérailler le boom de l’IA ?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejEyRkF4RWhsTVhlSDRTT2NqNlF3U2pKQlhGX3cycG1DZkVqOEJkX2ZLaVMzbld3cDZCZ1RIUkgtQmljeW5pdmNmWHZQVEMwSkMyVzU3ZVZXNUZCZ1NKbGFiWHhJMG1wS0U5d1FneG5Wc042R0RyaEFFWGU1cVZXazZuakVVTUhxQ1ZmM2R1dll0b2tZbDFGN2tUN2NJT1htYVZBbw?oc=5) (Conflits : Revue de Géopolitique)
+- [Etats-Unis : le vieux routier Chuck Schumer réélu à la tête du camp démocrate au Sénat](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNHdyOWMwdkZaX1pXQ2Nxa3EwYS0waGR4aHlXLXhKZERPUS1mUmtRd2EybWY2X0dhTDNIaEpPMWlCd1h5UWxoUjVET0pSMnlpRERBSWF4M3A3bFBEMzdaY1N2OU54SDJQNlNjVGRHQ3I4SWotWHUyazJwbHltNVk2ajFlWGtPRkpON0M5b0JkM1ZfMTNIempRVlpuSFJwcnVUNjNsc201NmdBQnVHU3I4RmR3LWNQaWgyaHRkOFFyN2FPM1E4Y2ZXeFlsbGp1aE5Xd2FfbENnSlFqOVNicXlNQTk0NVpyV2VtMUtsODFZS1BheVc4ZWlIZzZHYjBRbjA?oc=5) (Libération)
 
 
 ## Italy
@@ -403,12 +403,12 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 ### Polls and forecasts
 
-- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
-- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
+- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [2026 Mississippi Midterm Election Results](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMUprSkJTbVc5cUtIT0hsZzlyaFdMcE1mTlBnMk9rTUZmd0M3RGRzZ1hFd29CS0NsSjVhY2dscXVZMVZ2Z3VjTTBaLVZtam1DdjdOeWxjNHRGS3NvdE9VWHZ0SUMxQUZYMkphTzNsekw?oc=5) (AP News)
 - [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
-- [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
+- [Mississippi U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE40QzF6VWVSbVp6Zkx1Q0I1OGU4aG5UVTdmMDM5UTdIVTNDd0t5RmJ1RHUxVW9DMmVialI4TWxCMERpUy1pTk1la01IS1ZVdFJJUnJGNmdBX29GU2M5ZlVqaDJ5VFctbUZtRXpLbVlpNGlYNDdkdkM0UEhod0Jmdw?oc=5) (AP News)
+- [Alaska U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMid0FVX3lxTFBGX0liOGNkRTQzMDBlYmZKUTIzLV9fVDlrLWZFZ3FvUThwQkRPdHVrY1ctczFGVXlrU1BNMDgtbXVJekZkQnNrVDZuOU8zSkpsR2xNd3lLWk9pQndSZGNfclJ2QW54X2Fpdk0teUNHMno5RmpqWDYw?oc=5) (AP News)
 
 ### International students and visa workers
 
@@ -417,20 +417,20 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1JS2YzNzRFQXNBaG9EYVlVampFMW9nbGVySFhpNW1qOWhzLTk2aVRjYjBKQm1VYmhmMDhYVlJYZ19oenFVUmFUc1JmcjM5dDVyeGctU3lBLVdBdndOZENSSkIwNWlDV3JBVS1uRk5NRGZaUXU2RjhvaHVRMjlrSm5USmhjRkJ1anlLX0dvdlBiTHpjLXZ5WXZwS2JveVNvandXcFVnNzNTbFVRdWpHSE9ETmQtLUN5N0E?oc=5) (Reddy Neumann Brown PC)
 - [Policy Backgrounder: 2027 Outlook: The Battle Over America's Workforce Is Just Beginning](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbG9uNFVOM3NhOEZqUk9uazY2WV94eDh6eXRQUUQ0TjFQY2ZMeE1UQ2pKMnIwUUM1T1h6XzBKZC1UWWVWazIwaHR5R0t6RU1nN3VfU1h2UlFvOUxNNG5IMHNNZ1hfV01FaU1EOHJTb0M1Ynl1QUFtY1hnLUZRZ0lUc1dvNVJXdW9BeW1FbFZtUngwdDRtekd0VE1ZQ3ZzSW12VlUzU25LR05qUjBaSENrOG9IYVZ0cXZlWkYyTHFBdi1McDNLbjAzTmtLM3c?oc=5) (The Conference Board)
 - [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
-- [H-1B Cap Cut Floated by Rep. LaLota as Price of an Immigration Deal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9vQ2dJTS1PbVplbnpQVUtiZFBaX2ROaWFJMU04Q0J4YWxiWGFDQ0JnMmExVF9sNVE5V094aTRzWHpKaTl4Z0ZKQ2pGaE9TT1FDOURfaUN5M3pPLURlcElTREc4ck55c1hTN2NYcUNhclZLMTA?oc=5) (immigration-analytics.com)
+- [2026 Midterms: Latest News, Updates and Results of the Midterm Elections](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRkE0RU56MTU4ZThZQmZCOGo1UW8xQ0hsclZjVi1xdHhBckowdFd1WTV4RW1jX3ZpakRkOGhDbXNsWnFGTnZjT3lBXzZ2eTdCWGxnWktkQjFPQQ?oc=5) (NBC News)
 
 ### Census and election data
 
+- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [Yesterday, WA Secretary of State and I certified the Nov 2026 election results for Washington state. 
 
 It's an important moment showing our democracy at work. I want to thank everyone who voted, and our 39 county auditors, their staffs, and the many volunteers who ensure that our elections are run safely and securely and that your votes are counted and voices heard.  
 
 Secretary Hobbs and I also got the chance to talk some Washington political history trivia — video from the event on TVW.](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbThSMlhFM1ZxekFmYVVuWjZyc3ZfUWJLeF96dHdfTXMzS0dsT0dvNHNlRjFWSDlwU0dsaUswd3d1VDRudnprN1lIakZTMG41VzgyY2xfOUFYQ1pZdUs5VjJGQWRDY1ZwcTYtN1ExT19OQ1ZpUjVPeWZQTG85YWdZbW5OTXk5MVlPMlBXNUNxWTFVQzUydXVadko5Qm9zWVZ4UUNjS3RUQTJnSGt5NngxU25PVFBjekNUdTVoZHhsbjZ6RHdpWVU4WTBKTFI3S2h4Mzc2bWRfclQ?oc=5) (Facebook)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [How the blue wave touched down in Champaign County: a closer look at local election results](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNyVzFYc09oQ0gtaW12Ml9NZ2FVYXFzOXZBYU9raV9kS1paX0wzY2hyaXFfOGxXNlBvY25PeE5kM00xeWZxSk8wSHJpQm1YdGFKRFJFTWp6REdtcElXcUVta0RwQy0tWWpocXdSUkpKQjFVMDQ1aEEwMGVlUTY3TG1jYlJuS0FOaTlCcUlRaG8xcjg?oc=5) (IPM Newsroom)
 - [What Happens When Women Have a Seat at the Table](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3F5Z1NwUi1EUGFTOWlrbmdLYWE2dTZXLWN4RFNXSUZ0bDdRUGhPZFRTaXNOdzcxTnlvUXliYWMyUmJYcFE1VF9BekFkOHZ5OUxfek5jVlFKbzRQZFpRb3ptZmYycl9NVGRQaUx5Vi1tUUdrOU5WSVdZXzNyVklDNE8tN0Y4RWpkaE0tUmFR?oc=5) (Time Magazine)
-- [Democrats rode the blue wave to major gains in northwest Arkansas. But can they keep the seats?](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaUZPY3F2dy1pYnpDOWNnT05BTExIbWpsa3YyRU5meXJIM0NZbUh2UU9yMW1UOVBVTlZFLVZucDhfNlR1TTA1SWk3T2NkMDJQLXJWUGIteEdBMy10X3E0c2ZzWHRxMUpKRU9XXzhlSGNHS3hXWW8taFNUR3FPeElldW1Ob21HOXFBYlYzbDVLblpCSnNva1hSMjhmTVR2Y2xkMWNEd0dsZEZjdHZCTHYwYVFMTDhla3JCd0g0bG13YnVGNjFyYm91RE9OaHAwbTQ?oc=5) (Arkansas Advocate)
 - [Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5) (ABC News - Breaking News, Latest News and Videos)
+- [Democrats rode the blue wave to major gains in northwest Arkansas. But can they keep the seats?](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaUZPY3F2dy1pYnpDOWNnT05BTExIbWpsa3YyRU5meXJIM0NZbUh2UU9yMW1UOVBVTlZFLVZucDhfNlR1TTA1SWk3T2NkMDJQLXJWUGIteEdBMy10X3E0c2ZzWHRxMUpKRU9XXzhlSGNHS3hXWW8taFNUR3FPeElldW1Ob21HOXFBYlYzbDVLblpCSnNva1hSMjhmTVR2Y2xkMWNEd0dsZEZjdHZCTHYwYVFMTDhla3JCd0g0bG13YnVGNjFyYm91RE9OaHAwbTQ?oc=5) (Arkansas Advocate)
 
 ---
 
