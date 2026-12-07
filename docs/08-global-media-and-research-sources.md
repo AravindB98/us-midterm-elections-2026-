@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T06:19:50Z**.
+> Latest headlines refreshed: **2026-12-07T06:34:49Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -144,8 +144,8 @@ _Note: Dawn's Washington correspondent provides regular midterm coverage._
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
+- [Why a Democratic Congress Will Struggle to End the War with Iran](https://news.google.com/rss/articles/CBMif0FVX3lxTE9kRzREUWRNQ2xkUGVmZklENXo5SVEyUUJGM3V6YWg3WHRueFU4Y1lxN2o2YzdzbWlqRUFQLUJqU3hDT3RlRUVzUDRuNkhSbDJLMHlja2RuZllOZEkza1NvaWdwd1U4Qkh0V1pOalIxMWQ3WjRrV1hIblpua3Z5WkE?oc=5) (Manara Magazine)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [Beijing Sees Signals of U.S. Decline in Midterm Elections](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3ZnaE5PYnE5VXI3QjNKZHBIZ3JLNXVKX0tvNWJrNWNYUUVId2Yya1JtRWF2Y3A4YlF3dDdSSW1xRGtrNFNXQjU0QjBfc3hpb0NVc000VFp5RXJHcFBNYm40MTR3aFpiSzc5VmpBbG5aSno4TGRfZjJpOTFfRDJzZUlIaURjdw?oc=5) (The Jamestown Foundation)
 
 
 ## Nigeria
@@ -344,8 +344,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Après les élections de mi-mandat](https://news.google.com/rss/articles/CBMibkFVX3lxTE1QT3NYdmNZQnVrQ1R2NHhkSmMxOHpIeTZYSV8tMXY4X1k3NktQZlpqSXBqSVhoRlktMFN0WFpsa3NuajlLN1NKYnExQTFPSmpXaEJJVGktSm1sc2tlN3FqRzdJUmM2RVhMUUlyWVB3?oc=5) (IRIS - Institut de relations internationales et stratégiques)
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
 - [Élections de mi-mandat aux États-Unis : un retour du christianisme progressiste chez les démocrates ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDg3ZWlMNVBXbnZFYUk2OHhJcnduY0hsYjRIWnhQWHJWVENWb3ZvVjNYWWNla24zaGtUbnRtd2lpdm9kQkZRVjhkTFk1UHA1bWV4QzRkc0NoMUQzY2J1aDZjandFeEVGNDFvdml3YllxR2RKaHc2S25sWWhXX2x4RjYydFJSTU90eFJLMFRoS2l1YnRZTjdPTlBPTVdJcTBpdnB6bXVXWW4yUzBFQ0NlZWFyVjJYVks5NXhtWG9jOFFPZkppUUl1NU5Wa1U?oc=5) (The Conversation)
+- [Résultats des midterms 2026 : la carte interactive État par État](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3RMT0V3MXFPNktvQ0RraTBiTXo5V0h0YnJrTHNDRjlCT2k1MWRzNy1fQ04tQlEzYWVvdmZiS1hvejZyZ0ZJTEZ2Y2xuVjZYbDdjM1ZNVUU4aXJicE5zVmZFU0hKU242NXNUdXVJdlV1WGtWODVxMGtZVjMtMEZxQmh1NlFTYTNO?oc=5) (France 24)
 - [Élections américaines de mi-mandat 2026 - Carte des résultats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzkyYzFscE1RZ3EzZ1pSYnMyNGtQZmh2LTNfMHp4YW1sekVabnhuZEJSTXlSR1NyUjYwN3hfdUhINDFfU0xnTDZ6a0VMWGRPOU5neFBBQnhXbVZQZW9fd2VEUWU4NUhBN1QyYzdrZDFPdDVzaW1pVklLTXZKNldmbkxn?oc=5) (RFI)
-- [Les élections de mi-mandat peuvent-elles faire dérailler le boom de l’IA ?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOejEyRkF4RWhsTVhlSDRTT2NqNlF3U2pKQlhGX3cycG1DZkVqOEJkX2ZLaVMzbld3cDZCZ1RIUkgtQmljeW5pdmNmWHZQVEMwSkMyVzU3ZVZXNUZCZ1NKbGFiWHhJMG1wS0U5d1FneG5Wc042R0RyaEFFWGU1cVZXazZuakVVTUhxQ1ZmM2R1dll0b2tZbDFGN2tUN2NJT1htYVZBbw?oc=5) (Conflits : Revue de Géopolitique)
 
 
 ## Italy
@@ -363,8 +363,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [Dem ottimisti, repubblicani sfiduciati: il sondaggio post Midterm](https://news.google.com/rss/articles/CBMilwFBVV95cUxONndHYTRCdEtYWFp3dXFLZFJpNkdLSjhIQTJ6eGhIbGdyVWlsTDlPVVp6cTl1V09oN0Nyb1ZjWG81MGRrNEJVNEI4b1ViV2d2dnF2c0NMWE1McElvVGloeEVfZHJDdWotbVVYQlI3WmwzbVUxMlAtaHcwcFhQRkhZN0hOX0xfcmhqZzJud0RISlEzUXZaRXEw?oc=5) (Sky TG24)
 - [ELEZIONI USA: uno tsunami blu nelle elezioni midterm e restituisce ai democratici il controllo di Congresso e Senato](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY2lkLXQyYlNIRHhBRnhDeEUxNUQzekR5NjdvN0hhU0F2LUo0emtQeHVYWG4wNmE4dlUzMXJQN2sxemZSanJHbkFhTVZ3aVlxOTdwd0tnaW5oMEJySjFsWUg2Q0VmcmRHUnBWSktZbHF4dFY1VTVkdE1pMHY2V3JYWVdVTmJxRnJWMEZJcDVhNlQxOFdvWG9VVV9QdWlsMTZPX1pabUJjUXAwWDNmNEh1Y1RaQl9BbFNNdWh3TlNvWEZ4UE0tOC1JdEtVd1JkVU9yRjNZY2U2eXMyWXJDZ2NlcGJkVnFKMFctbTZlZEhGdlc4NDJ3U1E?oc=5) (L'Azione)
+- [Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
 - [Midterm Usa: vittoria in Minnesota dà ai Democratici una maggioranza schiacciante](https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZV9qQi1vbW16a1V0UjdXM3lXWllleG1iMFZHNXJ4WFZ6UjhKUWZMYXVKaFV2aHlaeUlra19Sa2ZvRk80SmY0YlUxYU92LVc0eDZ6YlRXTkQ1S2x6ZVNIYUM0RGtIQUpEelB2ZG00MkI4ZkNfeXFsRGxBbw?oc=5) (Euroborsa)
-- [Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
 - [«Il voto che ha battuto i miliardari». Le elezioni di metà mandato negli Stati Uniti e la lezione per l’Italia e l’Europa](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdHdpOEVLSTVZRWNZMmMzandYMTdGNDV5QUJCc2NmOWc5SVdJUy1USW1vQmY2YjBiMl8xOHZYZEd2bnVLbk9BQ1NnZTF1LVZXUjdGUFhfd05OcVR5QUU2dXB1WnpmM3ZlOHMzSG9qSVFpUTE5eUFGVHdxb3lGXzZ3cGJQNmF2TlVBY1hraENUUUtndk1scE9GSkp5RHRDR3h4Umlhb05IWjFmQTJ2M1phTWxzb1lCcG5va3dlWS1oTDMyZzk0MjZwQmYyLThrNEFJOEtqeTlCZlZwOXRTaVB0aVpZRTNvcUE?oc=5) (Italia Libera)
 
 
