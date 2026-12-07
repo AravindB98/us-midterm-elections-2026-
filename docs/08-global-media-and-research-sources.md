@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T23:21:22Z**.
+> Latest headlines refreshed: **2026-12-07T23:36:22Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -75,7 +75,7 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
-- [Impacts of US Midterm Elections on Dollar-denominated Asset Performances](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WZmloUU12eHRKUkdwQmsyRHBENV9INUM5VWNzS1ppVFJOX2U4M2l1YUhzMkQ4elpaUjducDBZZVhHMXl1akVJZG5WRmxHNUN1YWxzYlV3Q2wzLTNtR0FGZjV3?oc=5) (HKTDC Research)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## China
@@ -117,11 +117,11 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 **Research and think tanks:** [CSIS Indonesia](https://www.csis.or.id/) · [Foreign Policy Community of Indonesia (FPCI)](https://www.fpcindonesia.org/)
 
 **Latest headlines (auto-updated):**
+- [Pilkada Jadi Pemilu Sela](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm93Z19NeDgwTTNpMGY5YXJ0d1RlTTgyeUZqU3luQWlVaDhTNVdEYUQ2TjZMYjhvN3Y2MVdCd0NDMy1EUjNZRkd0cVNJRWdzcnlSSk9tMG5mdHZYaW1aQjBTRDcyRHlDUzVyeTB2VFJQTFRjNzNldFpyRHZORXBSNUN1VmNiMWZDT0JDeHpiRQ?oc=5) (Kompas.com)
 - [Trump tunjuk Mike Waltz jadi juru bicara Gedung Putih](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXhYRGh4ZmJEQXlUQVpndjZuOVJ0azJMRElUNFVFVzFZTWNBTVNadmVkTktEMmY4bGRKWTNGQ3FhaEFuc0p2SFRGRWtPazM0ZmttZ0daWlZOVXhMa0RHRVhNSlJsQzZTOEZTclVNbi1EOU56MnI1dDNMR29WT1h1dEJnSXBwbWhJYmVkcENReXJ2TldjaWVfeGVCaFRqY2xx0gGgAUFVX3lxTE9leFhEaHhmYkRBeVRBWmd2Nm45UnRrMkxESVQ0VUVXMVlNY0FNU1p2ZWROS0QyZjhsZEpZM0ZDcWFoQW5zSnZIVEZFa09rMzRma21nR1paVk5VeExrREdFWE1KUmxDNlM4RlNyVU1uLUQ5TnoycjV0M0xHb1ZPWHV0QmdJcHBtaEliZWRwQ1F5cnZOV2NpZV94ZUJoVGpjbHE?oc=5) (ANTARA News Bali)
-- [John Bolton Divonis Enam Bulan Penjara atas Kasus Dokumen Rahasia](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md1hXOUtlc3dEdXVKVHkydzdsME8zNlQ3Ni02QjA0LXpTMmFJV2NEWGtaN1RsWHBIaE11NmdMODFITmYtWi1YTmdVM044MkZ1RU9WeC1CR2ZpUmtWRzZfUkI0WnRPcjdkQTdnNQ?oc=5) (Limapagi)
-- [IHSG Berpeluang Lanjut Rebound pada Perdagangan 3 November](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMzhQSVlXTlBLZExtZUNUbDJPdWctLWJYcUVtWEFQTjRRc0xuV3VGblZVM1lFQmc1N201TXFVd2Rhc2ZVcEVYZ29xRWJyVVdTWWFJ?oc=5) (شبكة تواصل الإخبارية)
-- [Kapal Tanker Rusia Putar Balik, Pengiriman 300.000 Barel Solar Gagal](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KdTMwakJjQjlUOFUwYnVMdGViMTJKQ2FxYV9TQ3VTZHdkNDBJVkVqLXI1QzhrOXdYUExFVGhWZ0pWV2kxNG5Icnk5NTVxNXp0WURB?oc=5) (شبكة تواصل الإخبارية)
 - [Elon Musk Kucurkan Rp8,95 Triliun untuk Pemilu AS, Siapa Penerima Terbesarnya?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXZXbUl2TFI0QXdodWtVdFcyUDlXRFNwaTJLYmhobjFCVFFqRDZVeW1XdnNWeWtxZl9kamdOa251elZucnpVQ3pMTGlIWjFscklOdjI3QU1ENG0zeldtV3Y3WmtKWHVJc3I4b2xENHdPRlNNdnljQmdOZXAyV19GQkFJbVBrSnV5ZlFCUUVLT1ItMW12cDJWYVN4dTVTMTNFUGIySVBmdS1HeWFNZGthY3ZPeW9SQdIBqAFBVV95cUxQbHI5NXM0bmhhUGZLX3N0M1BwTDViNHZQN1NIVHhFMFd4ZUdiVWtoRm41MGVleHBsemZzVGF0WExfekpoRm9ob0FFd2kyYWUyekgyeEpwbFM0X0U1X3JyOVZnZnJrMk1tSUh3b1R4VkN4WjQ5aUNBNDFIMUZBalF2dzFPNXpvWHl5dUpLeXdJWmdJODRodG45SDVSeEZWTGlVZ1BlRktzTnM?oc=5) (kontan.co.id)
+- [Presiden Brasil Sangat Bahagia Kubu Netanyahu dan Trump Tumbang](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0gweGRyRWJILXkza1Uyb3g4eXpJaUVBRzZYZi1qY3JWekw4bURrUEgwMm5ET1J4cDVEYUJMb0R1U1RoOWFFd0xhNWhDbmREQUdVbEVLTkVCM2JRLU0zZmRqN2hybU44YWVRX0VEbXZwQzY5bjJlOHJXTE40VTE3UUV1UXRrRjNfLWtwZmcyTQ?oc=5) (suaraislam.id)
+- [John Bolton Divonis Enam Bulan Penjara atas Kasus Dokumen Rahasia](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md1hXOUtlc3dEdXVKVHkydzdsME8zNlQ3Ni02QjA0LXpTMmFJV2NEWGtaN1RsWHBIaE11NmdMODFITmYtWi1YTmdVM044MkZ1RU9WeC1CR2ZpUmtWRzZfUkI0WnRPcjdkQTdnNQ?oc=5) (Limapagi)
 
 
 ## Pakistan
@@ -166,8 +166,8 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
-- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## Brazil
@@ -227,11 +227,11 @@ _Note: State media present the official Russian government view; independent out
 **Research and think tanks:** [Russian International Affairs Council (RIAC)](https://russiancouncil.ru/en/) · [Valdai Discussion Club](https://valdaiclub.com/) · [Carnegie Russia Eurasia Center (Berlin)](https://carnegieendowment.org/russia-eurasia)
 
 **Latest headlines (auto-updated):**
-- [Демократы США показали лучший результат на выборах в нижнюю палату за 36 лет](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWJIY0FyZ1pLQXVhaEpFS2hxMDhFSFFHTDRIVENSdVlfdGhWRWZ4a0oxbklwamJCT2piV2dHY1kyU1ZaZ2lVNUtqQ0xkRXdmb3M4TGYyU2JYU0MyU1cza2owMzVJbHNRcnVuZ1d6RDBPSmEzRkpTZkkybkRrNjc2T1NOYVJ1VU9SVTRJTGdBU3NKOUh4Rl9hOTFCcl94aDJVVkpBdkZLaVp1M0xtaG9zRTB1elVydXZDWUMwU0tjYXVDOVJBenZz?oc=5) (rosbalt.ru)
 - [Историческое большинство: демократы получили 260 мест в Палате представителей после победы в Миннесоте, республиканцы могут получить 175 — CNN](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHkyZkMzMHVqMFpOSUFpb0NpdDFmOHhCd3N1MExNYkhpMF9WMVRnWUJpY3hSQy1vbjByMU9JU2J6LWhCQVJ3cjdvSTFmdEhJWXFLVUVWb1d0cHJIUG1pYUJaNEFVY0tGMFNHWEVHWG1vaUpkaFV5VFppNm9CYkE3R2FkSG90SlptUkxnU19FWkg2WFY0aEFDeDFGT0hxSUFWZ0EySEZuTlc5QlBNTDFvVVFua3V5dFRaTVMtV0FGb3FxQmxROHlvTExGcm9fVjNQNDRzX2FjaUvSAcgBQVVfeXFMTlpHeEo2LVFxSUZrVXNndm1VSkFRZnJKRDEyWFExYXRJSjQxWVN6SmFmSFRuLUplUXJycmhJdmU0cVR0Xzl5VmsyQTdkbENScUJQQk9mRGI5MkxSUEJBc3dickhBQ1ZBaU5lWDBJUXB3UldleF91aE1ZbklNcDBDVDRTQ3Q5NUFJaXF3WnVaTTVYV18zZjRxR1NSTUNMYUd0ZU9ta3hDLW9ZbGZMWFVxRTI3NWpXN2FiazRwNWgwSF9NOWJJbllQeHg?oc=5) (NV)
+- [Демократы США показали лучший результат на выборах в нижнюю палату за 36 лет](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWJIY0FyZ1pLQXVhaEpFS2hxMDhFSFFHTDRIVENSdVlfdGhWRWZ4a0oxbklwamJCT2piV2dHY1kyU1ZaZ2lVNUtqQ0xkRXdmb3M4TGYyU2JYU0MyU1cza2owMzVJbHNRcnVuZ1d6RDBPSmEzRkpTZkkybkRrNjc2T1NOYVJ1VU9SVTRJTGdBU3NKOUh4Rl9hOTFCcl94aDJVVkpBdkZLaVp1M0xtaG9zRTB1elVydXZDWUMwU0tjYXVDOVJBenZz?oc=5) (rosbalt.ru)
 - [Промежуточные выборы в США - Трамп сохраняет влияние на донорскую базу республиканцев: что это означает](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTRlMVNjNjBoTnhmOThYZXZjSHdkVnp4UFBsYU9JaGtGc1BlaTNpRUdUMEpKRjlibmZBN3V3a0ZGT3ItQ0lueWgxZjRDV1RXUlJQcTNCMncwZ1pSLWZpbm1Oc2lxUzc4T0R3bUVORVJqMEd6TjdOZWloWDJnNW9yajdJbk9SRWpjN2s1M2lHVXJGdHl0ZHNmcUhHZjRybUZidXBmbGRQVVRLSVlUcWFYNlprbHZia0dwWE1LOXlocEFCRmNINWptTDlVeVRseWZRNDJrVk1wUFR1OXN5LUYxRTFmTkJtdW9RS1E?oc=5) (Дзеркало тижня)
-- [Вашингтон не по протоколу](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTa2oxSy1aclM5UFBWb3U3VXBrendKdGd6VnFiNmo3YzJTR0pQbW4wQi1KMzFyZ013S0xtNUVkQWt2Zm9ydWtkRGRGRG5BQTFSNS1vcGM5anhwZWlkdGJGSE5ydUhRZmZia3N0Qw?oc=5) (Vlast.kz)
 - [В США отметили высокий спрос на оружие после успеха демократов на выборах в конгресс](https://news.google.com/rss/articles/CBMickFVX3lxTFBUYUdtUTVWWURsSk5DS1FLUXBlT3pDLXktQTFXYnNnVGR0a0FJS0h0djR1UzZad3NBdDZXdUVNQnZoUWRpMVlCa1NNbktXbWl3RF80cExtN0J5aDd2YlBETGoteUVhSmgyajVFV2JUYmtUQdIBd0FVX3lxTE41YTFpN3pHb25nM0lHRzh5NXFoZk03bDNDcVpHUm1FdGc1RTlnWTRuUDAzWUtYd2RIc004NmNvdTJBbFBBWUlPNkZKTVVIdUNINV80SnVsU2N0T3l2eFFNOVZCNl9MRGZzQzdQYjAzdkxhSmlDXy1n?oc=5) (Газета)
+- [Вашингтон не по протоколу](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTa2oxSy1aclM5UFBWb3U3VXBrendKdGd6VnFiNmo3YzJTR0pQbW4wQi1KMzFyZ013S0xtNUVkQWt2Zm9ydWtkRGRGRG5BQTFSNS1vcGM5anhwZWlkdGJGSE5ydUhRZmZia3N0Qw?oc=5) (Vlast.kz)
 
 
 ## Ethiopia
