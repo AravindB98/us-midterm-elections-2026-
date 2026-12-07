@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T02:34:23Z**.
+> Latest headlines refreshed: **2026-12-07T02:49:23Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -99,7 +99,7 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [列国鉴丨记者观察：中期选举后 美国两党重新布局](https://news.google.com/rss/articles/CBMif0FVX3lxTFB1OTBuRlV4aHdEQ0taMGJpc0xwdjVBVE55ZWwyWl9YeWwzT0lIX3FyS3lEOGc2MjF3WUZQcGliUENLWjA2MmdNS2hPbXlRUHhwekRwUTFBbkdYOVFEc3Bxd2VrcnV1Q2dTa1JOMFhweUF6WmlHaFdKeW5aQ2lDNWc?oc=5) (新华网)
 - [中期选举脚步渐近 特朗普酝酿“大招”：据悉考虑削减资本利得税](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42RjZHWU1Jd2JsZE1JVThUZHhOZHhabkZhWmM5NXJwdGNIVDEwNzVsRUM0QXdkX1BlTkw2UUZ3WkJ4Ym5YYnJiRw?oc=5) (财联社)
 - [美国中期选举结果如何影响特朗普政府的关税和贸易议程？｜全球贸易观察](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRWdwTWl6TlNPWUgyTkRtdDJ1THZ5a0plMkVFS1ZEcFRSNldOY010aEgyalRwd0xnNlZWbU1KOWhPQTJNTTRTRWJUOXJXVlZ1QzZV?oc=5) (第一财经)
-- [美国中期选举后共和党失利与民主党夺回国会，特朗普影响力受挫，两党对华科技管制趋紧](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WVEVZdTJuWjZqSGRRT2RrWW5HcmFSNUVyWVg1MDkzaGhWMm5EY3VndmhIMmh5V0thLVd2eXdxUEZveVF4X2ltWGIxRWNXMGVvUXBnWA?oc=5) (虎嗅网)
+- [王缉思：美国中期选举结果削弱了特朗普政府的执政能力，使其外交战略的不可预见性增加_滚动新闻_财经](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1czZOVndBQXE2Y0VGRGZ1XzFNWWdxeGd1MzhhN3pnVkVtdk5oT2h1amhyR2I2dzUyUXo4RDVERXhHOXFTR0EyZUFJYnkwQlhrOGhaY2pXT0F2OWZXdEJyag?oc=5) (证券之星)
 
 
 ## Indonesia
@@ -121,7 +121,7 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 - [Trump tunjuk Mike Waltz jadi juru bicara Gedung Putih](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXhYRGh4ZmJEQXlUQVpndjZuOVJ0azJMRElUNFVFVzFZTWNBTVNadmVkTktEMmY4bGRKWTNGQ3FhaEFuc0p2SFRGRWtPazM0ZmttZ0daWlZOVXhMa0RHRVhNSlJsQzZTOEZTclVNbi1EOU56MnI1dDNMR29WT1h1dEJnSXBwbWhJYmVkcENReXJ2TldjaWVfeGVCaFRqY2xx0gGgAUFVX3lxTE9leFhEaHhmYkRBeVRBWmd2Nm45UnRrMkxESVQ0VUVXMVlNY0FNU1p2ZWROS0QyZjhsZEpZM0ZDcWFoQW5zSnZIVEZFa09rMzRma21nR1paVk5VeExrREdFWE1KUmxDNlM4RlNyVU1uLUQ5TnoycjV0M0xHb1ZPWHV0QmdJcHBtaEliZWRwQ1F5cnZOV2NpZV94ZUJoVGpjbHE?oc=5) (ANTARA News Bali)
 - [IHSG Berpeluang Lanjut Rebound pada Perdagangan 3 November](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMzhQSVlXTlBLZExtZUNUbDJPdWctLWJYcUVtWEFQTjRRc0xuV3VGblZVM1lFQmc1N201TXFVd2Rhc2ZVcEVYZ29xRWJyVVdTWWFJ?oc=5) (شبكة تواصل الإخبارية)
 - [Kapal Tanker Rusia Putar Balik, Pengiriman 300.000 Barel Solar Gagal](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KdTMwakJjQjlUOFUwYnVMdGViMTJKQ2FxYV9TQ3VTZHdkNDBJVkVqLXI1QzhrOXdYUExFVGhWZ0pWV2kxNG5Icnk5NTVxNXp0WURB?oc=5) (شبكة تواصل الإخبارية)
-- [Uang Bukan Segalanya! Elon Musk Cs Gagal Raih Hasil Sesuai Harapan di Pemilu Sela Amerika Serikat](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVYzeGtpdWpsT0N4UWJJX0ZUb1lEYkNNLVIteWUzOTYzQkZKSTFucTNOcWNtelFkaXl0dWNCYVdYUlhoNzRWWnpRN2d4ZlVsR3BNNElMNFRLek9reXAwMXBjZGJ0bEdJY0IxQTFLdGpCT2pLR1VKSXRnaWN6cVk4ZWg2NWVyYzBqbFdxNXM1ZnRzeUlYYmtudWhZbEpIM3ZMUWNWZllGVFZlZ2NiSDVFZnVhTDFEQWkxWXdRUFFleGx4MHYxa2tLMGNEajJtZF9rOEhn?oc=5) (Tribun Video)
+- [Uang Bukan Segalanya! Elon Musk Cs Gagal Raih Hasil Sesuai Harapan di Pemilu Sela Amerika Serikat](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1Vndk5aZkktam92aUgyWFB4STRqZWRuX1JnRkNDNmpDZ2ZlaGtRRTRuWTdIMURUVVhyWlZsOEVsaFp6QzdIZkxhclh6NFd3MUdwUzFhc0lYTkdNSHROTHJsa3RFWk4ya0JEVVdIUXo4cDJaRlJvaTNtYWlLWHFXdk0zbzdJdXJaVTVySGMyRl9MRk1JNERpTlE5dnZiWTBKMTlwZTVoLWU1OWFXU3FSZl83Vk1CRU9qYUJTVWF3NG1nMnFNNm5iNHRjWFJ4bHRhR0I4?oc=5) (Tribun Video)
 
 
 ## Pakistan
@@ -189,7 +189,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Partido Democrata atinge marca de 260 cadeiras na Câmara dos EUA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbFBSQmJQU0FNUVhYLUc1RkxOdHkzUEZXb2pYblduM21UdFhLQS01cXBwMUpjekVhQnB3RkFPa29UcDRDS2tEbzdDX1lST3B2S1R4QlZ1dEVUZGNQRnRlcGl0MmVZOXZ5Ti1wS2xiai1MNkxRS0lkNzVPVS1JemhOZzRTNXlrLWhhbXdmS1dubGJYVk41czlBV09ueGlCX2dLekdpNjAwZ0dvclJuWjFka25NTGJTXzlkaVltTGVrZXB3S3BHS0V2etIB1wFBVV95cUxQX0h2YW9MMXJDQnNCU29zUzBydnFIYkVyaHhMLTBZMGRDUWI0TXo5REl1SGVvcG4zYy1iT2MxQ3F1QUFwaWxUbFhBTExIc1VyN3ZqVld1bngwN0tFV20zTXQ1LUNqOGw5d2xrYWJlOUVxV0docE12UTBYY0V0cGxTMHJzeHJWV25PZUNXRHBWNXRaSjl4a0wwTVkyUGZzTDJCSUc4YmRObkZOYUYzdWxoRkhzQ1F5V1F2dmxxdVBBYVVaSW5XZFZXR0FYNTlVVEJCckV0cWNQaw?oc=5) (G1)
 - [Festejo na Austrália na Copa do Mundo de 2022 é falsamente associado a resultado das eleições nos EUA em 2026](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xd3FBNU1IcVdlNG96TS1tbS1hdWtiSk4yOG0yV2JjeGgwNENvMlFQOExJSXMzZTU3NWZvbDlvbjJ1Q3dFR1h4b3JzU0t2d0xvaFhfYklUZw?oc=5) (AFP Checamos)
 - [Após recontagem de votos, democratas chegam a 260 assentos na Câmara dos EUA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjJzTGtobEdrRjZ2SFQ0UEJqbVNuRUdLVDdDOWRUSWNJQ2ZUaHFDSnBXY2hOalFYZzgtakg4RjZRelBNdUpwUVhtV0hTZG4wRWRhd2VZNlVPUW8wVVVLRElKZzNOSlFVQmRVelhhZjdBcV95TV9TQlpqaEJ6Qkc1bGtKUGNTZTRXb1N2UDdrTjYxWnZoalVsWW9lUUx6NUVaMG43WFdxMkFKNTZCSExMOUNRR2QyTm51YUhoNXlMT3k3MHM?oc=5) (Folha de S.Paulo)
-- [Trump diz que não pretende substituir Hegseth como secretário de Defesa](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObVFyWWt4b0JYVDBKNjRqbERIbnhmRkhSbjBiUXhBWG1GXzhzLWFqaWxaWXdXOXRWV08xU1c1Y3pZZFktSWZYUF8wQVRvS2NncFR5dTlTNzJUMkU3bXpKZkJZVENXNk5SbTNPb05rdV9PX3YwX2NocmI1bnhPa1k1bWhraklMZUE2amk1YTNhVXpNSHhZdjd0Y3RJMFhpX0ttVVBMcURSeTdtNzVnNndqaXNhcmplQTJkNnhz?oc=5) (CNN Brasil)
+- [Eleições de meio de mandato: grupo político de Trump gasta US$ 471 milhões em campanhas derrotadas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTUFtQmdxcXNINGNEZlJQN2NHWXpjZUluVkV0UlFYV2dQNFNZQ0Q2Q01ZWXFuWlJNOUs1R1RLVWpyLTN2S0wzeS1LNTlWbWtidUVDd0VaOWNOUnhER08tUGwtYk9qUHQxYnZtSjIzSDdDUDRoX3A4ekVJaGpXOTViRXQ3MUUzWVdSOXZzYzljMjU1NG85LVlQQjJUVmJnNVVSWG1JTlNrODUzdk1zZkxhRkNfV3JmSFFCWXJnbGtOQU1pZ21IZTg2aERsTFBlcmRyejdaRkQwVXhiUUpJZTBWVkRFZUxVcm5xU0HSAe8BQVVfeXFMT096OVhudHV4SDJNMU9EZ0RDVjdST3lwWlFtdFZVY0gyVFZCNXJIRDJRTk4yNm1xa3IwY0FnSDFmYVRrZDFILUgtdzIzSFV2MEItS3YtSThUOC1RVWFLQXlQOFRnb3oyTU5QeThvYmtyaml1b0M3a0tSVFVZRGFRbEp6d2pDemYza2xLbms2aUZGVVllU3BQNGgwWG9CNTlUVEppTUhaZkRyeHp1RFRmTFJlOXlqUmlxcWszZVBRcl9NbjlETXBKeHRiZktfWDdCczBQc19ZRV9OZmpyRWo3SHFHdENVOXdNa3dyS1JDdDg?oc=5) (Estadão)
 
 
 ## Bangladesh
@@ -208,8 +208,8 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Midterm election results signal shift in US political landscape, Georgetown panel says](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHlEcWlSVHJjSzNrVXJUdkRMN2dYTEEySy1uVEFtS0U0YUhyQmVoLXNhZVJvOERSY25fYlQwNVJ5ZHhuaUNROXdMVDhYZDdSQ0NvWE9hN3NjWjRnN2dQQzBYQkFYWHIwc0JES3BmRTFHdWMzMXU4ZXhESUxGV1VNTFhHZmF6NENIeTdkaFlyNTJBWGNPa01RU2w0UHpjMjd3dlRpNFo1MFBZN3dIcFZF?oc=5) (OSV News)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 
 
 ## Russia
