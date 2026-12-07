@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T20:20:53Z**.
+> Latest headlines refreshed: **2026-12-07T20:35:54Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -72,10 +72,10 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 
 **Latest headlines (auto-updated):**
 - [US Midterm Elections Results 2026, Democrats Lead in House Race](https://news.google.com/rss/articles/CBMigwFBVV95cUxQczdRT0lDVW5mZ0JOQzM2VmJlZEF1TE9nUm8wY3lsR19fdkdJTG1sTW1NTjgzTGlmZEZFXzZWTTB6VzhHLUUwS1pwampUVVRLdXFxN0tLSjNJamFxaFhzSW5PcmxSYWQ2ZUw5cUNHNkhtR290VWoxM1VYUHlQWWkyNzF4Zw?oc=5) (Vajiram & Ravi)
-- [Democrats Win 260th House Seat With Another Upset Victory](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5) (The New York Times)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
 
 
 ## China
@@ -188,7 +188,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Ainda sobre o resultado das eleições estadunidenses](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGFFblI1VkE4R0t3YXNNX19NZlBRUjNhQXBxWWNiQ0JrUnN1OW9HYllRS3hqUU5ENHJacjVnZVNJLWJqZF9oQWFONGhQTXVJNFFTd2NFZmVOZF9zTEVnbC1GWGtKaVI0NEFtMXBhMHd2MVZvcC1ULTN0MXJYN1VBODljRzgxVDFOS21MSDF4OVg3dE0zbkp6cklHQVJQbnls?oc=5) (Extra Classe)
 - [Partido Democrata atinge marca de 260 cadeiras na Câmara dos EUA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbFBSQmJQU0FNUVhYLUc1RkxOdHkzUEZXb2pYblduM21UdFhLQS01cXBwMUpjekVhQnB3RkFPa29UcDRDS2tEbzdDX1lST3B2S1R4QlZ1dEVUZGNQRnRlcGl0MmVZOXZ5Ti1wS2xiai1MNkxRS0lkNzVPVS1JemhOZzRTNXlrLWhhbXdmS1dubGJYVk41czlBV09ueGlCX2dLekdpNjAwZ0dvclJuWjFka25NTGJTXzlkaVltTGVrZXB3S3BHS0V2etIB1wFBVV95cUxQX0h2YW9MMXJDQnNCU29zUzBydnFIYkVyaHhMLTBZMGRDUWI0TXo5REl1SGVvcG4zYy1iT2MxQ3F1QUFwaWxUbFhBTExIc1VyN3ZqVld1bngwN0tFV20zTXQ1LUNqOGw5d2xrYWJlOUVxV0docE12UTBYY0V0cGxTMHJzeHJWV25PZUNXRHBWNXRaSjl4a0wwTVkyUGZzTDJCSUc4YmRObkZOYUYzdWxoRkhzQ1F5V1F2dmxxdVBBYVVaSW5XZFZXR0FYNTlVVEJCckV0cWNQaw?oc=5) (G1)
 - [Após recontagem de votos, democratas chegam a 260 assentos na Câmara dos EUA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjJzTGtobEdrRjZ2SFQ0UEJqbVNuRUdLVDdDOWRUSWNJQ2ZUaHFDSnBXY2hOalFYZzgtakg4RjZRelBNdUpwUVhtV0hTZG4wRWRhd2VZNlVPUW8wVVVLRElKZzNOSlFVQmRVelhhZjdBcV95TV9TQlpqaEJ6Qkc1bGtKUGNTZTRXb1N2UDdrTjYxWnZoalVsWW9lUUx6NUVaMG43WFdxMkFKNTZCSExMOUNRR2QyTm51YUhoNXlMT3k3MHM?oc=5) (Folha de S.Paulo)
-- [Eleições de meio de mandato: grupo político de Trump gasta US$ 471 milhões em campanhas derrotadas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTUFtQmdxcXNINGNEZlJQN2NHWXpjZUluVkV0UlFYV2dQNFNZQ0Q2Q01ZWXFuWlJNOUs1R1RLVWpyLTN2S0wzeS1LNTlWbWtidUVDd0VaOWNOUnhER08tUGwtYk9qUHQxYnZtSjIzSDdDUDRoX3A4ekVJaGpXOTViRXQ3MUUzWVdSOXZzYzljMjU1NG85LVlQQjJUVmJnNVVSWG1JTlNrODUzdk1zZkxhRkNfV3JmSFFCWXJnbGtOQU1pZ21IZTg2aERsTFBlcmRyejdaRkQwVXhiUUpJZTBWVkRFZUxVcm5xU0HSAe8BQVVfeXFMT096OVhudHV4SDJNMU9EZ0RDVjdST3lwWlFtdFZVY0gyVFZCNXJIRDJRTk4yNm1xa3IwY0FnSDFmYVRrZDFILUgtdzIzSFV2MEItS3YtSThUOC1RVWFLQXlQOFRnb3oyTU5QeThvYmtyaml1b0M3a0tSVFVZRGFRbEp6d2pDemYza2xLbms2aUZGVVllU3BQNGgwWG9CNTlUVEppTUhaZkRyeHp1RFRmTFJlOXlqUmlxcWszZVBRcl9NbjlETXBKeHRiZktfWDdCczBQc19ZRV9OZmpyRWo3SHFHdENVOXdNa3dyS1JDdDg?oc=5) (Estadão)
+- [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
 - [Trump diz que não pretende substituir Hegseth como secretário de Defesa](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObVFyWWt4b0JYVDBKNjRqbERIbnhmRkhSbjBiUXhBWG1GXzhzLWFqaWxaWXdXOXRWV08xU1c1Y3pZZFktSWZYUF8wQVRvS2NncFR5dTlTNzJUMkU3bXpKZkJZVENXNk5SbTNPb05rdV9PX3YwX2NocmI1bnhPa1k1bWhraklMZUE2amk1YTNhVXpNSHhZdjd0Y3RJMFhpX0ttVVBMcURSeTdtNzVnNndqaXNhcmplQTJkNnhz?oc=5) (CNN Brasil)
 
 
@@ -206,10 +206,10 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 
 **Latest headlines (auto-updated):**
 - [Midterm election results signal shift in US political landscape, Georgetown panel says](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHlEcWlSVHJjSzNrVXJUdkRMN2dYTEEySy1uVEFtS0U0YUhyQmVoLXNhZVJvOERSY25fYlQwNVJ5ZHhuaUNROXdMVDhYZDdSQ0NvWE9hN3NjWjRnN2dQQzBYQkFYWHIwc0JES3BmRTFHdWMzMXU4ZXhESUxGV1VNTFhHZmF6NENIeTdkaFlyNTJBWGNPa01RU2w0UHpjMjd3dlRpNFo1MFBZN3dIcFZF?oc=5) (OSV News)
-- [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
-- [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 
 
 ## Russia
@@ -301,7 +301,7 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [トランプ大統領に米中間選挙の切り札はあるか？ イラン情勢が落ち着いても株式相場の乱高下は続くか 野村證券・吉本元](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZV91RXpJcGw2aVBWLUV2NHFkWl8xeldvaS02bmpfemFVdmo3ZGFTYWJHZHkwUVdzTFJoS0dHN3ZzakM3d0lKWUZUZkZka3d5VjhRMVZ0Z25HdWhmWXpN?oc=5) (野村證券)
 - [共和党大敗、それでも「米国第一」は終わらない 中間選挙から読む「トランプ後」と日本の針路](https://news.google.com/rss/articles/CBMiakFVX3lxTFB1akdXRUgxLXpRRnVGR2hqMFFQMFN5RWVFYUNMcEV3MHVLWlgtdW9nMmJ0VHprWXA5b05VWk9xLU5OS0NyYjRRVW4tSUhRdVhrWmZQcjdGSWRScFFzd09rbndDdVUwUWZwWGc?oc=5) (MRI 三菱総合研究所)
 - [（Ｑｕｅｓｔｉｏｎ）米中間選挙、なぜ若者は民主に投票？ ミンディー・ロメロさん](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9URFpyWkR5Zm00UmdqSEVBelk3aXlxQ0gwdGdtNm1KZ3FqcEgyOXV2cXlvc1J2ZEZNcVNFY1otTkJ6bUJhMGNYSkJ4dUNURG5nbVdINjZjdlB2V1RK?oc=5) (朝日新聞)
-- [米中間選挙で民主党が上下両院を奪還…データセンターへの反発がアメリカのAI開発を鈍らせ、株価乱高下を招く理由](https://news.google.com/rss/articles/CBMif0FVX3lxTE9TT2wzZVZJNGJBN2ljdTFablhSV1VYanQ5UGlpMjRsUTU3RFBVc3M5TTZwd1dJVTljQm8yS3JNSWF6WTZMdFJUNkpFNWJ5VUJNb2QzR3R4TkI0RzVreGlheTBvd2ZFbE5uXzdMdEhRTk9QR2RFSjMycDFFdnlKR0k?oc=5) (Yahoo!ニュース)
+- [「米中間選挙での共和党大敗と戦争の影響」 中東フラッシュレポート（2026年11月前半号）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HUjQ5RDVlcEFHbWRIY0dmQ3Q0NktfcC1BUnNaMEpHZ1AySUlwUWZ1WFpXYUlrTzZ6ZDBaTUdBSEMzSlNndTFHX0xxMkIxbjZsME5FNGx2Mjh2ZEZGSGR1cw?oc=5) (住友商事グローバルリサーチ)
 
 
 ## United Kingdom
