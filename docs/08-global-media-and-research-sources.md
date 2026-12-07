@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-07T07:19:50Z**.
+> Latest headlines refreshed: **2026-12-07T07:34:50Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -48,10 +48,10 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 
 **Latest headlines (auto-updated):**
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
+- [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
-- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## India
@@ -166,8 +166,8 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
-- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## Brazil
@@ -230,8 +230,8 @@ _Note: State media present the official Russian government view; independent out
 - [Демократы США показали лучший результат на выборах в нижнюю палату за 36 лет](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWJIY0FyZ1pLQXVhaEpFS2hxMDhFSFFHTDRIVENSdVlfdGhWRWZ4a0oxbklwamJCT2piV2dHY1kyU1ZaZ2lVNUtqQ0xkRXdmb3M4TGYyU2JYU0MyU1cza2owMzVJbHNRcnVuZ1d6RDBPSmEzRkpTZkkybkRrNjc2T1NOYVJ1VU9SVTRJTGdBU3NKOUh4Rl9hOTFCcl94aDJVVkpBdkZLaVp1M0xtaG9zRTB1elVydXZDWUMwU0tjYXVDOVJBenZz?oc=5) (rosbalt.ru)
 - [Историческое большинство: демократы получили 260 мест в Палате представителей после победы в Миннесоте, республиканцы могут получить 175 — CNN](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHkyZkMzMHVqMFpOSUFpb0NpdDFmOHhCd3N1MExNYkhpMF9WMVRnWUJpY3hSQy1vbjByMU9JU2J6LWhCQVJ3cjdvSTFmdEhJWXFLVUVWb1d0cHJIUG1pYUJaNEFVY0tGMFNHWEVHWG1vaUpkaFV5VFppNm9CYkE3R2FkSG90SlptUkxnU19FWkg2WFY0aEFDeDFGT0hxSUFWZ0EySEZuTlc5QlBNTDFvVVFua3V5dFRaTVMtV0FGb3FxQmxROHlvTExGcm9fVjNQNDRzX2FjaUvSAcgBQVVfeXFMTlpHeEo2LVFxSUZrVXNndm1VSkFRZnJKRDEyWFExYXRJSjQxWVN6SmFmSFRuLUplUXJycmhJdmU0cVR0Xzl5VmsyQTdkbENScUJQQk9mRGI5MkxSUEJBc3dickhBQ1ZBaU5lWDBJUXB3UldleF91aE1ZbklNcDBDVDRTQ3Q5NUFJaXF3WnVaTTVYV18zZjRxR1NSTUNMYUd0ZU9ta3hDLW9ZbGZMWFVxRTI3NWpXN2FiazRwNWgwSF9NOWJJbllQeHg?oc=5) (NV)
 - [Промежуточные выборы в США - Трамп сохраняет влияние на донорскую базу республиканцев: что это означает](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTRlMVNjNjBoTnhmOThYZXZjSHdkVnp4UFBsYU9JaGtGc1BlaTNpRUdUMEpKRjlibmZBN3V3a0ZGT3ItQ0lueWgxZjRDV1RXUlJQcTNCMncwZ1pSLWZpbm1Oc2lxUzc4T0R3bUVORVJqMEd6TjdOZWloWDJnNW9yajdJbk9SRWpjN2s1M2lHVXJGdHl0ZHNmcUhHZjRybUZidXBmbGRQVVRLSVlUcWFYNlprbHZia0dwWE1LOXlocEFCRmNINWptTDlVeVRseWZRNDJrVk1wUFR1OXN5LUYxRTFmTkJtdW9RS1E?oc=5) (Дзеркало тижня)
-- [В США отметили высокий спрос на оружие после успеха демократов на выборах в конгресс](https://news.google.com/rss/articles/CBMickFVX3lxTFBUYUdtUTVWWURsSk5DS1FLUXBlT3pDLXktQTFXYnNnVGR0a0FJS0h0djR1UzZad3NBdDZXdUVNQnZoUWRpMVlCa1NNbktXbWl3RF80cExtN0J5aDd2YlBETGoteUVhSmgyajVFV2JUYmtUQdIBd0FVX3lxTE41YTFpN3pHb25nM0lHRzh5NXFoZk03bDNDcVpHUm1FdGc1RTlnWTRuUDAzWUtYd2RIc004NmNvdTJBbFBBWUlPNkZKTVVIdUNINV80SnVsU2N0T3l2eFFNOVZCNl9MRGZzQzdQYjAzdkxhSmlDXy1n?oc=5) (Газета)
 - [Вашингтон не по протоколу](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTa2oxSy1aclM5UFBWb3U3VXBrendKdGd6VnFiNmo3YzJTR0pQbW4wQi1KMzFyZ013S0xtNUVkQWt2Zm9ydWtkRGRGRG5BQTFSNS1vcGM5anhwZWlkdGJGSE5ydUhRZmZia3N0Qw?oc=5) (Vlast.kz)
+- [В США отметили высокий спрос на оружие после успеха демократов на выборах в конгресс](https://news.google.com/rss/articles/CBMickFVX3lxTFBUYUdtUTVWWURsSk5DS1FLUXBlT3pDLXktQTFXYnNnVGR0a0FJS0h0djR1UzZad3NBdDZXdUVNQnZoUWRpMVlCa1NNbktXbWl3RF80cExtN0J5aDd2YlBETGoteUVhSmgyajVFV2JUYmtUQdIBd0FVX3lxTE41YTFpN3pHb25nM0lHRzh5NXFoZk03bDNDcVpHUm1FdGc1RTlnWTRuUDAzWUtYd2RIc004NmNvdTJBbFBBWUlPNkZKTVVIdUNINV80SnVsU2N0T3l2eFFNOVZCNl9MRGZzQzdQYjAzdkxhSmlDXy1n?oc=5) (Газета)
 
 
 ## Ethiopia
@@ -250,10 +250,10 @@ _Note: US election coverage is limited; international wires (Reuters, AP, AFP, B
 
 **Latest headlines (auto-updated):**
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
+- [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
-- [Beijing Sees Signals of U.S. Decline in Midterm Elections](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3ZnaE5PYnE5VXI3QjNKZHBIZ3JLNXVKX0tvNWJrNWNYUUVId2Yya1JtRWF2Y3A4YlF3dDdSSW1xRGtrNFNXQjU0QjBfc3hpb0NVc000VFp5RXJHcFBNYm40MTR3aFpiSzc5VmpBbG5aSno4TGRfZjJpOTFfRDJzZUlIaURjdw?oc=5) (The Jamestown Foundation)
 
 
 ## Germany
@@ -362,10 +362,10 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 
 **Latest headlines (auto-updated):**
 - [Dem ottimisti, repubblicani sfiduciati: il sondaggio post Midterm](https://news.google.com/rss/articles/CBMilwFBVV95cUxONndHYTRCdEtYWFp3dXFLZFJpNkdLSjhIQTJ6eGhIbGdyVWlsTDlPVVp6cTl1V09oN0Nyb1ZjWG81MGRrNEJVNEI4b1ViV2d2dnF2c0NMWE1McElvVGloeEVfZHJDdWotbVVYQlI3WmwzbVUxMlAtaHcwcFhQRkhZN0hOX0xfcmhqZzJud0RISlEzUXZaRXEw?oc=5) (Sky TG24)
-- [ELEZIONI USA: uno tsunami blu nelle elezioni midterm e restituisce ai democratici il controllo di Congresso e Senato](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY2lkLXQyYlNIRHhBRnhDeEUxNUQzekR5NjdvN0hhU0F2LUo0emtQeHVYWG4wNmE4dlUzMXJQN2sxemZSanJHbkFhTVZ3aVlxOTdwd0tnaW5oMEJySjFsWUg2Q0VmcmRHUnBWSktZbHF4dFY1VTVkdE1pMHY2V3JYWVdVTmJxRnJWMEZJcDVhNlQxOFdvWG9VVV9QdWlsMTZPX1pabUJjUXAwWDNmNEh1Y1RaQl9BbFNNdWh3TlNvWEZ4UE0tOC1JdEtVd1JkVU9yRjNZY2U2eXMyWXJDZ2NlcGJkVnFKMFctbTZlZEhGdlc4NDJ3U1E?oc=5) (L'Azione)
 - [Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
+- [ELEZIONI USA: uno tsunami blu nelle elezioni midterm e restituisce ai democratici il controllo di Congresso e Senato](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY2lkLXQyYlNIRHhBRnhDeEUxNUQzekR5NjdvN0hhU0F2LUo0emtQeHVYWG4wNmE4dlUzMXJQN2sxemZSanJHbkFhTVZ3aVlxOTdwd0tnaW5oMEJySjFsWUg2Q0VmcmRHUnBWSktZbHF4dFY1VTVkdE1pMHY2V3JYWVdVTmJxRnJWMEZJcDVhNlQxOFdvWG9VVV9QdWlsMTZPX1pabUJjUXAwWDNmNEh1Y1RaQl9BbFNNdWh3TlNvWEZ4UE0tOC1JdEtVd1JkVU9yRjNZY2U2eXMyWXJDZ2NlcGJkVnFKMFctbTZlZEhGdlc4NDJ3U1E?oc=5) (L'Azione)
 - [Midterm Usa: vittoria in Minnesota dà ai Democratici una maggioranza schiacciante](https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZV9qQi1vbW16a1V0UjdXM3lXWllleG1iMFZHNXJ4WFZ6UjhKUWZMYXVKaFV2aHlaeUlra19Sa2ZvRk80SmY0YlUxYU92LVc0eDZ6YlRXTkQ1S2x6ZVNIYUM0RGtIQUpEelB2ZG00MkI4ZkNfeXFsRGxBbw?oc=5) (Euroborsa)
-- [Al Senato vince Schumer: è la «logica dell’apparato» democratico](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVE4QV9LTFlJZjVxOWVmTkxYcDZraGgwOFFvc1cwZ3NaMk45UzJ6eE40a25CMHJWNnVLN2JjSWJZT1NBek81N0wzY3h1RWJwMTRjbEdjUWs4SHhBdUw4OGpRQnl6NzhIRE5hNUZvVkFybHpJck9hVTFyTUsxclhjSmtGUjhrbEwyeno4?oc=5) (il manifesto)
+- [L’EUROPA FUORI DAL TEMPO INCRINA L’ASSE CON GLI USA](https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3pfaDBWSmd3dHpSTXg1anhmRk03QjIzVHF6YWJvb1dkZ0VOLUh1TXprVFc4OF9uMU5wcFE3SWRNdk9yMHhWXzdrdlF2S3VOZGZTUWtCUFVTSFNYTEMzVlhKTl91bEp5ekRrMHh3QXlSTFZ5SC1Gb1l4MS0xN3A4a3NzNHQ2RzVGRXZuMG1adlhHX2MwZ1VLM3d5TWI5ZDJNTEFF0gGjAUFVX3lxTE5Tel9oMFZKZ3d0elJNeDVqeGZGTTdCMjNUcXphYm9vV2RnRU4tSHVNemtUVzg4X24xTnBwUTdJZE12T3IweFZfN2t2UXZLdU5kZlNRa0JQVVNIU1hMQzNWWEpOX3VsSnl6RGsweHdBeVJMVnlILUZvWXgxLTE3cDhrc3M0dDZHNUZFdm4wbVp2WEdfYzBnVUszd3lNYjlkMk1MQUU?oc=5) (Limes)
 
 
 ## Canada
