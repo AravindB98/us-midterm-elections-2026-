@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-08T21:53:26Z**.
+> Latest headlines refreshed: **2026-12-08T22:08:26Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -49,9 +49,9 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 **Latest headlines (auto-updated):**
 - [Looking back on the 2026 midterms](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5) (Anthropic)
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
-- [2026 New York Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5) (AP News)
 - [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [2026 New York Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5) (AP News)
 
 
 ## India
@@ -72,8 +72,8 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 
 **Latest headlines (auto-updated):**
 - [US Midterm Elections Results 2026, Democrats Lead in House Race](https://news.google.com/rss/articles/CBMigwFBVV95cUxQczdRT0lDVW5mZ0JOQzM2VmJlZEF1TE9nUm8wY3lsR19fdkdJTG1sTW1NTjgzTGlmZEZFXzZWTTB6VzhHLUUwS1pwampUVVRLdXFxN0tLSjNJamFxaFhzSW5PcmxSYWQ2ZUw5cUNHNkhtR290VWoxM1VYUHlQWWkyNzF4Zw?oc=5) (Vajiram & Ravi)
-- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
 
@@ -166,8 +166,8 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
-- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## Brazil
@@ -206,10 +206,10 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 
 **Latest headlines (auto-updated):**
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
-- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
 - [Midterm election results signal shift in US political landscape, Georgetown panel says](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHlEcWlSVHJjSzNrVXJUdkRMN2dYTEEySy1uVEFtS0U0YUhyQmVoLXNhZVJvOERSY25fYlQwNVJ5ZHhuaUNROXdMVDhYZDdSQ0NvWE9hN3NjWjRnN2dQQzBYQkFYWHIwc0JES3BmRTFHdWMzMXU4ZXhESUxGV1VNTFhHZmF6NENIeTdkaFlyNTJBWGNPa01RU2w0UHpjMjd3dlRpNFo1MFBZN3dIcFZF?oc=5) (OSV News)
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 
 
 ## Russia
@@ -277,7 +277,7 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - ["Checks and Balances" - USA nach den Zwischenwahlen: Welche Folgen hat das Ergebnis für Präsident Trump?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGhSbmFnN3NYa1A5T1VKMTVjY0psOVNJaWVNcnJMZzVYejZ1bGlkcVRYcHhpUnJRWTNOdFhOZUR4TDdELWxuQkROMW1KM0tJd2t2MlItYVZiX2FDZ1hETnpIblFadkprb0xmYUwtaHlPMk15eGhtakhKT0ZkRndBUDIwMnNpSnJ0Zy1XbF9GWVdRU1dQWVNvbXF1RW1LeFlxMmVtMVllWHJIQXJkVFZ6ZnJKRzdVcHNQLUFWTw?oc=5) (Deutschlandfunk)
 - [US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTZBUTFiWm9ROE5Kc2FYWHBXZ2ZnbU1tXzZ4YnEwX0M5Z3pHdWdCc09QM1l5Rng4d1JGVFlzMzNkYXpGcW1GTXZZV1RtTmFiQnVkQ09veUp4U0pscEFwemVpNEc0YlpxbWppZHNNOHc5OU80R3MtWGZFcXY0X1lpMktHSjM3MDUtdURMdzE1ZEFMUFhaTnB4T1ZRNUJPZHF3TGNROHQ1T0JIN05QQWdVYTZVTzNaQ1pBcFZj?oc=5) (The Decoder)
 - [Das gespaltene Haus: Was verändert sich nach den US-Zwischenwahlen?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjlvRlBsaG12Q1VqTllJU1NUdTVhMFZwYjVNci0wTkNWZEd2U3lUWUpCWDhaZzN5Q3dXVFJLR1RSRWVXYnBDR2M1WklSWnFXa2pkVk1ETm1VSTl1STFuek5TWGNUemlFV1A3T1BINWFJeTFDYW1KTUhFOEh4MHYwbi1wNERqMXZ4LWZTRVdscmFPSlBzNUFZLTEyWnVFVllGeHVQRklWbFY?oc=5) (SWR)
-- [Rechenzentren nach den Midterms: mehr Differenzierung](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ1dBckhfUk1Bb3gzVnNkY3FPQ0w1X2VtM25rY25qTENBZWVRclMyZnJQeVRmcVdNLXhLSERjamRETlhqbG4xb25Dd1ZDanpTeHRVQnhXcjBweXVIVENycmV3a1g2RloxQzl5bXlIbVhOWkgzNGgyNUNQb01TVEdPSUlkRGR3SFFlUWJJSy1ienNacGpmVldwQzJIYzRFT0NGUGtmVGFraXlncV9DVktOb292OTVyNmJucHJ0YktkUFZmTFdHY2gw?oc=5) (e-fundresearch.com)
+- [Nach verlorenen Midterms: JD Vance fordert Republikaner auf, nicht länger »Wunden zu lecken«](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMHZuMEN0N3pGejhaTWdPYlp3bkVhU3Z0clA4d1EtbmctRlNUSllVOEtBbktLWmFiRUw0VUplR09kWjFCR0pjZHZoS2IxaXkxeWIzOFJGVUExTGszYmRwTi00UzJfNGh5SFNWRy13STB1ZEhTV2ZHTG9odVVQMUpXVlZQcHVYRFhVeFZUSm9LUkszZ1dVSU5hOEtSWlFQbGxPelh0bE5QcUJZbC12eGNQMkZEVzdLbVlLRDZZYTVTeDhkaHV6TW1mcnF6X1dyMlpwQ2RIZC1YeV9QbFdHaE80RmN3?oc=5) (Spiegel)
 
 
 ## Japan
@@ -345,7 +345,7 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Qui sont ceux qui se sont détournés de Trump aux élections sénatoriales de mi-mandat ?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEVZb2FBNTBMeGdLb2dnNHdfRmlWcnUxRDFqVXhTelB2YUtfalpQLTl3ZVhidUFzanNsdmRmb2RtbWFWcGJzWXUzVTc2V0ZhN29ic0JWVzZYczZzZ2RiZ0xwcEN1YVQ1bElNWC1zX1J1NzIxMnhEb1ZVeTZ0TEJMMjlxSU13Q0xuRFNvcWN1a0t1UVdoSEZ5NXlDeUMzd3NxV0xPX3hIUEk4LVh2N3RfUm5vLVM5bThKTTJN?oc=5) (The Conversation)
 - [Les midterms de 2026, un nouvel âge du long mouvement pour les droits civiques aux États-Unis](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVozTUFQQlVtTWpFSUNPc19OdE5RbnVOUmlTU1M3MHcxU2dia0JQV3VuTFVEWUZyZ25Ncmt5UVl0QTNsZXdFVVdKd3R4bTdtMWJ4ODlibk82ajE3VGVuQ1Znb1lIUGNtUldoX2JDNkJNRUxMRDFjaUx0am1NNV9OLWptS3RObXFMWDZtcUF5b2lvYjZPVWVNcFctWk5lY0RWdXpJOG9idlBEdnBzQzNZY3A0b1hYaWZCczFQZ2JqRENOM3RJMnV0NHdn?oc=5) (AOC media)
 - [Aux Etats-Unis, J. D. Vance tire les leçons des midterms et tente de renouer avec la base conservatrice démoralisée](https://news.google.com/rss/articles/CBMilAJBVV95cUxNSTc4VHRIaWg0SWp4QVUyNXlFb2M4emg1Z3Ytd0lXc19DV1lLZWp3TENxSi05LS1YNm0zTHpuWjJNbHpQLXhkalBIWXcxQlZIbUtCQjI0bEt4bWJPdGEtVVcwcjRkN3BxVmFsd1N6MUtGVTlNc3NRRGt0STUyYXM4RlAxNXR1N2pRNkwzNms4d3MteHNHbXlVNEZEMURXeWRVaWctM3QxZDc1a0xFTFNkNW5hRXBpS004M3dCYVpQOGkyVGZYQmg0aF9HYTltaXdmZXdjekZ1elF1VTRUQk9sdVJfNWRzNUV6c3lPdXR1dzNkeTAzNXYxQnE5aE16UXJ0azkyYnhQLUZTWklDNXhwbERrVWQ?oc=5) (Le Monde.fr)
-- [États-Unis : qui est Mike Waltz, fidèle de Trump nommé porte-parole de la Maison-Blanche ?](https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHo4em82aDJLSzlvREZXX1hVanJqdTg0Nng2bHMwQkZFc25XaUNKV3p0Sy13S1dTNE02UWFUZFFCTmZiUlRjNXhtT3JVUGpqc2ZVTVo1UENtcVZpYk16SFNDaDUwOXRzVGlwNUtqdU5KeUFRUF9wRmFCakd2a0FZQ1dzRGsxUXVhbkxDNHFVYzd3eUoyc3JGOF84a3VJTFNLU0wzbmZZa1ltUlFrdkFlLXBWYUQyd0c0b1h5a201ei1KNVZIZUx2UG5LTlZRQQ?oc=5) (La Croix)
+- [Élections de mi-mandat aux États-Unis : les démocrates remportent un 260e siège à la Chambre, un record depuis 1990](https://news.google.com/rss/articles/CBMilAJBVV95cUxOR1BycjRBaVdPV0phUmdnZ1hOelI0TWZqdDE4MDl3eC12SEVCUGh4c09keDBFZk42MmpEckFaT0QtTHp6X2NzUWNjSTNWX1JDdXV1YzVFRWxCaFh6YS1pbVEwRmp1TGlDQzB3ZHVOVnQ4SVhKcTV2M3VjLVZqMmJSeGxObmQwOGJJODB5U2ZVRGpaMU16TFB5R1lZTlVXMEx1SFhmbVpkRUVOUGo3WlRlSFlLSWhhQnFsSW9BeWh1VklYWk90Y2VZWG50d3BkUllKUzJRRE9oQWktMzQ0M211bzFXbi1YbmZpNzhPSHpmTTlva2NNTENwbXNQX3gtMlllS3dHd3dqWktrMzhjMTRCZVVQMUs?oc=5) (L'Avenir)
 
 
 ## Italy
@@ -413,11 +413,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### International students and visa workers
 
 - [Senate Upholds FAIR-Supported Nonimmigrant Visa Reforms](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEt3QWd6S0k1V3pNbFF2M3dLYUcyWm01YnNUdlJrN1MxMWtGd05TWnNTdlM0Y0hSQ3FJM0NkcFNRRkwxdmswU3o5cUV1YTJPeGVQT2htY3o5cjFRS1Z1bnV4OUg3Nm1ZN0dMVFpveVlVdDJndm1GbTlWTjEzbXpkdWs3UTcyZnRfZVV3ME1rVm96YWZfejhMNFR1ZFgyd210?oc=5) (Federation for American Immigration Reform)
-- [The H-1B Program Needs Radical Reform to Protect American Workers – AFPI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUE3NHZySFU4d0ctLXFHMVNTZkNTUFVHaW9fb0lRNVJnenVYcmFyeTloU0JTZFpZMHJyY2M2SkwxNzU1SmpSaUlINjY3ME5VTnN5azdWU096SVVkc2VDY3F0T2RWSUtBZm9Fc1pJTTBZLVBySWdmVmtEN05PYVJVRl81RGtOWjJ3cWNTOU1vWjlZOW56WTNieHh4WWFwOXNQYWxwMW5ZWUVFQQ?oc=5) (americafirstpolicy.com)
+- [AFPI Releases New Issue Brief on the Widespread Abuse of the H-1B Visa Program and How It Can Be Reformed](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcDhOVEVWYl9DWFRvbTlmOURxMjY1S25ZRTMzTHIzdlUwSS1Nd3dYdnNiZDM5NVZyaVFWQ0RWeVUwLTVacW5LeE8xREtmLXRlZnI3QmstTTNOdTlkbzhaQ0lvNmR3bWhzbFZZY0NMYTZBSWliQ0NGTmUwMUN4bjdMaVlvNHpBNWo0UGdmQ1BtLUZWTGhmNE5lRUl0RXBqVmRybU9panNyRzBSV2ZsYno2c0RnSTloOG1TQm1rQ3BybXJGZnRLeVNTVW5WVFlCTEN4UW1WVjhDaEVSWEc0?oc=5) (americafirstpolicy.com)
 - [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
-- [Where International Education Stands Going Into 2027](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYWxiMHFha3ZhbHhQazEzNFdlU2xVNHhpbHhiMFpvSmZvdW5NMmZ1RkpjNVlWNTdtMHpqTHFRWlBNYlBNeW4tckZDbWlhQlpCN0tmMEVzdGoxbE9lZUREaUNpN3hIWnA5Ty1UVjNhZEtzVFU0b1BzdGdQWmgzdXJVR0ZoSFp1V3Q2QS1uMWVfOE50X2RHSmZUVUViOTFuTTI0LXlnU1lhSlphc2VkSmVDZEo2Nmc3QWVZLVV6Qy16T1cxVUFmX1E?oc=5) (Inside Higher Ed)
 - [US Senator Still Plans to Allow States to ‘Opt Out’ of Federal Hemp Product Ban](https://news.google.com/rss/articles/CBMizwFBVV95cUxNUDJGcmRZcTdsZ3VENmxZTW5uR2p6ZkYyUko5QmhxcDUtYlJxTDlrc29QamtNbHpnbEVvMTh4MllEOGJOZnBYWWJfT1RhSkljck5GYy0zUC1oa3Bscm5DUTZtQ3UtNFpIdFdJQXlDLWdIV0YzRUJXcEhEZU9QY2RzSmxqM0RTOFBXc1pEdE9SX0pvOGZ3c1Y4VEpKbldsTWpZX0tsR1NUY29JSHhOc01Cb1RpY20xbngzS190bWRQTDJDZHFpYnhUUEMzdGR3T2M?oc=5) (Cannabis Business Times)
 - [Congress Is Suddenly Remembering How to Do Its Job](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVdaaFp0QWs1RThLTjUyc1lvYmhFYm1jczRmX1FMRWJBV0d2WFloQTFnNGM0dW4xQ3p3Rm0teWREUmxSNWx4M3hiVnZYNTFETkNBQVA0Ql9ZejFUQU5PT0czdDBvazVfME54LUtkQnJJY1h2SWd5ZTNwRmdKQ2FNaDN4VUU?oc=5) (The Atlantic)
+- [House Stopgap Bill Would Put Next Visa Cliff in H-1B Season](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGlVVVI0bWFCREd3ZkNlcm9oTlZiSkFlckZrejF1N00yVUt6c3VHQkdMMmF4UG9JOVFJTGNwM0REb1BmT19ycW50WnhzRnlUSzFwTXFpc1RUX29FeFZFZjUycjh4MVBTVDI0c0x4clBNWGdValFKOVItakFvb2pYdklzVmE?oc=5) (immigration-analytics.com)
 
 ### Census and election data
 
