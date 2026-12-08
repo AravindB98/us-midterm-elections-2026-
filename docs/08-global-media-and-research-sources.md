@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-08T17:53:00Z**.
+> Latest headlines refreshed: **2026-12-08T18:08:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -99,7 +99,7 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [列国鉴丨记者观察：中期选举后 美国两党重新布局](https://news.google.com/rss/articles/CBMif0FVX3lxTFB1OTBuRlV4aHdEQ0taMGJpc0xwdjVBVE55ZWwyWl9YeWwzT0lIX3FyS3lEOGc2MjF3WUZQcGliUENLWjA2MmdNS2hPbXlRUHhwekRwUTFBbkdYOVFEc3Bxd2VrcnV1Q2dTa1JOMFhweUF6WmlHaFdKeW5aQ2lDNWc?oc=5) (新华网)
 - [中期选举脚步渐近 特朗普酝酿“大招”：据悉考虑削减资本利得税](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42RjZHWU1Jd2JsZE1JVThUZHhOZHhabkZhWmM5NXJwdGNIVDEwNzVsRUM0QXdkX1BlTkw2UUZ3WkJ4Ym5YYnJiRw?oc=5) (财联社)
 - [美国中期选举结果如何影响特朗普政府的关税和贸易议程？｜全球贸易观察](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRWdwTWl6TlNPWUgyTkRtdDJ1THZ5a0plMkVFS1ZEcFRSNldOY010aEgyalRwd0xnNlZWbU1KOWhPQTJNTTRTRWJUOXJXVlZ1QzZV?oc=5) (第一财经)
-- [王缉思：美国中期选举结果削弱了特朗普政府的执政能力，使其外交战略的不可预见性增加_滚动新闻_财经](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1czZOVndBQXE2Y0VGRGZ1XzFNWWdxeGd1MzhhN3pnVkVtdk5oT2h1amhyR2I2dzUyUXo4RDVERXhHOXFTR0EyZUFJYnkwQlhrOGhaY2pXT0F2OWZXdEJyag?oc=5) (证券之星)
+- [专访：美国中期选举释放贸易政策转向信号](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nU2hKYWlRXzFyd3NpV0JPZWx1NTEwWHpmck1Tei01MFZIZUp0TXFsbU0xalJtLUM5VEZrb0tuSFVQYWp5c0NfajZPel9vc1VXT19jSmc1N1o?oc=5) (中美印象)
 
 
 ## Indonesia
@@ -118,10 +118,10 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 
 **Latest headlines (auto-updated):**
 - [Trump tunjuk Mike Waltz jadi juru bicara Gedung Putih](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXhYRGh4ZmJEQXlUQVpndjZuOVJ0azJMRElUNFVFVzFZTWNBTVNadmVkTktEMmY4bGRKWTNGQ3FhaEFuc0p2SFRGRWtPazM0ZmttZ0daWlZOVXhMa0RHRVhNSlJsQzZTOEZTclVNbi1EOU56MnI1dDNMR29WT1h1dEJnSXBwbWhJYmVkcENReXJ2TldjaWVfeGVCaFRqY2xx0gGgAUFVX3lxTE9leFhEaHhmYkRBeVRBWmd2Nm45UnRrMkxESVQ0VUVXMVlNY0FNU1p2ZWROS0QyZjhsZEpZM0ZDcWFoQW5zSnZIVEZFa09rMzRma21nR1paVk5VeExrREdFWE1KUmxDNlM4RlNyVU1uLUQ5TnoycjV0M0xHb1ZPWHV0QmdJcHBtaEliZWRwQ1F5cnZOV2NpZV94ZUJoVGpjbHE?oc=5) (ANTARA News Bali)
+- [Rektor UPI: Hukum Pemimpin Lewat Bilik Suara di Pemilu](https://news.google.com/rss/articles/CBMihgFBVV95cUxNb01zZkpBT1hYams0alRoY3BGSDRUOTlYRVhBYy00TWNJSnhzMjBrZ0hieGRoaVVWaTE2X3RPbWk3SGY2MUMwd1lJaHRFY0RYamtvS1hJQWpBckpsZmkxVHRnbE9VTDJVNVFFOWhTc0pRUzEtZXhpZHVDZW5jbVltSGNkMjRZZw?oc=5) (Metrosulawesi)
 - [John Bolton Divonis Enam Bulan Penjara atas Kasus Dokumen Rahasia](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md1hXOUtlc3dEdXVKVHkydzdsME8zNlQ3Ni02QjA0LXpTMmFJV2NEWGtaN1RsWHBIaE11NmdMODFITmYtWi1YTmdVM044MkZ1RU9WeC1CR2ZpUmtWRzZfUkI0WnRPcjdkQTdnNQ?oc=5) (Limapagi)
 - [IHSG Berpeluang Lanjut Rebound pada Perdagangan 3 November](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMzhQSVlXTlBLZExtZUNUbDJPdWctLWJYcUVtWEFQTjRRc0xuV3VGblZVM1lFQmc1N201TXFVd2Rhc2ZVcEVYZ29xRWJyVVdTWWFJ?oc=5) (شبكة تواصل الإخبارية)
 - [SpaceX dan Tesla Batalkan Rencana Merger Senilai Rp 62.712 Triliun](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsNjlMN1UzTUFNdHd5dU5SdjlJbnM2MkdGSWVES2c3ek43Q1hpd1E1aVNfNTBqeUt4X3hYNVgxZmNFSHUwQmR4c1V6M1ZmcThETjQyd3RBaGEzUG1KQ05PLW56Sl81YWhsTUs4QQ?oc=5) (Limapagi)
-- [Kapal Tanker Rusia Putar Balik, Pengiriman 300.000 Barel Solar Gagal](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KdTMwakJjQjlUOFUwYnVMdGViMTJKQ2FxYV9TQ3VTZHdkNDBJVkVqLXI1QzhrOXdYUExFVGhWZ0pWV2kxNG5Icnk5NTVxNXp0WURB?oc=5) (شبكة تواصل الإخبارية)
 
 
 ## Pakistan
@@ -185,10 +185,10 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 **Research and think tanks:** [CEBRI (Brazilian Center for International Relations)](https://www.cebri.org/) · [Fundação Getulio Vargas (FGV)](https://portal.fgv.br/) · [Insper](https://www.insper.edu.br/)
 
 **Latest headlines (auto-updated):**
+- [Atlas: Democratas seriam favoritos se eleição de meio de mandato fosse hoje](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdG0yT3k5Y2NURFZ6S1paanVvWVNRTVRiTW81SVFmT0FEOHN2NU94VjZQUnhKUF81U2k3RTF2ZDd3d3ZybVRlRkRSdVNQZFdLa3ByUFZqVWQ2M002TnZzblBObzFyUDdFZW5UbTAta2RQRTRnc0lfazhxczNXVXFmYS1WT3ZWcS1ZOEFOcUFfSXBJcDhfV3U3N1F0YUlTYkdXUmdNcm1zNzdsalV6NXRtd2ZwTEFNMmJHbXc?oc=5) (CNN Brasil)
 - [Democratas aumentam para 260 cadeiras sua maioria na Câmara de Representantes](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSzFTU1RLZklJM0xTSFpzWmxMVEx3N2txX0pERVJKdExpaExOVThkSnp3b2NOeTJmNmpPYm9qYmlkaHRiTzhCcm5TMWxGUFcwamVNb1ZucXMtTU5wdS1aQlMyNk5Bc1hVZkdnM0V2VkpaNE9jQm5wVWZ4cWp2UTFQNjlvS0t4SXlDT0RjbHFkeldyT0JlbGNWc0w0MnVSRy1YWkhRdENkbGlwR05MRUVWYTdTSmt5MmlKM0RSeXd1M3dHS3VCUGdEMy14ZE9odUVxRl9EN0FycUsteE030gHcAUFVX3lxTE5LMVNTVEtmSUkzTFNIWnNabExUTHc3a3FfSkRFUkp0TGloTE5VOGRKendvY055MmY2ak9ib2piaWRodGJPOEJyblMxbEZQVzBqZU1vVm5xcy1NTnB1LVpCUzI2TkFzWFVmR2czRXZWSlo0T2NCbnBVZnhxanZRMVA2OW9LS3hJeUNPRGNscWR6V3JPQmVsY1ZzTDQydVJHLVhaSFF0Q2RsaXBHTkxFRVZhN1NKa3kyaUozRFJ5d3Uzd0dLdUJQZ0QzLXhkT2h1RXFGX0Q3QXJxSy14TTc?oc=5) (O GLOBO)
 - [O presidente dos Estados Unidos, Donald Trump, voltou a questionar nesta sexta-feira (4), sem apresentar provas, a lisura das eleições brasileiras, ao mesmo tempo em que reiterou ter uma boa relação com o presidente Lula (PT). A nova declaração de Tru](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwbmwtem9teHFBZmVpdldtR3RDeDFwX1hJSjBIN0pYRHJGZFpDaXlVSHRTUkVaUWxqQmdiS2hQRnkzYkhYN2w4RnlISUNqTkpZSHc?oc=5) (Instagram)
 - [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
-- [Trump diz que não pretende substituir Hegseth como secretário de Defesa](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObVFyWWt4b0JYVDBKNjRqbERIbnhmRkhSbjBiUXhBWG1GXzhzLWFqaWxaWXdXOXRWV08xU1c1Y3pZZFktSWZYUF8wQVRvS2NncFR5dTlTNzJUMkU3bXpKZkJZVENXNk5SbTNPb05rdV9PX3YwX2NocmI1bnhPa1k1bWhraklMZUE2amk1YTNhVXpNSHhZdjd0Y3RJMFhpX0ttVVBMcURSeTdtNzVnNndqaXNhcmplQTJkNnhz?oc=5) (CNN Brasil)
 - [Guerra no Irã ameaça acordo para evitar paralisação do governo dos EUA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm5ET01mM2dJZVFuTktadS03QW43aGV6X1B6YTRJWENSWXpyMkpRYUprVUZDSnEwcEZKQm9nNkk1cVdDbFBvOXY3WVBIaGhEbXBUbHplWnVmQkgwbkgtYWZ0RnlsX2J0VHlBX1MtLW16b2QzcHZqVFU2eHEwRXJfaF81UWdUYUNGY0phTHJudno3TEM2ZzB1SWNCSzIyS2tGMnNfb2V3?oc=5) (VEJA)
 
 
