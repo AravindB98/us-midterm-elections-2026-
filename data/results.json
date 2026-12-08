@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T20:22:59Z",
+ "updated_utc": "2026-12-08T20:38:00Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -202,20 +202,20 @@
     {
      "name": "James Talarico",
      "party": "Democratic Party (United States)",
-     "votes": 5447080,
-     "pct": 55.09,
+     "votes": 5469631,
+     "pct": 55.08,
      "party_code": "D"
     },
     {
      "name": "Ken Paxton",
      "party": "Republican Party (United States)",
-     "votes": 4250704,
-     "pct": 42.99,
+     "votes": 4264317,
+     "pct": 42.94,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-   "source_revised": "2026-12-08T16:42:10Z"
+   "source_revised": "2026-12-08T20:34:16Z"
   },
   "South Carolina|Senate": {
    "state": "South Carolina",
@@ -1218,20 +1218,20 @@
     {
      "name": "Gina Hinojosa",
      "party": "Texas Democratic Party",
-     "votes": 5232690,
-     "pct": 52.82,
+     "votes": 5253023,
+     "pct": 52.81,
      "party_code": "D"
     },
     {
      "name": "Greg Abbott",
      "party": "Republican Party of Texas",
-     "votes": 4525990,
-     "pct": 45.69,
+     "votes": 4540462,
+     "pct": 45.65,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-   "source_revised": "2026-12-08T04:22:24Z"
+   "source_revised": "2026-12-08T20:37:07Z"
   },
   "New Hampshire|Governor": {
    "state": "New Hampshire",
