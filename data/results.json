@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T01:51:22Z",
+ "updated_utc": "2026-12-08T02:06:22Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -1509,7 +1509,7 @@
    "pending_winner": null,
    "candidates": [
     {
-     "name": "Ugly Face Lady",
+     "name": "Kathy Hochul",
      "party": "Democratic Party (United States)",
      "votes": 3673133,
      "pct": 59.77,
@@ -1524,11 +1524,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_New_York_gubernatorial_election",
-   "source_revised": "2026-12-08T01:44:33Z",
-   "call_source": {
-    "by": "ABC News",
-    "url": "https://abc7ny.com/live-updates/election-day-2026-what-voters-need-know-ny-nj-ct/20008999/entry/20013549/"
-   }
+   "source_revised": "2026-12-08T02:02:39Z"
   },
   "Alabama|Governor": {
    "state": "Alabama",
