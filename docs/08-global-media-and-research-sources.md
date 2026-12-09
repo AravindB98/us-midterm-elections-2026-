@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-09T14:09:33Z**.
+> Latest headlines refreshed: **2026-12-09T14:19:31Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -324,8 +324,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Lame Duck or Loose Cannon? The Implications of the US Midterm Results for Europe](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlh2WVZkMmVYY1hzZzdvNTJYTFpva0RIcEZkUENHMmlmVjdpTVNVUkhDWml1Q1ZWcFk4WXh4ZzJFaFFMeHI4LWhsWGloeHFlY0t5RE1MY2sweTI5bnI0c1JHdXBzSFFrWUtOSF96OHNLdW1sZVF4UkdZVDBwUnh2TkU5eGZjY1l1SFNFRGF5aXFOQlhMbUhSaG1LeDJlWGxROEdocWJaR1Q3Ym8?oc=5) (Bloomsbury Intelligence and Security Institute (BISI))
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
+- [Midterm Elections Live Updates: Democrats’ Lead in Mississippi Senate Race Grows](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOEhyQVI4QzR2YkQ4SklicndGeEdreEtYMHMyNWZHQWZacEVxcjVsbzNUQzNIdEczQkVhbks5d3hVdTdHcmJRc0R6WEdiY2RKLWFrVEF1aVhTYVV1ZmFIbWlUOEFNaTA5UlFFc05Fd25JWWtP?oc=5) (The New York Times)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [US Democrat flips Ohio house seat after 2,567 missing ballots discovered](https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5) (The Guardian)
 
 
 ## France
@@ -413,11 +413,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### International students and visa workers
 
 - [Senate Upholds FAIR-Supported Nonimmigrant Visa Reforms](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEt3QWd6S0k1V3pNbFF2M3dLYUcyWm01YnNUdlJrN1MxMWtGd05TWnNTdlM0Y0hSQ3FJM0NkcFNRRkwxdmswU3o5cUV1YTJPeGVQT2htY3o5cjFRS1Z1bnV4OUg3Nm1ZN0dMVFpveVlVdDJndm1GbTlWTjEzbXpkdWs3UTcyZnRfZVV3ME1rVm96YWZfejhMNFR1ZFgyd210?oc=5) (Federation for American Immigration Reform)
-- [AFPI Releases New Issue Brief on the Widespread Abuse of the H-1B Visa Program and How It Can Be Reformed](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcDhOVEVWYl9DWFRvbTlmOURxMjY1S25ZRTMzTHIzdlUwSS1Nd3dYdnNiZDM5NVZyaVFWQ0RWeVUwLTVacW5LeE8xREtmLXRlZnI3QmstTTNOdTlkbzhaQ0lvNmR3bWhzbFZZY0NMYTZBSWliQ0NGTmUwMUN4bjdMaVlvNHpBNWo0UGdmQ1BtLUZWTGhmNE5lRUl0RXBqVmRybU9panNyRzBSV2ZsYno2c0RnSTloOG1TQm1rQ3BybXJGZnRLeVNTVW5WVFlCTEN4UW1WVjhDaEVSWEc0?oc=5) (americafirstpolicy.com)
-- [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [Congress Is Suddenly Remembering How to Do Its Job](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVdaaFp0QWs1RThLTjUyc1lvYmhFYm1jczRmX1FMRWJBV0d2WFloQTFnNGM0dW4xQ3p3Rm0teWREUmxSNWx4M3hiVnZYNTFETkNBQVA0Ql9ZejFUQU5PT0czdDBvazVfME54LUtkQnJJY1h2SWd5ZTNwRmdKQ2FNaDN4VUU?oc=5) (The Atlantic)
-- [House Stopgap Bill Would Put Next Visa Cliff in H-1B Season](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGlVVVI0bWFCREd3ZkNlcm9oTlZiSkFlckZrejF1N00yVUt6c3VHQkdMMmF4UG9JOVFJTGNwM0REb1BmT19ycW50WnhzRnlUSzFwTXFpc1RUX29FeFZFZjUycjh4MVBTVDI0c0x4clBNWGdValFKOVItakFvb2pYdklzVmE?oc=5) (immigration-analytics.com)
+- [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
+- [AFPI Releases New Issue Brief on the Widespread Abuse of the H-1B Visa Program and How It Can Be Reformed](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcDhOVEVWYl9DWFRvbTlmOURxMjY1S25ZRTMzTHIzdlUwSS1Nd3dYdnNiZDM5NVZyaVFWQ0RWeVUwLTVacW5LeE8xREtmLXRlZnI3QmstTTNOdTlkbzhaQ0lvNmR3bWhzbFZZY0NMYTZBSWliQ0NGTmUwMUN4bjdMaVlvNHpBNWo0UGdmQ1BtLUZWTGhmNE5lRUl0RXBqVmRybU9panNyRzBSV2ZsYno2c0RnSTloOG1TQm1rQ3BybXJGZnRLeVNTVW5WVFlCTEN4UW1WVjhDaEVSWEc0?oc=5) (americafirstpolicy.com)
 - [The H-1B Program Needs Radical Reform to Protect American Workers – AFPI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUE3NHZySFU4d0ctLXFHMVNTZkNTUFVHaW9fb0lRNVJnenVYcmFyeTloU0JTZFpZMHJyY2M2SkwxNzU1SmpSaUlINjY3ME5VTnN5azdWU096SVVkc2VDY3F0T2RWSUtBZm9Fc1pJTTBZLVBySWdmVmtEN05PYVJVRl81RGtOWjJ3cWNTOU1vWjlZOW56WTNieHh4WWFwOXNQYWxwMW5ZWUVFQQ?oc=5) (americafirstpolicy.com)
+- [Trump’s PAC spent $471 million on midterms as Republicans suffered historic losses | CNN Politics](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZFh0Nk5fTWktalNzZXAtal9HM3VGSkl3U1ZGSE9zZ3dDdW96dzZZRDFXdTdKbV82SklidFdvblRoWVpUb1R6c1VaVjkyaHVkdFFIX2ZMcGdpNVd6LVJENTl1RGlYWGw3QXhJVlU5OTZzU0NNQzRnTXdUd3BJZTZZN3RmRUk4YmM?oc=5) (CNN)
 
 ### Census and election data
 
