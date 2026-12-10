@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-10T10:56:43Z**.
+> Latest headlines refreshed: **2026-12-10T11:11:43Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -73,9 +73,9 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 **Latest headlines (auto-updated):**
 - [What the Midterms Mean for American Democracy and the World](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk9KTmhXcFd1MHRRSS1uV2JUN2dtQ0tibGVYLXIxckdlLWlaUDU0bmg2SmxHYVRzM3NlbDlxUXhPa0lfc1pBaTRUNlhaQ3ZTOVdZWVVxTm1qS1BUdWZYZld4dWFZaHRyMi1Gb1RLTVM5UHA0a1Z2LUkyaXZBMmN2V0Yzcw?oc=5) (Freeman Spogli Institute for International Studies)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [Trump push for state voter rolls rebuffed by courts as midterms near](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3U0cTRtZkJoNDhJUks1dFpJUHk2VHlNOTZ5T1p0NzFrWW5vZ3E5VzFTVll3ZzJDNmVTem9hUkoxbzdnUExlaC1yWlBvZEstYy1yXzlrNEFReTkzbTl5Q2NhTTJhNV9qcW9Dd3FIRUJMNkRnYmxCMDNubHRjZ3ktblUzQjdVVEFyYTNVbEtTOXItNVB2b0RoTXhn?oc=5) (DD News)
-- [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [Seen and heard at the US midterm elections](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRVFwNERFall2YlBYd3pjVkZ0OUZDNnZQU3o0d1ZjeEw5LW5hWVRpMHFsb1JvOEQ5eGlRTDR3ejNDTlM2Q29QY1pNRQ?oc=5) (AFP.com)
+- [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## China
@@ -300,8 +300,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [米中間選挙、民主党得票数が3割上回る 反トランプうねり52年ぶり大差](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZNWVfdF9tRjdlM2p5ZTdzekJpZDhlUG92NG83WlJYTTRjQ0kxc0hlbThJVmh5alB4eWZIYXpvcTRSZHpwRVJyUTk3UF94S0FTMGtkem9aRHJPMkt3RldkZXdaX0VlR1MzMXIzeQ?oc=5) (日本経済新聞)
 - [（Ｑｕｅｓｔｉｏｎ）米中間選挙、なぜ若者は民主に投票？ ミンディー・ロメロさん](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9URFpyWkR5Zm00UmdqSEVBelk3aXlxQ0gwdGdtNm1KZ3FqcEgyOXV2cXlvc1J2ZEZNcVNFY1otTkJ6bUJhMGNYSkJ4dUNURG5nbVdINjZjdlB2V1RK?oc=5) (朝日新聞)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [レッドからブルーの衝撃 米中間選挙を受け円相場は？](https://news.google.com/rss/articles/CBMif0FVX3lxTFBha0NhMm9Ib0JhT0x2TF8yclZmT210U2x5WE5oMlZIVmM4em9QYkFkRXphNnJfVVpBZU5NT29nWnhqT1NvcmliOEFSOE1TRkQ1b0cyQkk2dVBUWlZtVF9tS01TeUJoZE16Qm5tQ3Rza200NExoVGl6NHhlOC1YRUU?oc=5) (毎日新聞)
-- [【米中間選挙】大統領の「汚い手口」警戒 敗北拒否で再び混乱も](https://news.google.com/rss/articles/CBMiUkFVX3lxTE45b1VZMmtySEZaTTBVZHZoeWRnTnFUbjI4NDMyZHo2dXoxblliWWVKWlljRjlLc3I4ZFNiUHU0NnZfTnZ0OGh6d2g3R3lUUzYtNmc?oc=5) (山陽新聞)
+- [全米の｢青い波｣を可視化 中間選挙、9割が24年大統領選から民主寄りに](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JSE9aOG1fY3E5OU92OFV3UTBxX3ZjdFZZZXpzbWF1cjFQWUJnd2dnR1c5ME54WGRaUk0tN04xb0djd1l4NGxCN1NZd29PSmlhUXF0YW5DcDAtSFhKVFZsR2lYSXRsejlJU1lQRA?oc=5) (日本経済新聞)
+- [米上院民主党トップのシューマー氏、2028年の再選は目指さないと表明](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00dFd0RWpFb3BmcGpRazlBdzY2Nl8yNjBqaUJBRDZaeGxKa1JzdHFiclJHYXBLR1BHZ1RtbkZ1Wmo0T3NuejQwY1FiRi1YVFNfRVk3cWFXcFk5MzFZSTF5ONIBZkFVX3lxTE1LeDFyakRaZ1ptblhKZHY2WXozUmZoNGVLY1pleC1yX3JkZERMMFdELWF1VmJYNHQ3YXl2YU91OW9zVnN3a3RKRDBaM2R4M1VyT3E0cmdlVEZYRUMzZUtKTTU0dXJyQQ?oc=5) (BBC)
 
 
 ## United Kingdom
