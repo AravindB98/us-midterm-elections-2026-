@@ -43,7 +43,7 @@
 Every minute a GitHub Action re-reads the public forecasters below, extracts the latest win probabilities, recomputes the averages, redraws every chart, and rewrites this section. If a source can't be read, its last good value is kept and marked **stale**, so numbers never silently disappear. Every figure links to its source.
 
 <!-- LIVE:START -->
-_Last automatic update: **2026-12-09 23:56 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
+_Last automatic update: **2026-12-10 00:11 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
 
 ### 🧾 Conclusion (auto-generated from all sources)
 
@@ -61,10 +61,10 @@ _Last automatic update: **2026-12-09 23:56 UTC**. Markets refresh every minute, 
 
 | Source | Type | House (D) | Senate (D) | As of |
 |---|---|---|---|---|
-| [midtermforecast.com](https://midtermforecast.com/) | Forecast models | 91.0% | 76.0% | 2026-12-09 |
-| [Kalshi](https://news.kalshi.com/p/2026-midterm-predictions) | Prediction markets | 94.1% | 75.0% | 2026-12-09 |
-| [PredictIt](https://www.predictit.org/) | Prediction markets | 8.0% | 99.0% | 2026-12-09 |
-| [Manifold Markets](https://manifold.markets/) | Crowd forecasts | 2.6% | 7.3% | 2026-12-09 |
+| [midtermforecast.com](https://midtermforecast.com/) | Forecast models | 91.0% | 76.0% | 2026-12-10 |
+| [Kalshi](https://news.kalshi.com/p/2026-midterm-predictions) | Prediction markets | 94.1% | 75.0% | 2026-12-10 |
+| [PredictIt](https://www.predictit.org/) | Prediction markets | 8.0% | 99.0% | 2026-12-10 |
+| [Manifold Markets](https://manifold.markets/) | Crowd forecasts | 2.6% | 7.3% | 2026-12-10 |
 
 All 179 sources, grouped by type (models, markets, raters, pollsters, news, TV, social, academic, AI, repos): **[docs/09](docs/09-all-sources-consensus.md)**.
 
