@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T00:28:29Z",
+  "updated_utc": "2026-12-11T00:43:28Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -152,7 +152,7 @@
       "type": "crowd_forecast",
       "url": "https://manifold.markets/",
       "lean": "Nonpartisan / unrated",
-      "status": "live",
+      "status": "stale",
       "house": 2.6,
       "senate": 7.3,
       "as_of": "2026-12-11"
