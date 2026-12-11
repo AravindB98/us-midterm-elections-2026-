@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-11T22:59:59Z**.
+> Latest headlines refreshed: **2026-12-11T23:15:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -274,10 +274,10 @@ _Note: ARD, ZDF and DW are public broadcasters._
 
 **Latest headlines (auto-updated):**
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
+- [Iran: US-Repräsentantenhaus beschließt Resolution gegen Irankrieg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUtMUmJwR3FndGZoaW52QWZJNXBOaXlpNkMyV2t6bnJrNW5wSlFNUGx6d0JHUnFhUk9CV3VFTWZqSTBJVFBpZWdtS182V3BRMnhaRW5VXzFnUWZyMktqbUVCbklyQmpFNHotdzJ4UVN4QmZBMmt5LUZSTmdPdW96bTV1bUV1T2FOdmNxUERlbnpOdGhCemZGcWw1bWFBa3ZwYWl4RlZXbjZLTUVfZDhPQWthUFBEdFNwSk52WEhiVnd6Qnl1dlo5cDlnbw?oc=5) (Spiegel)
 - [Claude bei den US-Zwischenwahlen 2026: Die Analyse](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjU2YkRFZWhLRXVlVG9EMFFGSkVaWmJnRURkUTdueHZoNVJSZ1JDMGttZ3N1ajVBajVlQXZhcmNodEFqQjlkMEF3RVRZb0xSVEZJbm10cDR4aWdWeHZmNGNudzJIZE5TM0JkSmRTLUMwZkpTZ1VJYnE5U2lRRFFFazJlZXpleFp1bXVsSjhmb3Zrbm83WWNwSkpWQUlIdUlwUXFyN3F4aFpFWF9fY1RPN0ktNnR1Q0NK?oc=5) (KarloBag.eu)
 - [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 - [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
-- [Hedgefonds: Dritter Verlustmonat in Folge, interessante Lichtblicke im Gesundheitssektor | Investments | Aktuell](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUpPVHd2S2huQlV5YWNMaFJVcUtnTTBhcm5CSkEySGtJRWdNSkZVX1VlRWQzd2J1eTkxbVBMOEJnS2xGZGtSTjRCb2RIUi1JTVVkSVNlV1p1S0p0bnNKSW9oQ1NtR01USHc3bEhaaTRYU3Z4QWNYbGZDdFdaOFFSbDJjdnliTWZwRFNySQ?oc=5) (investrends.ch)
 
 
 ## Japan
@@ -301,7 +301,7 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [米中間選挙も的中の予測ビジネス、日本にも 「集合知」という新市場](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXg4QmlYNDZtLVM4YXpIWHJlaVhqbFlqUVpBcGNQNXRiRU1VVmJtcXNpeVpHclBuc1lJLWJ2WkxaeWpZcGVDdmZodjdFUW9iT2xwNE91NzV1ZUhDVERJNUZUNmRVTm9Ld2tRZA?oc=5) (日経ビジネス電子版)
 - [トランプはなぜ米中間選挙で惨敗したか。57歳でハーバード留学したアナウンサーが共和党の牙城テキサスで見たもの（FRaU）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUXFrdF9tXzZGc05OU2doNFNCRVRuUWNaTkQ4SnpIOGhpYW8zTTJjWE53NzRwT0w3TFRUd2s3MmJwRG94cDJmaGNvOHFtbkZ5d3R0V1hNU0Jmcjg4R2JxcXNHbTA4N3N3cWppYUZNRHl2cXVVbkVIamhzZ3VlRVE?oc=5) (Yahoo!ニュース)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [米上院民主党トップのシューマー氏、2028年の再選は目指さないと表明](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00dFd0RWpFb3BmcGpRazlBdzY2Nl8yNjBqaUJBRDZaeGxKa1JzdHFiclJHYXBLR1BHZ1RtbkZ1Wmo0T3NuejQwY1FiRi1YVFNfRVk3cWFXcFk5MzFZSTF5ONIBZkFVX3lxTE1LeDFyakRaZ1ptblhKZHY2WXozUmZoNGVLY1pleC1yX3JkZERMMFdELWF1VmJYNHQ3YXl2YU91OW9zVnN3a3RKRDBaM2R4M1VyT3E0cmdlVEZYRUMzZUtKTTU0dXJyQQ?oc=5) (BBC)
+- [米中間選挙で民主党が大勝、インフレへの怒りとトランプ疲れが追い風 フォトギャラリー | TBS CROSS DIG with Bloomberg](https://news.google.com/rss/articles/CBMifEFVX3lxTE12YkVrU285azRfSFh2WGdKNmZrSDRJekJGSUluSGgtNThYNjNXel9RS1JwTXlDelRjV3owaV96YWJHQnNyNmktc0RwcS1BUEt6V3F5NnRJZTgtU3dtaVF5QVB5UjdWdUpxX1Nrd1c3RVA2NmhHLXNXOGs2cmo?oc=5) (TBS NEWS DIG)
 
 
 ## United Kingdom
@@ -385,9 +385,9 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
-- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [How Voters and the ACLU Defended Our Elections](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xhYVcwbnc1VldsRVZMRkNQMlZTc20ydlh2RU9nUVBONWk5ZFVfc3BNYlFKMlp3MUpBQVdDcFZlM0ItVWctaHlsUW41bW9Kc3RYUXRuS2hyRU91VFFjSEVmSmV1aFI5OHRKZGpJMzg0MThpbXQ1dzlMSVNWNjFTSHpXT19yZ0t3M1dIbHVLNENNVEdOc3RaakFGV014VnUwVmRXcjVlMzhjZw?oc=5) (American Civil Liberties Union)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## Live topic feeds
@@ -426,7 +426,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOW1OcEphdV9wbWIwNHplcWJyaFdkd3BySHdXamNUdjhvVG51N1gzV0doUEM0Tm9YXy11NEs0RGVaRDhMb2JHYVMyMk5BMktzUno2TnAzbFNHU1BIUnZPNDdIbGIyb0NTU3EyYlV6NzhnLWFRWXdVeEtmTktPVnBQQWtjelNRYXk1ZEZyNzBsMFRzdTRHSTlRb3l4TDlneDJQZ1NXS1dTRWRmVjQ2d1hsVkk5el9tZw?oc=5) (WUNC News)
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [How Texas Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jT3l2eVZicnkxNjNzWW9QcDlmR0NneThvdWNvSUZtUHV1dDhUWGlGYmtEdnZ2cTY4MVNhcFNsM2tFYzhKUWVhRGQxd1pmM3B2NkhtNUxJandadHNCSDllTWtpT3QwREhvWXdCcEJwWGdCN2FKLXVZSDg4TklpUTg?oc=5) (The New York Times)
-- [Who represents you? New Congress is younger, more diverse](https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdkttYnVoR3lnV1hZSDQ5eHhMdHItdUVuWVBLQWZkY2l3ZEFTb2E1cTZxWFFVMlIzeVpaNDFaUWprZGdhRk54eXQtcWQzOFlKWEF0VXNfWHVndnRLMDRNdEJQQXk4UFRZQjlTUXdpaGd3MHlPd2VnTTNZTnN2dW8?oc=5) (KCRA)
+- [The surprising midterm wins that could signal a tipping point in 2028](https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ZVJwMXM4bldIajU4cmd4QURua1NjdzBPQkc4VTBldnJ5alJ6Q1dBalZOVU9iVEtpMmxFNm5YQlBnOG9VYktYX3NxM1NveGt0X1p5cVBCMnpUbXhKVWx4QUpyQ1JULUhWU184VmVjLW1jZ3dLdDY2eHJMZHA0Z0E?oc=5) (CNN)
 
 ---
 
