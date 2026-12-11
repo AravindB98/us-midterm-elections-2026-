@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T04:59:01Z",
+  "updated_utc": "2026-12-11T05:14:00Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -144,7 +144,7 @@
       "lean": "Nonpartisan / unrated",
       "status": "live",
       "senate": 99.0,
-      "house": 7.0,
+      "house": 5.0,
       "as_of": "2026-12-11"
     },
     "manifold": {
@@ -177,7 +177,7 @@
     }
   },
   "ensemble": {
-    "house_dem": 57.6,
+    "house_dem": 57.1,
     "house_n": 4,
     "senate_dem": 72.7,
     "senate_n": 4
@@ -198,8 +198,8 @@
   "disclaimer": "This is only a collection of publicly available resources and forecasts. The creator is neutral and does not support any political party, candidate or ideology.",
   "consensus": {
     "house": {
-      "value": 57.6,
-      "median": 49.0,
+      "value": 57.1,
+      "median": 48.0,
       "n": 4,
       "min": {
         "value": 2.6,
@@ -210,10 +210,10 @@
         "source": "Kalshi"
       },
       "share_favoring_dem": 50,
-      "stdev": 43.9,
+      "stdev": 44.4,
       "by_type": {
         "forecast_model": 91.0,
-        "prediction_market": 50.5,
+        "prediction_market": 49.5,
         "crowd_forecast": 2.6
       },
       "sources": [
@@ -250,7 +250,7 @@
       ]
     },
     "conclusion": [
-      "House: Democrats slightly favored (weighted average 58% Democratic across 4 fresh sources; 50% of sources favor Democrats). Range: 3% (Manifold Markets) to 94% (Kalshi). Sources disagree substantially, so treat this as uncertain.",
+      "House: Democrats slightly favored (weighted average 57% Democratic across 4 fresh sources; 50% of sources favor Democrats). Range: 3% (Manifold Markets) to 94% (Kalshi). Sources disagree substantially, so treat this as uncertain.",
       "Senate: Democrats favored (weighted average 73% Democratic across 4 fresh sources; 75% of sources favor Democrats). Range: 7% (Manifold Markets) to 99% (PredictIt). Sources disagree substantially, so treat this as uncertain.",
       "Expert raters (Cook, Fox News Power Rankings) see the Senate as closer than most models: Cook calls Democrats slight favorites and Fox rates Senate control a toss-up. Polling errors of 3 to 5 points in one direction have happened before, which would change the Senate outcome."
     ]
