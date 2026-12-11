@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-11T06:43:58Z**.
+> Latest headlines refreshed: **2026-12-11T06:58:57Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -277,7 +277,7 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Midterms - Demokraten erobern Mehrheit im Senat und im Repräsentantenhaus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnVTbWNxcjlyd2V5NUlsWEgtblVUSFlNWTZrMXoyNEh2ak4tQ2ROeEhlcU9wQ1l3Z2Yzd0lKLVUta2JTR3VWUVR6UmloOV8yNTdpQ29RVVBmVnl5UVZ4SWZOcjk4ZTFpeV9pUUdfTGFIOHlsTVBsYmVTRFZHTlh3UU5iQ3FiMmNzR2djQU9ZRjREZTVzbU52RURrYW9tcDhRMDd2YXh3?oc=5) (Deutschlandfunk)
 - [Claude bei den US-Zwischenwahlen 2026: Die Analyse](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjU2YkRFZWhLRXVlVG9EMFFGSkVaWmJnRURkUTdueHZoNVJSZ1JDMGttZ3N1ajVBajVlQXZhcmNodEFqQjlkMEF3RVRZb0xSVEZJbm10cDR4aWdWeHZmNGNudzJIZE5TM0JkSmRTLUMwZkpTZ1VJYnE5U2lRRFFFazJlZXpleFp1bXVsSjhmb3Zrbm83WWNwSkpWQUlIdUlwUXFyN3F4aFpFWF9fY1RPN0ktNnR1Q0NK?oc=5) (KarloBag.eu)
-- [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
+- [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 
 
 ## Japan
@@ -300,8 +300,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [（Ｑｕｅｓｔｉｏｎ）米中間選挙、なぜ若者は民主に投票？ ミンディー・ロメロさん](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9URFpyWkR5Zm00UmdqSEVBelk3aXlxQ0gwdGdtNm1KZ3FqcEgyOXV2cXlvc1J2ZEZNcVNFY1otTkJ6bUJhMGNYSkJ4dUNURG5nbVdINjZjdlB2V1RK?oc=5) (朝日新聞)
 - [米中間選挙も的中の予測ビジネス、日本にも 「集合知」という新市場](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXg4QmlYNDZtLVM4YXpIWHJlaVhqbFlqUVpBcGNQNXRiRU1VVmJtcXNpeVpHclBuc1lJLWJ2WkxaeWpZcGVDdmZodjdFUW9iT2xwNE91NzV1ZUhDVERJNUZUNmRVTm9Ld2tRZA?oc=5) (日経ビジネス電子版)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [米中間選挙で民主党が大勝、インフレへの怒りとトランプ疲れが追い風 フォトギャラリー | TBS CROSS DIG with Bloomberg](https://news.google.com/rss/articles/CBMifEFVX3lxTE12YkVrU285azRfSFh2WGdKNmZrSDRJekJGSUluSGgtNThYNjNXel9RS1JwTXlDelRjV3owaV96YWJHQnNyNmktc0RwcS1BUEt6V3F5NnRJZTgtU3dtaVF5QVB5UjdWdUpxX1Nrd1c3RVA2NmhHLXNXOGs2cmo?oc=5) (TBS NEWS DIG)
 - [【米中間選挙余波】選挙結果に反応し日経平均株価急落で県内証券会社も顧客対応に追われる…その背景･要因とは(静岡)](https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQm1MOGxHOWx6aDJGVk44U20tOHZtOWVwSnlMQVJVbkpJOU00SUNmcjF3VVBFMW8xc21NdjVWTzg4Ri1yQW5Tblpoa2RuVnh3am85VFBrT21TSkRuNlNlc0s2N2xEYUFxZXlldjdnNjgzczNZLVJiQkZTODdnc00?oc=5) (Yahoo!ニュース)
+- [米中間選挙で民主党が大勝、インフレへの怒りとトランプ疲れが追い風 フォトギャラリー | TBS CROSS DIG with Bloomberg](https://news.google.com/rss/articles/CBMifEFVX3lxTE12YkVrU285azRfSFh2WGdKNmZrSDRJekJGSUluSGgtNThYNjNXel9RS1JwTXlDelRjV3owaV96YWJHQnNyNmktc0RwcS1BUEt6V3F5NnRJZTgtU3dtaVF5QVB5UjdWdUpxX1Nrd1c3RVA2NmhHLXNXOGs2cmo?oc=5) (TBS NEWS DIG)
 
 
 ## United Kingdom
@@ -342,9 +342,9 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 
 **Latest headlines (auto-updated):**
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
-- [Les midterms de 2026, un nouvel âge du long mouvement pour les droits civiques aux États-Unis](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVozTUFQQlVtTWpFSUNPc19OdE5RbnVOUmlTU1M3MHcxU2dia0JQV3VuTFVEWUZyZ25Ncmt5UVl0QTNsZXdFVVdKd3R4bTdtMWJ4ODlibk82ajE3VGVuQ1Znb1lIUGNtUldoX2JDNkJNRUxMRDFjaUx0am1NNV9OLWptS3RObXFMWDZtcUF5b2lvYjZPVWVNcFctWk5lY0RWdXpJOG9idlBEdnBzQzNZY3A0b1hYaWZCczFQZ2JqRENOM3RJMnV0NHdn?oc=5) (AOC media)
+- [Midterms 2026 : les élections de mi-mandat aux États-Unis](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LT25JZWdrN3VXeHBpcUdTOEFQM2pqV3BDaUZsY2RWSHlSenVuTWlCekNOWFJNOFFMWm9GdXI2dmVUMWEtWFR2MWdTWUV5T2M?oc=5) (l'Opinion)
 - [Élections de mi-mandat aux États-Unis : les démocrates remportent un 260e siège à la Chambre, un record depuis 1990](https://news.google.com/rss/articles/CBMinwJBVV95cUxPaE5GaEdPWlM1OUpQR1Q1R1BJVUNTdVV0X2p1aDFnaVgtb3lXdjBIejBMaVlDR1EtUTFnVjFTRzRtNkdUamk0MmdIVGsxaVo5NHgxRUFfaWgtRnM2d2tSSDIwOEdFZVhBX3VhNW44MDE3M0ZCRTNHUV95TnRTdElIUkJyTzZTaTJwLV9ldnJJV1NpYlQ5SjdMZl8xMEV1QW5naHNHN2JsXzljb216OGI4b21sWkQ0Nm4xb1lULUN2Vk1YWGlSQl9lVVBsOGJhU0s1SHMtc1hzQkNrVHFLelljcFg0OURtZXJIbGtkcjVSTm43WnBEZk5RUTdhWDh3VU1GeEtkUEE1MnZtNURIVFNlYXl1aFJvX1pRdl90NmtBaw?oc=5) (parismatch.be)
-- [Décryptage politique états-unien | Les volte-face de la colère](https://news.google.com/rss/articles/CBMickFVX3lxTE5QMEhmV0JNYVdHaG9IZ0g4d21PdHBJbDZtMVl0X0tsTDhtRFBFQXFLQlB4T3RrMHVSNEF0SXIxVTlLZmtDM2VPMklzdkh2eTNHWjhIZWpudE1COXY5U29haU5waFFPeWxnTUZWN1pYZWZOUQ?oc=5) (Le Devoir)
+- [Les midterms de 2026, un nouvel âge du long mouvement pour les droits civiques aux États-Unis](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVozTUFQQlVtTWpFSUNPc19OdE5RbnVOUmlTU1M3MHcxU2dia0JQV3VuTFVEWUZyZ25Ncmt5UVl0QTNsZXdFVVdKd3R4bTdtMWJ4ODlibk82ajE3VGVuQ1Znb1lIUGNtUldoX2JDNkJNRUxMRDFjaUx0am1NNV9OLWptS3RObXFMWDZtcUF5b2lvYjZPVWVNcFctWk5lY0RWdXpJOG9idlBEdnBzQzNZY3A0b1hYaWZCczFQZ2JqRENOM3RJMnV0NHdn?oc=5) (AOC media)
 - [Élections de mi-mandat 2026, désaveu du trumpisme pas un virage à gauche](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm5OQXh5N2RoRHc4NkpsdFNHRFhWUDVXc0x4Q1VhaENHZWQxekxTMnhqNlQ5Y1JqQmhvN2ZLTU9VV0ZpTnVvbERMNzZNZ2c5eXZxM0NOMV8tTEJFVkhaTEZUWU1xeWVaTXZqa2U4LWhtWmZObUczX1NRT2twbEFzc3lobVNPc3phMDhTNEl0eXFKaW1BNTgzRzF2UExWbjVNR3MxYUJwbzd2ZHpKaW5EU1VJaG9LblpDYnlsZnU0bHdfYjd5bzFMRklFelZWTjFkNFJEMmM5ZVYxcnZf?oc=5) (Atlantico)
 
 
@@ -363,9 +363,9 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [Dopo le elezioni Usa volano i titoli di birra e whisky. Perché gli investitori scommettono sui Democratici](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVm9ycEtETzBTWFBVWGpkTTVXd1ZubDRoelNjV1NLLTNwVElaNUI3d2NzUWR3Y2x5RXJUTTdJSXBoMExYU2dNODZVekpvMmJrX0ljYkZaRFpSRW4tT3l4R2V4MVItVTkwSjBBWjdDaW01ZFUzZ3dvNEpPVGVTYWxjYzdNdWkxVDZtS042bElrSlQxMEpHcndQQk5LQmtpSF9YQkRENG9VU1ZGcnVoM0draW5ZY2lYQ2FXT1BhTkxFYnd2Vzd1a19tcThEYVc2YUsyakoycGpB?oc=5) (Gambero Rosso)
 - [Usa, cosa si aspettano gli americani dai Democratici?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1JdjRicjhYQXFXbEYwdGRYaHNRY2xtNzhUUU5NdnNkaVZMbzlyRmF2LTdQWFY2akxfTXRSYWp2bkpYY2JQZHduazJCX3hwRERrY2RRcjEzb3cxcGdhSTJEcV9OQWUyT2NVOThtbQ?oc=5) (Sky TG24)
-- [Diesel russo negli USA, flop dell'intesa Trump-Putin: navi deviate](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRm9URERaR3pLQ3hNcE1iOXhvVFh4ZEkxc1lvbVJKSXB4aDBHSXlWai15ay1NcFFranFCRk1MQnp6Nkhaa3ZkNVpfc3VVUE45Wk0wdGtVaGlzeHAyTzl2b0ZTbzNUekV5SUdoSklCcDNYZGlja3lCQU9aUkp5dlN1YnFDdzZvX2pIUUg1UTVJd0I0dHIzT2RFRUJyTHJkQThuRm9hd0pmdDR6cWgxSnNVbElBQnpZb01PT25ucm9WbjZ4em8?oc=5) (Euronews.com)
 - [Elezioni midterm Usa 2026, Burnham: "Risultati rendono evidente che va risolto conflitto in Medioriente"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yVEJFTVFuYmRCYmtiQ3MyZnFUb1hzOVZwZEhyRDNDUUtOLTRnalpRLTRRNEVfVnZrazZSb3V4RWd0QkJvd1AwVmRNSWtnUHkwUGhXb0tRNUt0X0E?oc=5) (Il Sole 24 ORE)
-- [Un’idea di Europa](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yNGcyVzR3RVJkUmdFTVo0ajFSWWJoLW5uaTYwRFJjZkNkdHlTM2k3bWljeFNjZVUtSEtJZE1OMmpRMl9ueG9sY0dwOC1uZl9yTUhDYlB6bzA?oc=5) (La Difesa del Popolo)
+- [L’onda blu al Congresso: come le midterm 2026 ridisegnano l’America di Trump](https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0pla2htVWMxNHVpV2dVRWpCMXNTd1dkUDJKbUVmQmZ1R2J3U3FMMmpJWjBwMFF4UDRDWWZnRFM5RVp4OWdtcGU5SDI1LXh1YVY2YUZ5NUpkWVFISmhlVXozb0NvLVlMalRSTlBlLWNhbC1iTkN5dVI4STJOaXYtVlJxZ3ROTVRTTnh2a1YzQzNUVkoyYTZSNE1iTWRlYVVUVDdQRHV3?oc=5) (IARI)
+- [Quando il prezzo lo decidono i dati](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTNScG1aZUF3Ul9xQmhweUpRS0xrQ1hzTElaN1BrTWlOcURiUGlUaC0xMGUxcjE2dXFKYzczbFFBSUpPbUE1cGJVdEJHZWc1Ul84YVA2MUM3QlZGd3JZWFUtQXpHc1gtX29Ec0dkbFVadGp2MDVSVjNVa3VyRzA3a1d6Ym1CTzE4QU5ub29LRC03Z0E?oc=5) (Internazionale)
 
 
 ## Canada
@@ -417,7 +417,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQU011Q2RRSFpoc0VWOEt6Q0IzZDctYndCbThoMDNOZFQ0dERhQTgxalVkR1R1eFYtMGdnYnVOU3pURUJKdU9lY1RwWHB4MHE3eU90MkpFcE45TTRJWFQwR0phR01sNVhUUlBZVHJfay00T0VQU2hmRlh5MFRDdUE3X1BXZkhmVWV6SjFyUk9Hb2xfYVVISXlCVQ?oc=5) (Center for Immigration Studies)
 - [This Week in Immigration: December 4, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHVuUEhhc0MwU21KWVBIckxKUXc5QjhyczF0U3ltMHpzeHF0dV9BWVVTNEhoRnRhLVQ4ZDJGVnFISXVMbWd0QS1QY2Y3ZVhQcDFyUHd4SnJVRVBSaGY2cWxQbkxteHI5c3M3NTFjT09oa0dOTUxBMjdQZEo4Q0pFa3NaRUhMMkpOSHROZEVyMldWVkhfMHhUcTk4bw?oc=5) (Electronic Frontier Foundation)
-- [Congress Is Suddenly Remembering How to Do Its Job](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVdaaFp0QWs1RThLTjUyc1lvYmhFYm1jczRmX1FMRWJBV0d2WFloQTFnNGM0dW4xQ3p3Rm0teWREUmxSNWx4M3hiVnZYNTFETkNBQVA0Ql9ZejFUQU5PT0czdDBvazVfME54LUtkQnJJY1h2SWd5ZTNwRmdKQ2FNaDN4VUU?oc=5) (The Atlantic)
+- [Companies Face H-1B Visa Bans Under Tough New Bill](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVThSbmR4cGF0aXRmVlNwMFM5ZTNXNEQ0UGdSSlpWWW83Ri1jRDJnNEhqWDZOeG91Y2lBOE40eGhmWGR2aHVwdFNhSXotZjExd3RFZnlRMU1ka3NMWUNkNFFpX1Z0X0hqU0hXX056d1RrY1VXQkxwNVNkZ3lxV0FmejRSczBMYnozcmM1ZQ?oc=5) (Newsweek)
 
 ### Census and election data
 
