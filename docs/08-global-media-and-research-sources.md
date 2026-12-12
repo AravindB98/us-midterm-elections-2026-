@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-12T13:46:17Z**.
+> Latest headlines refreshed: **2026-12-12T14:01:17Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -275,8 +275,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 **Latest headlines (auto-updated):**
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Iran: US-Repräsentantenhaus beschließt Resolution gegen Irankrieg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUtMUmJwR3FndGZoaW52QWZJNXBOaXlpNkMyV2t6bnJrNW5wSlFNUGx6d0JHUnFhUk9CV3VFTWZqSTBJVFBpZWdtS182V3BRMnhaRW5VXzFnUWZyMktqbUVCbklyQmpFNHotdzJ4UVN4QmZBMmt5LUZSTmdPdW96bTV1bUV1T2FOdmNxUERlbnpOdGhCemZGcWw1bWFBa3ZwYWl4RlZXbjZLTUVfZDhPQWthUFBEdFNwSk52WEhiVnd6Qnl1dlo5cDlnbw?oc=5) (Spiegel)
-- [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
 - [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
+- [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
 - [Hedgefonds: Dritter Verlustmonat in Folge, interessante Lichtblicke im Gesundheitssektor | Investments | Aktuell](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUpPVHd2S2huQlV5YWNMaFJVcUtnTTBhcm5CSkEySGtJRWdNSkZVX1VlRWQzd2J1eTkxbVBMOEJnS2xGZGtSTjRCb2RIUi1JTVVkSVNlV1p1S0p0bnNKSW9oQ1NtR01USHc3bEhaaTRYU3Z4QWNYbGZDdFdaOFFSbDJjdnliTWZwRFNySQ?oc=5) (investrends.ch)
 
 
@@ -399,7 +399,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 ranked choice voting elections break voter turnout records](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3N0dDBCdDJxa1h3TTA3Rnd0UlFtdktwdzhZRWp3dmJUOHNQTk1ha1RGdzRYUzNqVDg4c213ZDdCRXE5UkUxSDR0SXdrZ0xGcUw5alNGdUhldy1uajZkTGVCcHRMWkZnd2ltdlNCdnVWWjhJejA5SmNZRE03ZndjbTFoUlRaWi1zTjIxZkJ3?oc=5) (FairVote)
 - [College students showed up to vote in Virginia’s 2026 elections](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5) (VPM)
 - [Behind the Blue Wave: Where Midterm Voters Got Their News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUlaeEFZY0VBYUE1eVZheERpWVM4NXVObXVwUmpncTV5UWVSSjRQRGU3RzBuNlJGX0ZBaXpZRllvRy0zWjJnNms2S01ORl9jbDVFYmFZSTJoX0t0RGRwdjV6dWhLNXMxbzd6SmRtZmtlR0JsblVrVDE0VDd3cU1JQ0RHV2xWazF6Y3Y2QWtyT2s?oc=5) (Navigator Research)
-- [The Wide-Open Middle: Survey Analysis of American Voters Following the 2026 Midterms](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV08yVmJjakRjd2V5WDgwUThCcndJd1M2ajNvTmgxUEdFak5FaEt1TWRqcE9GTHpScGZ6Y18xOWRaZ001c2k0RDhhUFgybmhHRU1SQ3UtZXFsZm1nbUZqYzBCaHBxaDdhNzlFMkp4NkttSTJaTnJ6d0t2cFdkdUQwcS1tWWp4RUMyWnUtTmJGZ2VHMjVKUXpzQ05CVmFWMFRxeHFFX0hwb25fenRfdHdZekVVdzAyR2dWTjR3?oc=5) (Manhattan Institute)
+- [Young and minority voters helped Democrats win in the South. Will it lead to a 2028 presidential victory?](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3VQcFV2ZHhJdUpJZFdIMWRKQmJTdmhENTgyZzZQU3BUWmh2WG5Xb2FFbngzNEJGaGRTMi1rUENpNEFwS09RUjN0cEtoQkVwNEZWYjg3VFYwNl9RNDVocGpEZVlWU1FYTUVfcWE1c1hoOGVkZVlBQUZDOG9OMENKR3BmcnI?oc=5) (Brookings)
 
 ### Polls and forecasts
 
@@ -416,8 +416,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQU011Q2RRSFpoc0VWOEt6Q0IzZDctYndCbThoMDNOZFQ0dERhQTgxalVkR1R1eFYtMGdnYnVOU3pURUJKdU9lY1RwWHB4MHE3eU90MkpFcE45TTRJWFQwR0phR01sNVhUUlBZVHJfay00T0VQU2hmRlh5MFRDdUE3X1BXZkhmVWV6SjFyUk9Hb2xfYVVISXlCVQ?oc=5) (Center for Immigration Studies)
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [Immigration reform to secure America's future](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkw0MjFkTWdOQlVQZHFsVkVOLXEtM0lXNm1qNDU0cmo5VFJsNkE4SDBONG5yempxLW1RZ1dzbzdlU0pEY0FJYmRheGR6dktvM2drODZEcTlxZ0JLRkhEX2lzc0J4VnlMYnNTNGxvSm5RdXVBYW5zWFBCZ1ZpWFNTcEFVVjFYN3ZaZVVtZA?oc=5) (George W. Bush Presidential Center)
-- [Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions?](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5) (CNN)
 - [US Government Shutdown Possible after December 11, 2026 - What It Means for Nonimmigrant & Immigrant Processing](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDlMcU0zZER2cG4yZ0tmQ05mWnVRNGRmYUhpdmFWcVp5LVpzVUxuQ3Q0dms4RDNkNElyczBQajVzdWVNa1g4ODJmTHF3VWQ2ZVBJaXFKVmU3UTdSdHQ2M0hNWTk1ZldtdXNuWlBIN2R0SW9DbS1FejNPZ2MxODlMZEtBZk10YkZucDUteEs4bmthY2kxc2xFUk9TNHlfc0dsaXVicnZJT2MwQ09iUV84RU1FamNVUkpSTlBUMnlTUWQ2Wm9qeW1ualpOR1Vmdw?oc=5) (Chugh, LLP - Attorneys & CPAs)
+- [Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions?](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5) (CNN)
 
 ### Census and election data
 
@@ -425,8 +425,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [How Texas Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jT3l2eVZicnkxNjNzWW9QcDlmR0NneThvdWNvSUZtUHV1dDhUWGlGYmtEdnZ2cTY4MVNhcFNsM2tFYzhKUWVhRGQxd1pmM3B2NkhtNUxJandadHNCSDllTWtpT3QwREhvWXdCcEJwWGdCN2FKLXVZSDg4TklpUTg?oc=5) (The New York Times)
 - [Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOW1OcEphdV9wbWIwNHplcWJyaFdkd3BySHdXamNUdjhvVG51N1gzV0doUEM0Tm9YXy11NEs0RGVaRDhMb2JHYVMyMk5BMktzUno2TnAzbFNHU1BIUnZPNDdIbGIyb0NTU3EyYlV6NzhnLWFRWXdVeEtmTktPVnBQQWtjelNRYXk1ZEZyNzBsMFRzdTRHSTlRb3l4TDlneDJQZ1NXS1dTRWRmVjQ2d1hsVkk5el9tZw?oc=5) (WUNC News)
 - [Who represents you? New Congress is younger, more diverse](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNU9uRzBuN1NqLXN5OTBpTUJmUGtoTXlPNWJkZmhNTzBLSU1UelBqY3JUdzBXSElQTFFBMFNHZ2NhV1lOOXZnaF9ER3gyRXRWalZDak9OWFpWZ3Z4RWVsWGdwdEd5dzRyOE1Bb2pYU1lyOHlqNGZ3bGpRX3lmVXJMTDhn?oc=5) (WBAL-TV)
-- [Virginia U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NZ1p4bC1Sa21YT3BqWG5TTjdNdXNFMDNqN3pjNU9oTENsbkowOEl4cEdWVDFGY0N3ZmdTamdGSFpESjZIdnJySDU5d0NYd3NyM0t2enFjTHlVQ0JSQTRtaWN4di1MZURZMTJwbGpwNHZmWjJjckptRGxR?oc=5) (AP News)
 - [People Power Newsletter – December 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXhuLXNTR1BKNWNXaWlWMEFaZ1hRRFVjcXNINWRBTml6V0gtRFUyeElmWG9uZFNEeHRwODJ3bmtrOF9hb1ZxNEZ3ZzBVdmRGY2hPb3lTNUREQnVNek84b1pwRGVrRVlmNFhpaDFINjlhZnVSQXUtVlgtckQ3Rmpsb2hzdw?oc=5) (American Civil Liberties Union)
+- [Virginia U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NZ1p4bC1Sa21YT3BqWG5TTjdNdXNFMDNqN3pjNU9oTENsbkowOEl4cEdWVDFGY0N3ZmdTamdGSFpESjZIdnJySDU5d0NYd3NyM0t2enFjTHlVQ0JSQTRtaWN4di1MZURZMTJwbGpwNHZmWjJjckptRGxR?oc=5) (AP News)
 
 ---
 
