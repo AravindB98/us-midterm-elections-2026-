@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-12T16:31:18Z**.
+> Latest headlines refreshed: **2026-12-12T16:46:18Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -276,8 +276,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [Die USA nach den Midterms – Was bedeutet das Wahlergebnis für Donald Trump?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHJ3VTJKRFZJVC1EMzdfTVJIYTN3RmtUNHMxZWNRZFdFT3hHNUsxV3JfbTlEc3ZGYS1iNTU2Q09Qd2UyWHVlak5EZTFCY3VPbzRKTlJZSzhlc01uNUtxR05kd0VQaFI3dHowalZlV1BkbWd2MklPTzVHWGJOVnFxdDdkOUw3cFByQTBWLVFlODdzVkwyUE9MYUFR?oc=5) (SWR)
 - [Expertin ordnet ein: So wirken sich die neuen Machtverhältnisse in Washington auf die US-Wirtschaft aus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxONmlFbmV6enNhMXQ5ckUyY3JvT0tlNlBGVkhVZkpuTXQyQnFfMzh6YTBNYklwdl9nRUVYU3BVanhhbnVfMUJpWGYyU3ZFWnNFS3JlTGlBTjhvZUI2OWVPRFBSUHBLS2xHYjdPeUVoOE5zcGZSek5lTnhDQzR1eVFxX2hUSkNmYlZQQy1sTzBaVHhpeGR1TGNtU05uR3BZbGRFTUNuWUN6dXZDWnFLSDRhUlJOdGhjTGs5ZmMxRHJnMXRKbTZqeFZ5ZTFoNDJLTWZQWTdaZjM2cng3cFpMZTRaN3prN1JDMzE3VTE4cjAwQVpfQjBVdlljUFJncTUzWFVJb1RabDc3M0VWSm8?oc=5) (NZZ)
 - [Iran: US-Repräsentantenhaus beschließt Resolution gegen Irankrieg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUtMUmJwR3FndGZoaW52QWZJNXBOaXlpNkMyV2t6bnJrNW5wSlFNUGx6d0JHUnFhUk9CV3VFTWZqSTBJVFBpZWdtS182V3BRMnhaRW5VXzFnUWZyMktqbUVCbklyQmpFNHotdzJ4UVN4QmZBMmt5LUZSTmdPdW96bTV1bUV1T2FOdmNxUERlbnpOdGhCemZGcWw1bWFBa3ZwYWl4RlZXbjZLTUVfZDhPQWthUFBEdFNwSk52WEhiVnd6Qnl1dlo5cDlnbw?oc=5) (Spiegel)
-- [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
 - [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
+- [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
 
 
 ## Japan
@@ -298,10 +298,10 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 
 **Latest headlines (auto-updated):**
 - [（Ｑｕｅｓｔｉｏｎ）米中間選挙、なぜ若者は民主に投票？ ミンディー・ロメロさん](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9URFpyWkR5Zm00UmdqSEVBelk3aXlxQ0gwdGdtNm1KZ3FqcEgyOXV2cXlvc1J2ZEZNcVNFY1otTkJ6bUJhMGNYSkJ4dUNURG5nbVdINjZjdlB2V1RK?oc=5) (朝日新聞)
-- [トランプはなぜ米中間選挙で惨敗したか。57歳でハーバード留学したアナウンサーが共和党の牙城テキサスで見たもの（FRaU）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUXFrdF9tXzZGc05OU2doNFNCRVRuUWNaTkQ4SnpIOGhpYW8zTTJjWE53NzRwT0w3TFRUd2s3MmJwRG94cDJmaGNvOHFtbkZ5d3R0V1hNU0Jmcjg4R2JxcXNHbTA4N3N3cWppYUZNRHl2cXVVbkVIamhzZ3VlRVE?oc=5) (Yahoo!ニュース)
 - [米中間選挙も的中の予測ビジネス、日本にも 「集合知」という新市場](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXg4QmlYNDZtLVM4YXpIWHJlaVhqbFlqUVpBcGNQNXRiRU1VVmJtcXNpeVpHclBuc1lJLWJ2WkxaeWpZcGVDdmZodjdFUW9iT2xwNE91NzV1ZUhDVERJNUZUNmRVTm9Ld2tRZA?oc=5) (日経ビジネス電子版)
+- [トランプはなぜ米中間選挙で惨敗したか。57歳でハーバード留学したアナウンサーが共和党の牙城テキサスで見たもの（FRaU）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUXFrdF9tXzZGc05OU2doNFNCRVRuUWNaTkQ4SnpIOGhpYW8zTTJjWE53NzRwT0w3TFRUd2s3MmJwRG94cDJmaGNvOHFtbkZ5d3R0V1hNU0Jmcjg4R2JxcXNHbTA4N3N3cWppYUZNRHl2cXVVbkVIamhzZ3VlRVE?oc=5) (Yahoo!ニュース)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [レッドからブルーの衝撃 米中間選挙を受け円相場は？](https://news.google.com/rss/articles/CBMif0FVX3lxTFBha0NhMm9Ib0JhT0x2TF8yclZmT210U2x5WE5oMlZIVmM4em9QYkFkRXphNnJfVVpBZU5NT29nWnhqT1NvcmliOEFSOE1TRkQ1b0cyQkk2dVBUWlZtVF9tS01TeUJoZE16Qm5tQ3Rza200NExoVGl6NHhlOC1YRUU?oc=5) (毎日新聞)
+- [米上院民主党トップのシューマー氏、2028年の再選は目指さないと表明](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00dFd0RWpFb3BmcGpRazlBdzY2Nl8yNjBqaUJBRDZaeGxKa1JzdHFiclJHYXBLR1BHZ1RtbkZ1Wmo0T3NuejQwY1FiRi1YVFNfRVk3cWFXcFk5MzFZSTF5ONIBZkFVX3lxTE1LeDFyakRaZ1ptblhKZHY2WXozUmZoNGVLY1pleC1yX3JkZERMMFdELWF1VmJYNHQ3YXl2YU91OW9zVnN3a3RKRDBaM2R4M1VyT3E0cmdlVEZYRUMzZUtKTTU0dXJyQQ?oc=5) (BBC)
 
 
 ## United Kingdom
@@ -407,7 +407,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [2026 New Hampshire Midterm Election Results](https://news.google.com/rss/articles/CBMic0FVX3lxTE5IT1B6Um1Mb2RpTkYzaW9RT01lUTdPWVBYVDZfdzFZUVJVSGpYTkNTcTl3MV9QcUpIaHRNTktiMWFUMlVoY01kT2xzMmVFNXBNSzNORDJFcEhYSzd2dW85MEttQW92ZWFzZWNnTWtXX3BIUHM?oc=5) (AP News)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
-- [Tennessee U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3Zjd2JhTDhJcGJwOUFjUDQzVTdocjc2Ry16TV9mRjlVYVRialpQNWYwV2g4ZjFYUHg3aE9yWEpsUER0aUpYbzJNb212NWw4RHFBSWR6UGZheld0VDlsVFRyY216bEwxVVR2YWZFTmlRc3RGajVkdHFMMFBwdXBTcWFWRUd5dnZUQmpZVDAwYw?oc=5) (The New York Times)
+- [Colorado 4th Congressional District 2026: Latest Polls](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUo4Wm1tYVR3MEh2bVZrTkNmdGRCQS1kNUl0SDdCWEFzXzAxUHJLUFVvTTZ5SmFoSTBQQXdCTlpteWl6Tnd2UjJmQjZCNzVLQkFGZFExZ1J6alM5TlZKdUV2VjN4LVA2SVRkcmhKaXZQalJTRHRaMDZ4SFZQRW1KV0hIbw?oc=5) (The New York Times)
 
 ### International students and visa workers
 
@@ -416,7 +416,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [US Government Shutdown Possible after December 11, 2026 - What It Means for Nonimmigrant & Immigrant Processing](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDlMcU0zZER2cG4yZ0tmQ05mWnVRNGRmYUhpdmFWcVp5LVpzVUxuQ3Q0dms4RDNkNElyczBQajVzdWVNa1g4ODJmTHF3VWQ2ZVBJaXFKVmU3UTdSdHQ2M0hNWTk1ZldtdXNuWlBIN2R0SW9DbS1FejNPZ2MxODlMZEtBZk10YkZucDUteEs4bmthY2kxc2xFUk9TNHlfc0dsaXVicnZJT2MwQ09iUV84RU1FamNVUkpSTlBUMnlTUWQ2Wm9qeW1ualpOR1Vmdw?oc=5) (Chugh, LLP - Attorneys & CPAs)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
-- [Louisiana House District 5 General Election Runoff 2026 Live Results](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTY5UlJTWS1FS2d2U25fbS1DSFpHVjNZV2FrV296VGtpaUpVemxpNWFRdmRsVmItQUpkNzBNN25iTk81NDZEWjRpRkNWS2tUWkJyc3QyV1JDcDFEMU5ERWhab2Mwd3VGcF9sSmh6d2Z5WlpQNFlIV3g0ZHdwT0hsRUZyQWdYV0dQcjFZdlpSc21DbWxGSWFZ?oc=5) (NBC News)
+- [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
 
 ### Census and election data
 
