@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-12T07:31:34.889058</dc:date>
+    <dc:date>2026-12-12T07:46:34.193883</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,23 +35,23 @@ L 288 270
 L 288 86.4 
 L 28.8 86.4 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 46.8 226.8 
-L 173.4768 226.8 
-L 173.4768 206.64 
+L 175.2624 226.8 
+L 175.2624 206.64 
 L 46.8 206.64 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #1d4ed8; stroke: #1d4ed8; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #1d4ed8; stroke: #1d4ed8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 176.3568 226.8 
+    <path d="M 178.1424 226.8 
 L 270 226.8 
 L 270 206.64 
-L 176.3568 206.64 
+L 178.1424 206.64 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #b91c1c; stroke: #b91c1c; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #b91c1c; stroke: #b91c1c; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 302.4 270 
@@ -59,7 +59,7 @@ L 561.6 270
 L 561.6 86.4 
 L 302.4 86.4 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 320.4 226.8 
@@ -67,7 +67,7 @@ L 481.2264 226.8
 L 481.2264 206.64 
 L 320.4 206.64 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #1d4ed8; stroke: #1d4ed8; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #1d4ed8; stroke: #1d4ed8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 484.1064 226.8 
@@ -75,7 +75,7 @@ L 543.6 226.8
 L 543.6 206.64 
 L 484.1064 206.64 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #b91c1c; stroke: #b91c1c; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #b91c1c; stroke: #b91c1c; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 576 270 
@@ -83,22 +83,22 @@ L 835.2 270
 L 835.2 86.4 
 L 576 86.4 
 z
-" clip-path="url(#pf5a6790899)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
+" clip-path="url(#pa72844e03b)" style="fill: #f9fafb; stroke: #e5e7eb; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111827" x="28.8" y="32.4" transform="rotate(-0 28.8 32.4)">2026 US MIDTERMS: LIVE FORECAST AVERAGE</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="28.8" y="61.2" transform="rotate(-0 28.8 61.2)">Election held Nov 3, 2026: check official results   |   updated 2026-12-12 07:31 UTC</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="28.8" y="61.2" transform="rotate(-0 28.8 61.2)">Election held Nov 3, 2026: check official results   |   updated 2026-12-12 07:46 UTC</text>
    </g>
    <g id="text_3">
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111827" x="46.8" y="115.2" transform="rotate(-0 46.8 115.2)">Chance of controlling the HOUSE</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d4ed8" x="46.8" y="190.8" transform="rotate(-0 46.8 190.8)">D 57%</text>
+    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d4ed8" x="46.8" y="190.8" transform="rotate(-0 46.8 190.8)">D 58%</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b91c1c" x="270" y="190.8" transform="rotate(-0 270 190.8)">R 43%</text>
+    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b91c1c" x="270" y="190.8" transform="rotate(-0 270 190.8)">R 42%</text>
    </g>
    <g id="text_6">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="46.8" y="255.6" transform="rotate(-0 46.8 255.6)">weighted consensus of 4 fresh forecasts</text>
@@ -142,7 +142,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pf5a6790899">
+  <clipPath id="pa72844e03b">
    <rect x="0" y="0" width="864" height="302.4"/>
   </clipPath>
  </defs>
