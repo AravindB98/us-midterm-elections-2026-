@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-12T16:46:18Z**.
+> Latest headlines refreshed: **2026-12-12T17:01:18Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -74,8 +74,8 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
+- [Opinion: In wake of midterm elections, things keep breaking around us. Change is coming nonetheless.](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXQ0N2t6VW9wSVJvMVpmNmZyOV9CV29DWThMZVhwSU16Mlp6ZFVlXzBrQVZUbFBval9HRFNZRy1oeTBQQ2dRTnZxREZlU1ZNV0ZiZ0djaE14NFFZVy16clVMLVZSUk1XNUQzQVV0M0R4dkx3VDlmNjBod0c2RHV4dU44SkdmNGo3Qzh4TThVQlprZzBtcTg1V3k3SjhJUVJ0VHM1ZTRsV1dsT051OGhjYlc5QzIxNS1LeXA0ZkZ4TzFlek5IVWVF?oc=5) (Kansas Reflector)
 
 
 ## China
@@ -142,8 +142,8 @@ _Note: Dawn's Washington correspondent provides regular midterm coverage._
 
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
+- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5) (Britannica)
 
@@ -387,7 +387,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [How Voters and the ACLU Defended Our Elections](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xhYVcwbnc1VldsRVZMRkNQMlZTc20ydlh2RU9nUVBONWk5ZFVfc3BNYlFKMlp3MUpBQVdDcFZlM0ItVWctaHlsUW41bW9Kc3RYUXRuS2hyRU91VFFjSEVmSmV1aFI5OHRKZGpJMzg0MThpbXQ1dzlMSVNWNjFTSHpXT19yZ0t3M1dIbHVLNENNVEdOc3RaakFGV014VnUwVmRXcjVlMzhjZw?oc=5) (American Civil Liberties Union)
-- [OPINION: U.S. Midterm Results May – or May Not – Help Improve Canada-U.S. Relations](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHlPWC13UHJyRmU2R0JfUEgxX1h3bUJ2a3E2VE5DeEY0WUJwWHZrX1Vvc3ZsVmRjM05TNi1KQWFLb1BEbFMwSXJDUl9jOTUxMmEtSUl5LURjbG10T05ldWRhbFliZmFQS1ZscEdOclVtX04zYWVUQVVhOGY3T0FxS2dsb0c3aVNpUnRySVpITDN2QV9SQ3JmY043RFpNWnVudjlwM1hOMUk2Zw?oc=5) (EnergyNow)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## Live topic feeds
@@ -408,6 +408,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 New Hampshire Midterm Election Results](https://news.google.com/rss/articles/CBMic0FVX3lxTE5IT1B6Um1Mb2RpTkYzaW9RT01lUTdPWVBYVDZfdzFZUVJVSGpYTkNTcTl3MV9QcUpIaHRNTktiMWFUMlVoY01kT2xzMmVFNXBNSzNORDJFcEhYSzd2dW85MEttQW92ZWFzZWNnTWtXX3BIUHM?oc=5) (AP News)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
 - [Colorado 4th Congressional District 2026: Latest Polls](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUo4Wm1tYVR3MEh2bVZrTkNmdGRCQS1kNUl0SDdCWEFzXzAxUHJLUFVvTTZ5SmFoSTBQQXdCTlpteWl6Tnd2UjJmQjZCNzVLQkFGZFExZ1J6alM5TlZKdUV2VjN4LVA2SVRkcmhKaXZQalJTRHRaMDZ4SFZQRW1KV0hIbw?oc=5) (The New York Times)
+- [Trump Approval Ratings 2026: Latest Approval and Disapproval Polls](https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFI1ZzB6UkdhclZlRndtVXdSSmVfdm94NDByQVVaQXFvNjdMaURfSnNIeWRpM2pJRmZjR1pqUmdnZDU5aEJBVEQyc3lmQWNGRjZXeDYzLUE1eGp2NkZEYzZHRkhoUEY0WVhKM3lOTHBoOW9vNXVlaWlyLURtVnZqYQ?oc=5) (NBC News)
 
 ### International students and visa workers
 
