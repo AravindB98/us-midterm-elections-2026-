@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-12T14:46:18Z**.
+> Latest headlines refreshed: **2026-12-12T15:01:17Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -205,11 +205,11 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 **Research and think tanks:** [Bangladesh Institute of International and Strategic Studies (BIISS)](https://biiss.org/) · [Centre for Policy Dialogue (CPD)](https://cpd.org.bd/)
 
 **Latest headlines (auto-updated):**
+- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [How Voters and the ACLU Defended Our Elections](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xhYVcwbnc1VldsRVZMRkNQMlZTc20ydlh2RU9nUVBONWk5ZFVfc3BNYlFKMlp3MUpBQVdDcFZlM0ItVWctaHlsUW41bW9Kc3RYUXRuS2hyRU91VFFjSEVmSmV1aFI5OHRKZGpJMzg0MThpbXQ1dzlMSVNWNjFTSHpXT19yZ0t3M1dIbHVLNENNVEdOc3RaakFGV014VnUwVmRXcjVlMzhjZw?oc=5) (American Civil Liberties Union)
 - [Opinion: In wake of midterm elections, things keep breaking around us. Change is coming nonetheless.](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXQ0N2t6VW9wSVJvMVpmNmZyOV9CV29DWThMZVhwSU16Mlp6ZFVlXzBrQVZUbFBval9HRFNZRy1oeTBQQ2dRTnZxREZlU1ZNV0ZiZ0djaE14NFFZVy16clVMLVZSUk1XNUQzQVV0M0R4dkx3VDlmNjBod0c2RHV4dU44SkdmNGo3Qzh4TThVQlprZzBtcTg1V3k3SjhJUVJ0VHM1ZTRsV1dsT051OGhjYlc5QzIxNS1LeXA0ZkZ4TzFlek5IVWVF?oc=5) (Kansas Reflector)
-- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## Russia
@@ -276,8 +276,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [Die USA nach den Midterms – Was bedeutet das Wahlergebnis für Donald Trump?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHJ3VTJKRFZJVC1EMzdfTVJIYTN3RmtUNHMxZWNRZFdFT3hHNUsxV3JfbTlEc3ZGYS1iNTU2Q09Qd2UyWHVlak5EZTFCY3VPbzRKTlJZSzhlc01uNUtxR05kd0VQaFI3dHowalZlV1BkbWd2MklPTzVHWGJOVnFxdDdkOUw3cFByQTBWLVFlODdzVkwyUE9MYUFR?oc=5) (SWR)
 - [Expertin ordnet ein: So wirken sich die neuen Machtverhältnisse in Washington auf die US-Wirtschaft aus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxONmlFbmV6enNhMXQ5ckUyY3JvT0tlNlBGVkhVZkpuTXQyQnFfMzh6YTBNYklwdl9nRUVYU3BVanhhbnVfMUJpWGYyU3ZFWnNFS3JlTGlBTjhvZUI2OWVPRFBSUHBLS2xHYjdPeUVoOE5zcGZSek5lTnhDQzR1eVFxX2hUSkNmYlZQQy1sTzBaVHhpeGR1TGNtU05uR3BZbGRFTUNuWUN6dXZDWnFLSDRhUlJOdGhjTGs5ZmMxRHJnMXRKbTZqeFZ5ZTFoNDJLTWZQWTdaZjM2cng3cFpMZTRaN3prN1JDMzE3VTE4cjAwQVpfQjBVdlljUFJncTUzWFVJb1RabDc3M0VWSm8?oc=5) (NZZ)
 - [Iran: US-Repräsentantenhaus beschließt Resolution gegen Irankrieg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUtMUmJwR3FndGZoaW52QWZJNXBOaXlpNkMyV2t6bnJrNW5wSlFNUGx6d0JHUnFhUk9CV3VFTWZqSTBJVFBpZWdtS182V3BRMnhaRW5VXzFnUWZyMktqbUVCbklyQmpFNHotdzJ4UVN4QmZBMmt5LUZSTmdPdW96bTV1bUV1T2FOdmNxUERlbnpOdGhCemZGcWw1bWFBa3ZwYWl4RlZXbjZLTUVfZDhPQWthUFBEdFNwSk52WEhiVnd6Qnl1dlo5cDlnbw?oc=5) (Spiegel)
-- [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 - [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
+- [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 
 
 ## Japan
