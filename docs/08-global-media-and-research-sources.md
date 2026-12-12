@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-12T16:16:18Z**.
+> Latest headlines refreshed: **2026-12-12T16:31:18Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -188,8 +188,8 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Disputa pelo Congresso pode definir os rumos do governo Trump](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJiVV84VEk0ek1tcnRVNFJ3Qm5HRmZtM3lwNGJaczN6VWNfWjlvbnBFd3M2ZEdZRzc2dDJEN0NMWV9RbjdwWktmVHZXeFlXZC1XWkQyZzFSTU4wWTF4aUN0S2ktSkdDQzY1RFRka0NSRHVNaVh3cHVOaHdzcmhqaGdlaWEwb0VwckpKM2w2U2x5YWlrYmc?oc=5) (Gazeta do Povo)
 - [Câmara dos EUA aprova projeto para evitar shutdown e envia texto ao Senado](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOC1MT1dFOVlBaW5fNTlLMXJtenYwUjZPWUFaY29yVTdzR3VQTklGZDlTXzJyME82YUNrNFEtaTN2cUh0SDlic21Kb0pHSm1SVk95eGxkcjJ2WWZaRTd2WlBLaGxzOTZGVFZxVEl5NE5wb3Z6NlZmUVY3SVlHcDhON01qclhPRWU1YVRvQUZPRjQ5eVZvYm9jSF90RU1PUEpvWnJuVUpyeEliZFJfeGpqQTZnS09aZi1ZVW5xRHBQcGx0Wm51bEtGbW5majlYdm5vNEhybDhR0gHWAUFVX3lxTE84LUxPV0U5WUFpbl81OUsxcm16djBSNk9ZQVpjb3JVN3NHdVBOSUZkOVNfMnIwTzZhQ2s0US1pM3ZxSHRIOWJzbUpvSkdKbVJWT3l4bGRyMnZZZlpFN3ZaUEtobHM5NkZUVnFUSXk0TnBvdno2VmZRVjdJWUdwOE43TWpyWE9FZTVhVG9BRk9GNDl5Vm9ib2NIX3RFTU9QSm9acm5VSnJ4SWJkUl94ampBNmdLT1pmLVlVbnFEcFBwbHRabnVsS0ZtbmZqOVh2bm80SHJsOFE?oc=5) (Valor Econômico)
 - [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
+- [Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGZJNm9sREJjSmVjSzduWXlNOVZkbFE5VzV5b0xTTERPVGdzd1V0RDZnZmIwNlZBVnhZSkc0a3AzczZKbFhqbnp4QjRWdzRzTmQ1OVp3SGpmck0xUjgwNW5IUmk3WFdhaXVfVWw4bGRadFlMT0lhX2pQZlpQMDNsTW5ZVHFwOEFk?oc=5) (CNN Brasil)
 - [Guerra no Irã ameaça acordo para evitar paralisação do governo dos EUA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm5ET01mM2dJZVFuTktadS03QW43aGV6X1B6YTRJWENSWXpyMkpRYUprVUZDSnEwcEZKQm9nNkk1cVdDbFBvOXY3WVBIaGhEbXBUbHplWnVmQkgwbkgtYWZ0RnlsX2J0VHlBX1MtLW16b2QzcHZqVFU2eHEwRXJfaF81UWdUYUNGY0phTHJudno3TEM2ZzB1SWNCSzIyS2tGMnNfb2V3?oc=5) (VEJA)
-- [Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3JlcWhNYllMSVJiYW1pZVo3bURxaXdxNHd6T0dOWE5USzF3eWVtamd2N0drSHhSQXBNQnBKVW5YOXppX2h4d3dycEhBNm1HS0E0aUgzXzhUanhDT0gxRGVodVc2cVRyV2dEcGkyWWFxc1FhN0kwSF91U2c1M3Z5a1BvaW1HX2xkeThtRHpTbkJWc3BBa1FoRGZtQlFXdmR6SWxqMVhiNzVjOWtZZ1l4cTVYaw?oc=5) (Vermelho)
 
 
 ## Bangladesh
@@ -276,8 +276,8 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [Die USA nach den Midterms – Was bedeutet das Wahlergebnis für Donald Trump?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHJ3VTJKRFZJVC1EMzdfTVJIYTN3RmtUNHMxZWNRZFdFT3hHNUsxV3JfbTlEc3ZGYS1iNTU2Q09Qd2UyWHVlak5EZTFCY3VPbzRKTlJZSzhlc01uNUtxR05kd0VQaFI3dHowalZlV1BkbWd2MklPTzVHWGJOVnFxdDdkOUw3cFByQTBWLVFlODdzVkwyUE9MYUFR?oc=5) (SWR)
 - [Expertin ordnet ein: So wirken sich die neuen Machtverhältnisse in Washington auf die US-Wirtschaft aus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxONmlFbmV6enNhMXQ5ckUyY3JvT0tlNlBGVkhVZkpuTXQyQnFfMzh6YTBNYklwdl9nRUVYU3BVanhhbnVfMUJpWGYyU3ZFWnNFS3JlTGlBTjhvZUI2OWVPRFBSUHBLS2xHYjdPeUVoOE5zcGZSek5lTnhDQzR1eVFxX2hUSkNmYlZQQy1sTzBaVHhpeGR1TGNtU05uR3BZbGRFTUNuWUN6dXZDWnFLSDRhUlJOdGhjTGs5ZmMxRHJnMXRKbTZqeFZ5ZTFoNDJLTWZQWTdaZjM2cng3cFpMZTRaN3prN1JDMzE3VTE4cjAwQVpfQjBVdlljUFJncTUzWFVJb1RabDc3M0VWSm8?oc=5) (NZZ)
 - [Iran: US-Repräsentantenhaus beschließt Resolution gegen Irankrieg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUtMUmJwR3FndGZoaW52QWZJNXBOaXlpNkMyV2t6bnJrNW5wSlFNUGx6d0JHUnFhUk9CV3VFTWZqSTBJVFBpZWdtS182V3BRMnhaRW5VXzFnUWZyMktqbUVCbklyQmpFNHotdzJ4UVN4QmZBMmt5LUZSTmdPdW96bTV1bUV1T2FOdmNxUERlbnpOdGhCemZGcWw1bWFBa3ZwYWl4RlZXbjZLTUVfZDhPQWthUFBEdFNwSk52WEhiVnd6Qnl1dlo5cDlnbw?oc=5) (Spiegel)
-- [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 - [Trump warnt bei Rede vor US-Untergang: Wahl am 3. November haben Republikaner längst verloren](https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhLc3M3R1FiTzRnOE5BRTdQX3k3UWNtRXBjcXB0RG0wNm9RaHMzTXR6UmlvTEFPQ2ZpU1pRb25TcEphVXBqYWhRaXd5ZU04cEZxLUZtUDY0TC1aQm0tUkV5NTdFR1VuWmJScXlocnBHSy1ZYVNYVUdQcFFOZFI3WU1nRllrYzVtbV9ESV9yajE0cFI3eWF2YUhUNFlrUnhYMmFqV3VR?oc=5) (Frankfurter Rundschau)
+- [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
 
 
 ## Japan
@@ -298,10 +298,10 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 
 **Latest headlines (auto-updated):**
 - [（Ｑｕｅｓｔｉｏｎ）米中間選挙、なぜ若者は民主に投票？ ミンディー・ロメロさん](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9URFpyWkR5Zm00UmdqSEVBelk3aXlxQ0gwdGdtNm1KZ3FqcEgyOXV2cXlvc1J2ZEZNcVNFY1otTkJ6bUJhMGNYSkJ4dUNURG5nbVdINjZjdlB2V1RK?oc=5) (朝日新聞)
-- [米中間選挙も的中の予測ビジネス、日本にも 「集合知」という新市場](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXg4QmlYNDZtLVM4YXpIWHJlaVhqbFlqUVpBcGNQNXRiRU1VVmJtcXNpeVpHclBuc1lJLWJ2WkxaeWpZcGVDdmZodjdFUW9iT2xwNE91NzV1ZUhDVERJNUZUNmRVTm9Ld2tRZA?oc=5) (日経ビジネス電子版)
 - [トランプはなぜ米中間選挙で惨敗したか。57歳でハーバード留学したアナウンサーが共和党の牙城テキサスで見たもの（FRaU）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUXFrdF9tXzZGc05OU2doNFNCRVRuUWNaTkQ4SnpIOGhpYW8zTTJjWE53NzRwT0w3TFRUd2s3MmJwRG94cDJmaGNvOHFtbkZ5d3R0V1hNU0Jmcjg4R2JxcXNHbTA4N3N3cWppYUZNRHl2cXVVbkVIamhzZ3VlRVE?oc=5) (Yahoo!ニュース)
+- [米中間選挙も的中の予測ビジネス、日本にも 「集合知」という新市場](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXg4QmlYNDZtLVM4YXpIWHJlaVhqbFlqUVpBcGNQNXRiRU1VVmJtcXNpeVpHclBuc1lJLWJ2WkxaeWpZcGVDdmZodjdFUW9iT2xwNE91NzV1ZUhDVERJNUZUNmRVTm9Ld2tRZA?oc=5) (日経ビジネス電子版)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [米上院民主党トップのシューマー氏、2028年の再選は目指さないと表明](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00dFd0RWpFb3BmcGpRazlBdzY2Nl8yNjBqaUJBRDZaeGxKa1JzdHFiclJHYXBLR1BHZ1RtbkZ1Wmo0T3NuejQwY1FiRi1YVFNfRVk3cWFXcFk5MzFZSTF5ONIBZkFVX3lxTE1LeDFyakRaZ1ptblhKZHY2WXozUmZoNGVLY1pleC1yX3JkZERMMFdELWF1VmJYNHQ3YXl2YU91OW9zVnN3a3RKRDBaM2R4M1VyT3E0cmdlVEZYRUMzZUtKTTU0dXJyQQ?oc=5) (BBC)
+- [レッドからブルーの衝撃 米中間選挙を受け円相場は？](https://news.google.com/rss/articles/CBMif0FVX3lxTFBha0NhMm9Ib0JhT0x2TF8yclZmT210U2x5WE5oMlZIVmM4em9QYkFkRXphNnJfVVpBZU5NT29nWnhqT1NvcmliOEFSOE1TRkQ1b0cyQkk2dVBUWlZtVF9tS01TeUJoZE16Qm5tQ3Rza200NExoVGl6NHhlOC1YRUU?oc=5) (毎日新聞)
 
 
 ## United Kingdom
@@ -361,11 +361,11 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Research and think tanks:** [ISPI (Italian Institute for International Political Studies)](https://www.ispionline.it/en/) · [IAI (Istituto Affari Internazionali)](https://www.iai.it/en)
 
 **Latest headlines (auto-updated):**
+- [Eric Trump definisce “manipolato” il calo del 25% del prezzo del petrolio dalle elezioni di metà mandato](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnprN2l5dGs0Z1E1bXJDa0ZMY2JOVjIzVjRGYTc0RFhhVjhiRzdKNFZPV1AxdU8yZk5CTnN3eFI0LWlKZzVGcEY2OVpBaWVsNEZXWUF5a09GdzJmQWJxdW9WazdwS1R1OHBkSXBLUUI2MnFlQ3RtX24za24yN3B4a1Y5bjZJVzZ1b2JXUUd1OA?oc=5) (Yahoo Finanza)
 - [Dopo le elezioni Usa volano i titoli di birra e whisky. Perché gli investitori scommettono sui Democratici](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVm9ycEtETzBTWFBVWGpkTTVXd1ZubDRoelNjV1NLLTNwVElaNUI3d2NzUWR3Y2x5RXJUTTdJSXBoMExYU2dNODZVekpvMmJrX0ljYkZaRFpSRW4tT3l4R2V4MVItVTkwSjBBWjdDaW01ZFUzZ3dvNEpPVGVTYWxjYzdNdWkxVDZtS042bElrSlQxMEpHcndQQk5LQmtpSF9YQkRENG9VU1ZGcnVoM0draW5ZY2lYQ2FXT1BhTkxFYnd2Vzd1a19tcThEYVc2YUsyakoycGpB?oc=5) (Gambero Rosso)
 - [Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
 - [Usa, cosa si aspettano gli americani dai Democratici?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1JdjRicjhYQXFXbEYwdGRYaHNRY2xtNzhUUU5NdnNkaVZMbzlyRmF2LTdQWFY2akxfTXRSYWp2bkpYY2JQZHduazJCX3hwRERrY2RRcjEzb3cxcGdhSTJEcV9OQWUyT2NVOThtbQ?oc=5) (Sky TG24)
 - [Le chance socialiste negli Stati uniti](https://news.google.com/rss/articles/CBMickFVX3lxTE13MHVOM2Q2ZHhYUkVGZ1k4bGZrTHJjNjdLN3BBTzliaE9QQ0lnNUVHcC1NZFRBU0twTTV1S1ZZVTdRRWpNT0NRb1Y5Ykd2VDc5MHBiZHJSTEE1a2dEaFo5QnRYTlhWX05mQlBCNk1sSUpJdw?oc=5) (Jacobin Italia)
-- [L’onda blu al Congresso: come le midterm 2026 ridisegnano l’America di Trump](https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0pla2htVWMxNHVpV2dVRWpCMXNTd1dkUDJKbUVmQmZ1R2J3U3FMMmpJWjBwMFF4UDRDWWZnRFM5RVp4OWdtcGU5SDI1LXh1YVY2YUZ5NUpkWVFISmhlVXozb0NvLVlMalRSTlBlLWNhbC1iTkN5dVI4STJOaXYtVlJxZ3ROTVRTTnh2a1YzQzNUVkoyYTZSNE1iTWRlYVVUVDdQRHV3?oc=5) (IARI)
 
 
 ## Canada
@@ -408,7 +408,6 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 New Hampshire Midterm Election Results](https://news.google.com/rss/articles/CBMic0FVX3lxTE5IT1B6Um1Mb2RpTkYzaW9RT01lUTdPWVBYVDZfdzFZUVJVSGpYTkNTcTl3MV9QcUpIaHRNTktiMWFUMlVoY01kT2xzMmVFNXBNSzNORDJFcEhYSzd2dW85MEttQW92ZWFzZWNnTWtXX3BIUHM?oc=5) (AP News)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
 - [Tennessee U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3Zjd2JhTDhJcGJwOUFjUDQzVTdocjc2Ry16TV9mRjlVYVRialpQNWYwV2g4ZjFYUHg3aE9yWEpsUER0aUpYbzJNb212NWw4RHFBSWR6UGZheld0VDlsVFRyY216bEwxVVR2YWZFTmlRc3RGajVkdHFMMFBwdXBTcWFWRUd5dnZUQmpZVDAwYw?oc=5) (The New York Times)
-- [Trump Approval Ratings 2026: Latest Approval and Disapproval Polls](https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFI1ZzB6UkdhclZlRndtVXdSSmVfdm94NDByQVVaQXFvNjdMaURfSnNIeWRpM2pJRmZjR1pqUmdnZDU5aEJBVEQyc3lmQWNGRjZXeDYzLUE1eGp2NkZEYzZHRkhoUEY0WVhKM3lOTHBoOW9vNXVlaWlyLURtVnZqYQ?oc=5) (NBC News)
 
 ### International students and visa workers
 
