@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T10:17:47Z**.
+> Latest headlines refreshed: **2026-12-13T10:27:45Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -72,8 +72,8 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [Trump offers $5,000 to every American if Republicans win midterm elections](https://news.google.com/rss/articles/CBMinwFBVV95cUxORTZfREY3MFoxT0Mtd0RpWUNVUzFNYV9RQmctZXQxc0NfYnpDUWdCcVAxYUhxV2pDUGpnT1l4QkwtM2hiYl93bWctdVFGbW1jLXIzRm9PS0p0YUR3T3k2czVQQlllUVdNaHZ2THhfa1FRNTBSWDRIVFMxREJ0OTY3Mk55UVNnNkFxSEI4cE1nOFFrZG9QUWZTN2ZKRGxoanc?oc=5) (DD News)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
+- [Trump offers $5,000 to every American if Republicans win midterm elections](https://news.google.com/rss/articles/CBMinwFBVV95cUxORTZfREY3MFoxT0Mtd0RpWUNVUzFNYV9RQmctZXQxc0NfYnpDUWdCcVAxYUhxV2pDUGpnT1l4QkwtM2hiYl93bWctdVFGbW1jLXIzRm9PS0p0YUR3T3k2czVQQlllUVdNaHZ2THhfa1FRNTBSWDRIVFMxREJ0OTY3Mk55UVNnNkFxSEI4cE1nOFFrZG9QUWZTN2ZKRGxoanc?oc=5) (DD News)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
 
@@ -187,8 +187,8 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 **Latest headlines (auto-updated):**
 - [Disputa pelo Congresso pode definir os rumos do governo Trump](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJiVV84VEk0ek1tcnRVNFJ3Qm5HRmZtM3lwNGJaczN6VWNfWjlvbnBFd3M2ZEdZRzc2dDJEN0NMWV9RbjdwWktmVHZXeFlXZC1XWkQyZzFSTU4wWTF4aUN0S2ktSkdDQzY1RFRka0NSRHVNaVh3cHVOaHdzcmhqaGdlaWEwb0VwckpKM2w2U2x5YWlrYmc?oc=5) (Gazeta do Povo)
 - [Republicanos vencem na Louisiana e definem maioria democrata na Câmara dos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOEJyWEF1Ym56Y0ZtdkJCTUgxQ2MxbHVtcjBrQnRCeURmRFE4bG9id3BudC00RVNFSWo1SXU2ZFFJbXNtdlRaU284Wm9pMGdTQUR0ZlUySVdGTUREY3VfVnZaVE10RU5DaTk2X3Fvb1BpWXpMcjNMSWlrQUNYV0ZYUy1sMU4wOUdEa3ZGOEEtc0ZxcklIc2FYODkxZUFvME1CSVNreWZJTGVLSHM4dUYzUEhaOHhWcXdiU1hxQmhULTFkZ2gzSGctcVFB0gHYAUFVX3lxTE5uQUdVa0hQdkE4ZzdZMWpiSzNBWmNwOWtDQTFJdGRkaHRadk9UVDBpVl9lczExc2FhRDB2UHdjM2VrVnZYcGpPTGlyTHRlb0gyRkp5UjA2VXc0a1R0bVZMMTk0VDUzXzdLVkxlMTNrUE5jNWlEOFZoVXFwbUp6ZDlaMlY3SzI4R1hQOEdrMFRtdUdrVUxJQ1p0WHU0c3FWMHp6R0libzJQZjVHSUk5WkdobVFyVE92VUU4ZDRIQ0h4M3dIc0R0X1hzUjV1QU5iaXlGczR5Y3RMYg?oc=5) (G1)
-- [Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGZJNm9sREJjSmVjSzduWXlNOVZkbFE5VzV5b0xTTERPVGdzd1V0RDZnZmIwNlZBVnhZSkc0a3AzczZKbFhqbnp4QjRWdzRzTmQ1OVp3SGpmck0xUjgwNW5IUmk3WFdhaXVfVWw4bGRadFlMT0lhX2pQZlpQMDNsTW5ZVHFwOEFk?oc=5) (CNN Brasil)
 - [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
+- [Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGZJNm9sREJjSmVjSzduWXlNOVZkbFE5VzV5b0xTTERPVGdzd1V0RDZnZmIwNlZBVnhZSkc0a3AzczZKbFhqbnp4QjRWdzRzTmQ1OVp3SGpmck0xUjgwNW5IUmk3WFdhaXVfVWw4bGRadFlMT0lhX2pQZlpQMDNsTW5ZVHFwOEFk?oc=5) (CNN Brasil)
 - [Guerra no Irã ameaça acordo para evitar paralisação do governo dos EUA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm5ET01mM2dJZVFuTktadS03QW43aGV6X1B6YTRJWENSWXpyMkpRYUprVUZDSnEwcEZKQm9nNkk1cVdDbFBvOXY3WVBIaGhEbXBUbHplWnVmQkgwbkgtYWZ0RnlsX2J0VHlBX1MtLW16b2QzcHZqVFU2eHEwRXJfaF81UWdUYUNGY0phTHJudno3TEM2ZzB1SWNCSzIyS2tGMnNfb2V3?oc=5) (VEJA)
 
 
@@ -300,8 +300,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
 - [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
-- [アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ueXhfNjRwOVdaMVpNZURTRWRwS21IdXBiWWtfY3piN1JiNXNnelZYLUlVU0VKTlZBNzdRN0g4M21NQklvUEoyUHV0NFl4VzdzMVo2VUJ6VnduQUdzQWcw?oc=5) (NHKニュース)
 - [米中間選挙 民主党は260議席獲得 下院の議席確定](https://news.google.com/rss/articles/CBMiekFVX3lxTE9xcUdETmduN3lrRF9faHl3VUtWV011VlRBUUpfbTJLMVJZNV80U3NZYklhVlI2WldqUDdZb2VLbGVvQjJ0VTBfckxzenhRcEN1ZkFqWFkzMXh0bnd1azY0SHEyTGdtZnNXYTM5Nmx6b0V0UlZVaDNFZDJ3?oc=5) (テレ朝NEWS)
+- [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
 
 
 ## United Kingdom
@@ -342,10 +342,10 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 
 **Latest headlines (auto-updated):**
 - [Les midterms de 2026, un nouvel âge du long mouvement pour les droits civiques aux États-Unis](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVozTUFQQlVtTWpFSUNPc19OdE5RbnVOUmlTU1M3MHcxU2dia0JQV3VuTFVEWUZyZ25Ncmt5UVl0QTNsZXdFVVdKd3R4bTdtMWJ4ODlibk82ajE3VGVuQ1Znb1lIUGNtUldoX2JDNkJNRUxMRDFjaUx0am1NNV9OLWptS3RObXFMWDZtcUF5b2lvYjZPVWVNcFctWk5lY0RWdXpJOG9idlBEdnBzQzNZY3A0b1hYaWZCczFQZ2JqRENOM3RJMnV0NHdn?oc=5) (AOC media)
+- [Ces deux dernières victoires républicaines clôturent des midterms ravageuses pour Trump](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczRDNHhNN3JSNG9IQnlnSm1WSzh3bF82My1CYVg1YXRPRVp5OEpRZW95ZHVBR2lNbTlQTWdFTC1JcTg0MDEwc1J4SU9GUTBNM0xQaHJYNF9MMHJuNjNFX1laeUo0eXNaWFZhMlBzMWx1LWkwTGstbWZZRldnX1c5TXFSNndQVkhXTDVWU211a0tmMUZQNnI1LXRWNlVSc3ItcEdqV1BTQlo1TEJ2ZmhQLVhRd2NOVDJLb2VKN0RKRkFFR0xDci14M3dZd3A4ZkZWcEZvdmJxeDFkTTdyVDExZlJEN3Z4aFFTZlJ5SWwzdEN5Q2c?oc=5) (Le HuffPost)
 - [Trump menace de réduire le soutien militaire à l'Ukraine et en Europe en cas de paralysie budgétaire aux Etats-Unis](https://news.google.com/rss/articles/CBMihAJBVV95cUxOX3BzdWVJR2FVajc2VU1aY01ocEtmbjZyUXdCWVd4V1h6OXZoMkItWEdLRWdTZFZkR294aUVoZ0dkUW9KRE52NFlRTzNOOUhUeVkyZFBubDVCQV9KVEtWNjVrUFFlckJDQlJBLXpKZW9SODVNbE5DMW8zQ1lKczhabVJHSlBxeDA3SlpFaTdGMVl5cDVmZXBWejI2OWJYQ1RYYjhDUWpWZ3Zta05yUU1HejZWV0hzX1lHSGNYSTdiN0dhUl9VR0d1MTFOZmtrM0lpUkhGV0pPWlFVeXFZajZjbzlJREZRQjl3N1dabVl0VEZuNTJ6eW5rc0ktX3VrZ0lWOUNpTQ?oc=5) (Les Echos)
 - [Candidate au Sénat en 2028, Alexandria Ocasio-Cortez renonce à la Maison Blanche](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOVhsX1Z6VE00OWpzVFlTMGVFNDNITWI3VnBocU1EYzZ5Sl9SYk9WRksyVmVJdkRZZGRWeFZESGdwY2p2eWhTa1pSZ3NTaU5zblItUnNkOXZfM2R2SlI4cXJGeEZvT0tKck1mb3ZrWXkzY3BoY05zUHNGdkVyMmphMUFJZDRIQmlobm5NbHJ0cjV0STVDOVZDNWRPajBOUHZoMkRDUEhwUnM1U0QyY3dOcEotNFpaRE5yeWNmQk13Q2RHSFBXcVFLYlRYanlZSGlrU2gwaWh5M3drdWRPVlBNX1UtZXVDN2FKRDJtMjFBTmQ1U01sSEVWRQ?oc=5) (Libération)
 - [Et si les midterms signaient la fin des présidents américains élus sans majorité ?](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPREIweE1YemlQelpqUzZnVFFkakd0VU5HWXhhNEp2TWVYXzdLTzhSb05GdE4zUl96MFVwa0w4dTI3UmdxVjh3eEZtR0NhSDl6eGFlYUZ3eWMwN1FTaHFManRIdktJN2ozLVdUbElZYzlmNGF4QUhSeFRJRWtSUW1VSXg2ajl0cElVc0RBYTYzSlVTN2duZEhNVGt3UXdKQU4yUnNtQTJvNGFiSk5tdUJVRmJQMDFTVk5MV29xc3M2ZXJTRnpuanMtbFVIVmE2VFlwSEk4cEhLUHpoYnM?oc=5) (Courrier international)
-- [Voyages: les Québécois vont continuer de bouder les États-Unis en 2027](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0pzcE4tM3FjQWl5dlBJWW1FVUVMYTBKNUx0VWFHcVdidEVzdTJEV09Mcm0yZEYxaWhFdzVQNlM2ZW85Q0RtdUhkcDlHRGRtMHNPQlVvR1hLSFdwVWRUcHZyeE55UUVhYUVXdFR2cUdlOU9yWUhNVzhFTXVPVkREbXhJVG1lbGRzdkd5V2h3ZDAyTVpOOHVYSW9FN0h1NkdoWVZ3b3hyendkN1F0cktvWHJiWVA5S1cwXzNF?oc=5) (Noovo Info)
 
 
 ## Italy
@@ -364,8 +364,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [USA. Elezioni di metà mandato e salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGVHb1VEVm9aalU3akU4cHh3OEdvZllkeW9rMmtjQ2xQWlEwUWJXRUJNUnFqZ1pncmsyM0Q3LWw3VjB3VjFzSmFRODJpSUx6NjlpZmJPckFYMHBfU2FtWkFkUE0yWmJ2d0xGczVHUnVxbjQ0bGFsZUN2ZTZoVk9CTV9GLWtyLWF2MkNDVw?oc=5) (SaluteInternazionale)
 - [USA: elezioni di midterm 2026 - Politica e società | ARTE in italiano](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmVlZnhPTlVnYUNHNVFtZzVqS2VmajcxVHJIX1I0U3FNcFRwZ1ZYOE94SUZNOTdYbmFmbmoxWXo1WHMtQzlINl9WakQ2YmQ5Z3AzOGZnMXBCSE1rYm81OHptSVZiMnNLamwtOWZUUlBhSlUyUTJhQ1prRUhmZGV5b3ZB?oc=5) (ARTE.tv)
 - [Eric Trump definisce “manipolato” il calo del 25% del prezzo del petrolio dalle elezioni di metà mandato](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnprN2l5dGs0Z1E1bXJDa0ZMY2JOVjIzVjRGYTc0RFhhVjhiRzdKNFZPV1AxdU8yZk5CTnN3eFI0LWlKZzVGcEY2OVpBaWVsNEZXWUF5a09GdzJmQWJxdW9WazdwS1R1OHBkSXBLUUI2MnFlQ3RtX24za24yN3B4a1Y5bjZJVzZ1b2JXUUd1OA?oc=5) (Yahoo Finanza)
-- [Le elezioni USA le ha perse anche Tesla](https://news.google.com/rss/articles/CBMic0FVX3lxTE90V0FLX0U2TVNOU0MyblFKVzA3cEZsZER6bUQ5SlZxdjJrX20tTDZTMnZTejgxUFZoN3VEU3dIVDVfNnpvNFpfUENnb0pOeWpEME9MNGxOLXg2ZDZJNlM2TFpsTVc2LXU3WVFWTldQQVl4bmM?oc=5) (Motor1.com Italia)
 - [Dopo le elezioni Usa volano i titoli di birra e whisky. Perché gli investitori scommettono sui Democratici](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVm9ycEtETzBTWFBVWGpkTTVXd1ZubDRoelNjV1NLLTNwVElaNUI3d2NzUWR3Y2x5RXJUTTdJSXBoMExYU2dNODZVekpvMmJrX0ljYkZaRFpSRW4tT3l4R2V4MVItVTkwSjBBWjdDaW01ZFUzZ3dvNEpPVGVTYWxjYzdNdWkxVDZtS042bElrSlQxMEpHcndQQk5LQmtpSF9YQkRENG9VU1ZGcnVoM0draW5ZY2lYQ2FXT1BhTkxFYnd2Vzd1a19tcThEYVc2YUsyakoycGpB?oc=5) (Gambero Rosso)
+- [Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
 
 
 ## Canada
@@ -404,11 +404,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Polls and forecasts
 
 - [2026 Pennsylvania Midterm Election Results](https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5) (AP News)
-- [How Americans Voted in 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
 - [Kentucky U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tTEhmRDZFS3F1VVdTV0V2LXE5cDdUalRCcGtfV0ppRzZhbFdXZDFaYzZhdjlJT3g3NF9JWm9EbmxnQVpla0ppTTFIVld5TkdFcDBqZnlQSndDVlhMbkJWQUtVYTgycFMxaEFfZ0pGRFlCT1FfR2FLNkxR?oc=5) (AP News)
 - [Texas Governor Election Live Results 2026](https://news.google.com/rss/articles/CBMidEFVX3lxTE9WbGdyZjVxQ2FzZWM1aVNqcnZfcmNxM2NBS2J2WWg1UHU0OWNEcVNUaVkyTF9EN1BSX2phcmwxNl9VVUJpTjUxdWEzNDJKWWxzSW5aNnFQVDZnVVpHVkppU0dUZ3NmNDNxMzdSZ3N4ckFGS1dL?oc=5) (AP News)
+- [Montana 1st Congressional District 2026: Latest Polls](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUZ5NE55WHJackNPakZZbm5GS2ZpMWpQMHlhbVE0YkE5akVqU1hpNFNHMVVDMlBVbWREY2RoRjVFV2dxdDhUQm1Kd2VrQVhXSEhzNUtEc21VOTRyYmQyUml2U1VZZ2ZKUW9HcVB3ci1Ya3V3N1RITGk4WnlDUkdXMDVR?oc=5) (The New York Times)
 
 ### International students and visa workers
 
@@ -417,7 +417,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
 - [US Government Shutdown Possible after December 11, 2026 - What It Means for Nonimmigrant & Immigrant Processing](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDlMcU0zZER2cG4yZ0tmQ05mWnVRNGRmYUhpdmFWcVp5LVpzVUxuQ3Q0dms4RDNkNElyczBQajVzdWVNa1g4ODJmTHF3VWQ2ZVBJaXFKVmU3UTdSdHQ2M0hNWTk1ZldtdXNuWlBIN2R0SW9DbS1FejNPZ2MxODlMZEtBZk10YkZucDUteEs4bmthY2kxc2xFUk9TNHlfc0dsaXVicnZJT2MwQ09iUV84RU1FamNVUkpSTlBUMnlTUWQ2Wm9qeW1ualpOR1Vmdw?oc=5) (Chugh, LLP - Attorneys & CPAs)
-- [Louisiana House District 6 General Election Runoff 2026 Live Results](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5) (NBC News)
+- [Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5) (CNN)
 
 ### Census and election data
 
