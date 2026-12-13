@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:01:01Z",
+  "updated_utc": "2026-12-13T13:17:32Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -142,7 +142,7 @@
       "type": "prediction_market",
       "url": "https://www.predictit.org/",
       "lean": "Nonpartisan / unrated",
-      "status": "live",
+      "status": "stale",
       "senate": 99.0,
       "house": 1.0,
       "as_of": "2026-12-13"
