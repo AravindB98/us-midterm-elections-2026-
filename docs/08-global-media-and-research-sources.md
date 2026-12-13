@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T22:20:30Z**.
+> Latest headlines refreshed: **2026-12-13T22:35:30Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -164,10 +164,10 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
-- [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
+- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
 
 
 ## Brazil
@@ -189,7 +189,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Disputa pelo Congresso pode definir os rumos do governo Trump](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJiVV84VEk0ek1tcnRVNFJ3Qm5HRmZtM3lwNGJaczN6VWNfWjlvbnBFd3M2ZEdZRzc2dDJEN0NMWV9RbjdwWktmVHZXeFlXZC1XWkQyZzFSTU4wWTF4aUN0S2ktSkdDQzY1RFRka0NSRHVNaVh3cHVOaHdzcmhqaGdlaWEwb0VwckpKM2w2U2x5YWlrYmc?oc=5) (Gazeta do Povo)
 - [Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGFEMkpuaUtJcW93aXR4MGVjRk01WVBuUGcwLWhpRVhISVA3Smx0QTRjWC1OQU05VE9oUVNSTWhoSTI1eVNPblgteDdGUnNFRTBteHJ2ZXM3YmhZQTVZY0hOTWtSTS1lTkNrNTJEaVFqdmdUWjBETVFnUzVaZWczUWxPQXNWWE9ZOXZDMkFxYXBxcjB1dWt1MEJrQ01GQUQzUTlmZDQ3Mjg3SV9JU2JEaFEyTTRURnNoS3MtZkkzUHh5eTg?oc=5) (Jovem Pan)
 - [EUA: Republicanos ganham últimas cadeiras das eleições de meio de mandato](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTQ2QktXaWwwQ24xb1B6M3ExcU9jR2Zja01aR1ZsSFpLZ3ZVVExTLS1xb1Y3WUdjWHdiMTJ5TnRRTW91ZE5qMmVxbWZGX2tMWDVjZUdhWktzdjRXWmRkQm9TQktxZ29aVVJoYWJHSVBlVmd0RU9YSFE2YUl1c0gwUjMxNzN3TE1lSHQ1MlZudHAxV2hsb0xHSmVyLTVhaHZCWWJXem9QOGY?oc=5) (Metrópoles)
-- [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
+- [Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGZJNm9sREJjSmVjSzduWXlNOVZkbFE5VzV5b0xTTERPVGdzd1V0RDZnZmIwNlZBVnhZSkc0a3AzczZKbFhqbnp4QjRWdzRzTmQ1OVp3SGpmck0xUjgwNW5IUmk3WFdhaXVfVWw4bGRadFlMT0lhX2pQZlpQMDNsTW5ZVHFwOEFk?oc=5) (CNN Brasil)
 
 
 ## Bangladesh
@@ -299,8 +299,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 **Latest headlines (auto-updated):**
 - [米中間選挙 上下院結果別の4つのシナリオで「株価反応」を予想 野村證券ストラテジストが解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZT0djTUdjcHAzQU5hN2tEN3hwVGV0OHBpTlhDTzdyN1lLVklaeGpIbGFIWnh5dVpnd3dwcll5UFlVaVhxTHd6YTh2QWtBeVpLS0FiVjhJaVlvYU14ekM4?oc=5) (野村證券)
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
-- [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
 - [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
+- [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
 - [【米中間選挙まとめ】民主党は260議席獲得 下院の議席確定 民主党が上下両院の“多数派奪還” 18年ぶりアラスカ州で上院選、民主党候補が勝利確実 約2週間でようやく上院選のすべての勝敗が決まる](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQ016Q1lpbUlvaUFYQVlZTFdGTS0zZmRZSndaRWlmZW9wWFFSVFJOMFlUcURtSmhoUmZZWFl5Ynl0NWdBMUgxeVg5eFlEbms5Z0xBQkVYNDF3RlJCTlhlX0dBZl9FaEFmdmNJLUdaZjBUTU9ZVkUtMkx3?oc=5) (テレ朝NEWS)
 
 
@@ -415,9 +415,9 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [The H-1B Visa Program and Its Impact on the U.S. Economy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSERZY2V0aEQ5SUZDSnN1MXZJNlRjdTNaLTZna0tyNzdpWG16QWR3Z0JPbEJrZHBiQUVYcXBfa2pUV0poVG16Nk8xT3hYNkEyODNEcGxiTVVUSDh3eVNyQXZta0dRQWdCa0liQmw1aEVLSGs3OFpCdWNBdm52NXZhWFA4UU5PbUxqbnc?oc=5) (American Immigration Council)
 - [Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQU011Q2RRSFpoc0VWOEt6Q0IzZDctYndCbThoMDNOZFQ0dERhQTgxalVkR1R1eFYtMGdnYnVOU3pURUJKdU9lY1RwWHB4MHE3eU90MkpFcE45TTRJWFQwR0phR01sNVhUUlBZVHJfay00T0VQU2hmRlh5MFRDdUE3X1BXZkhmVWV6SjFyUk9Hb2xfYVVISXlCVQ?oc=5) (Center for Immigration Studies)
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
+- [Immigration reform to secure America's future](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkw0MjFkTWdOQlVQZHFsVkVOLXEtM0lXNm1qNDU0cmo5VFJsNkE4SDBONG5yempxLW1RZ1dzbzdlU0pEY0FJYmRheGR6dktvM2drODZEcTlxZ0JLRkhEX2lzc0J4VnlMYnNTNGxvSm5RdXVBYW5zWFBCZ1ZpWFNTcEFVVjFYN3ZaZVVtZA?oc=5) (George W. Bush Presidential Center)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
 - [US Government Shutdown Possible after December 11, 2026 - What It Means for Nonimmigrant & Immigrant Processing](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDlMcU0zZER2cG4yZ0tmQ05mWnVRNGRmYUhpdmFWcVp5LVpzVUxuQ3Q0dms4RDNkNElyczBQajVzdWVNa1g4ODJmTHF3VWQ2ZVBJaXFKVmU3UTdSdHQ2M0hNWTk1ZldtdXNuWlBIN2R0SW9DbS1FejNPZ2MxODlMZEtBZk10YkZucDUteEs4bmthY2kxc2xFUk9TNHlfc0dsaXVicnZJT2MwQ09iUV84RU1FamNVUkpSTlBUMnlTUWQ2Wm9qeW1ualpOR1Vmdw?oc=5) (Chugh, LLP - Attorneys & CPAs)
-- [Library of Congress Names 8 Films Featuring BMI Composers to the National Film Registry for Preservation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON05Yc2N5NjJVVHF0U2dDZDVyeDdTTnZnbnpVSTZ5UV9qelpiaVJqTTlDYmRSRm5pNk5uOGY1eTBzT2VFUEtpZDlROW9GSjRaNEg5UlFiWGpaeEs4RzJQZmxJQU5tZDI0YkxwLUtnWnRqTmlLUTI0ZW1SMjVNUTNEakVrSzhZMDZ5QTRTVnR1SmV5NF9rV3paSEd1V3JPQnpuM2lkeWNRYkdtUmRsQnVXTXVsSTF2UHU4MHVvX29pcVhNVThZcVk5Zw?oc=5) (Broadcast Music, Inc. (BMI))
 
 ### Census and election data
 
