@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T08:47:47Z**.
+> Latest headlines refreshed: **2026-12-13T09:02:47Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -50,7 +50,7 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
 - [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
+- [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 
 
@@ -118,10 +118,10 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 
 **Latest headlines (auto-updated):**
 - [DPR AS Setujui Resolusi Akhiri Perang Iran, Perintahkan Trump Tarik Pasukan](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDBFVURuTUNBYUY1Q01hSXBtZUZFbTF5LVpCdERac2NVeE5zZE1NdGRpZDRWQ0RoZ0gwZk1IMDAwQkJOVXY4WlJyb0g2S1RrcjBUSm5lQ0xOYlk3ZE9LYVVJOFBmbkI2NG9zblFhQ1BDdkVjUG1HVmJnVVlHME91WnFiMUdJNHJPbUI0ajZpbEZoa1pLdjRlVHU2dF9SMy1TY09mNkNEMjJYai1OUnF5RGRQNDRBMi1vYWI4WHFn0gHDAUFVX3lxTE1FTVF5VnRKcTZ6S0tfS2p2aU8wYjBvMUV3Ykl5ejdyMnF3SkR1Qkt4VUt2Y29ENjhnbVFXb1V0WmxDMU51RFJXMWU2cVJOY2JPeFZ1X3d1eV9aT1dydG1zeEZ2c0tiRXc0UmZzUG9mTThtbjhZXzI0VFl0Wm52VDBLejB3MGxndTNsRjR4enZFTlU4VWpQWXQ5NGdqRld5T3VjZXo3T0dqRGJuOXdNSkxZMFlnTEdTSW9EcjZkWDVvUWljTQ?oc=5) (detikNews)
-- [Terus Dinaungi Momentum AI, TSMC Catatkan Pendapatan Rp313 T](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSm1lRjdkMnBNWGlOcHhNVEVOdjNPaTNSakQxanNnNU5wWnRYNnRsTENLdEpoWWNQYzhEc0lKSEVVbE9iUmFLdVhZbzNZOG9YWU5TNWJJMTE1MG9sUmZtNWRvYjRZaHRqUnhzSkc1Y1o0b3pPelppQWdqSW5hMEd0UDJYV0pnRzBpaW1JLUUyRnFETkhiVW9RQXY3VmtDZ2lybjhoMHBBdGljaFE0MEI0UQ?oc=5) (Bloomberg Technoz)
+- [DPR AS Minta Trump Tarik Pasukan dari Perang Iran, Empat Republikan Membelot](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGpRbm8xcWRBYWt2WXhtbFZURWZzUm50azZmc3FFUlZDajY4Rm93cW91aHF4NWw5NFI4amlPMVljMnJ3amFaTDRzQVlObUVjaGRGcnY3ZWtqY1A2ZDVLRDdJVjZIUFJMTjVCRy1UM3dOQlNQaE54emV4aWhaWl95MWNTaUhwYmVUbWp0MzY0ajlETUZ6UENac09WWWpQZFJ5dElIZ0I2WjNzekJzUHhXa1EtZV9SdVpKQi1DWHRB?oc=5) (republika.co.id)
+- [Trump Tolak Telepon dari Netanyahu, Ogah Dibujuk Lanjut Perang Iran](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZE1OR2c0bGg3YjRzOU1hV0JqXzZzMVNXRXl1ZmVabWYwYld5b0VYM1BRVHVhY0hpNGg2NmZmZ0oxZTlBRnVRZHpfRWFMY0lic2ZxTHA2ZEotbktkU1JnbUNvRFJIbEdCM003dE9tcmhSN1kyNnNqWkJ4MWVDRkUxb2VRMVdVSDFmejBCNUdMSS1LR0VaZ3BiU3lKSllObm1vZ29NTWdR?oc=5) (MODUS ACEH)
 - [Bank Mandiri Ramal Suku Bunga Acuan BI Naik Lagi pada 2027](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkJWWW1qNU9PQ1ctd0xqTWd6Y0paZl9fWlM4UVlrVzByeTBDUGh3ZURWZlJXc3l0Q25Xc2tEMUI3V09DSC1KaG1HdjE3NjZCNXdBVThqOUQ3N2hTX2swVWs5Q0xfY0dlbGVFbW5QTmh2V3JBVTdDcWNGSmRqREJscjM5SXN0dFFMSUZNRWlNejZ5bmxRdWhsenNZblByT0xKMTRFTFNaZUNfUGhBZm1VR1hNTVdCdmtLOV9TaNIBwgFBVV95cUxOcDNaOVZlaWhkVnQ1TkZfR2R1R3pKdVh1UXhpd0FCbTB1aWtrX2NrdWNZZVdjNEdQcVh0TVlRMV93NHJOelg4NDc1LXJNR2FQa081RkhJZWxjeVBMeEplMHJwWHBoQzh5WkYzSkN2dlA3WjBSQTBHWXcxQ3pRQklJLVhKc3VzVWQ3M1BXc29rUG51NXNwWGNYWF9VWVVhWXFwekNxRTd5ZzZFeHNCZGplUm1rV1V2OHJKTlN1WEEyRWVYdw?oc=5) (CNBC Indonesia)
-- [SpaceX dan Tesla Batalkan Rencana Merger Senilai Rp 62.712 Triliun](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsNjlMN1UzTUFNdHd5dU5SdjlJbnM2MkdGSWVES2c3ek43Q1hpd1E1aVNfNTBqeUt4X3hYNVgxZmNFSHUwQmR4c1V6M1ZmcThETjQyd3RBaGEzUG1KQ05PLW56Sl81YWhsTUs4QQ?oc=5) (Limapagi)
-- [Trump Mau Perpanjang Gencatan Senjata Perang Dagang dengan China](https://news.google.com/rss/articles/CBMixAFBVV95cUxNMk5PMzFYcDYwdDN6bkxHY1JqSHVrRWtBU1pFVWNvdFpvS2dPZFpONVBVOTZpV3c5anRiTUV3Nm5ZTEFaWWxXSTdUY0lyMDRGbWFSVnJWdkpqS3dOOUl0UlF6aE11WlBhTGwxWDM1Z29nd3ItamJ2RGxuOFJmMXVxdTBrZU9NbGtSNVM5aGxQMHlkcV9wYVdQN3oxLURqNXFwODl3amFQS1pzWnZ3MGpfMGlmLW1UcnBGRzBqeUFPZmx2SXVs0gHEAUFVX3lxTE0yTk8zMVhwNjB0M3puTEdjUmpIdWtFa0FTWkVVY290Wm9LZ09kWk41UFU5NmlXdzlqdGJNRXc2bllMQVpZbFdJN1RjSXIwNEZtYVJWclZ2SmpLd045SXRSUXpoTXVaUGFMbDFYMzVnb2d3ci1qYnZEbG44UmYxdXF1MGtlT01sa1I1UzlobFAweWRxX3BhV1A3ejEtRGo1cXA4OXdqYVBLWnNadncwal8waWYtbVRycEZHMGp5QU9mbHZJdWw?oc=5) (detikFinance)
+- [Terus Dinaungi Momentum AI, TSMC Catatkan Pendapatan Rp313 T](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSm1lRjdkMnBNWGlOcHhNVEVOdjNPaTNSakQxanNnNU5wWnRYNnRsTENLdEpoWWNQYzhEc0lKSEVVbE9iUmFLdVhZbzNZOG9YWU5TNWJJMTE1MG9sUmZtNWRvYjRZaHRqUnhzSkc1Y1o0b3pPelppQWdqSW5hMEd0UDJYV0pnRzBpaW1JLUUyRnFETkhiVW9RQXY3VmtDZ2lybjhoMHBBdGljaFE0MEI0UQ?oc=5) (Bloomberg Technoz)
 
 
 ## Pakistan
@@ -300,8 +300,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
 - [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
 - [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
+- [アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ueXhfNjRwOVdaMVpNZURTRWRwS21IdXBiWWtfY3piN1JiNXNnelZYLUlVU0VKTlZBNzdRN0g4M21NQklvUEoyUHV0NFl4VzdzMVo2VUJ6VnduQUdzQWcw?oc=5) (NHKニュース)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
-- [米中間選挙 民主党は260議席獲得 下院の議席確定](https://news.google.com/rss/articles/CBMiekFVX3lxTE9xcUdETmduN3lrRF9faHl3VUtWV011VlRBUUpfbTJLMVJZNV80U3NZYklhVlI2WldqUDdZb2VLbGVvQjJ0VTBfckxzenhRcEN1ZkFqWFkzMXh0bnd1azY0SHEyTGdtZnNXYTM5Nmx6b0V0UlZVaDNFZDJ3?oc=5) (テレ朝NEWS)
 
 
 ## United Kingdom
@@ -395,8 +395,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Research, studies and surveys
 
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
-- [2026 ranked choice voting elections break voter turnout records](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3N0dDBCdDJxa1h3TTA3Rnd0UlFtdktwdzhZRWp3dmJUOHNQTk1ha1RGdzRYUzNqVDg4c213ZDdCRXE5UkUxSDR0SXdrZ0xGcUw5alNGdUhldy1uajZkTGVCcHRMWkZnd2ltdlNCdnVWWjhJejA5SmNZRE03ZndjbTFoUlRaWi1zTjIxZkJ3?oc=5) (FairVote)
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
+- [2026 ranked choice voting elections break voter turnout records](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3N0dDBCdDJxa1h3TTA3Rnd0UlFtdktwdzhZRWp3dmJUOHNQTk1ha1RGdzRYUzNqVDg4c213ZDdCRXE5UkUxSDR0SXdrZ0xGcUw5alNGdUhldy1uajZkTGVCcHRMWkZnd2ltdlNCdnVWWjhJejA5SmNZRE03ZndjbTFoUlRaWi1zTjIxZkJ3?oc=5) (FairVote)
 - [How Americans Voted in 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
 - [College students showed up to vote in Virginia’s 2026 elections](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5) (VPM)
 - [Behind the Blue Wave: Where Midterm Voters Got Their News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUlaeEFZY0VBYUE1eVZheERpWVM4NXVObXVwUmpncTV5UWVSSjRQRGU3RzBuNlJGX0ZBaXpZRllvRy0zWjJnNms2S01ORl9jbDVFYmFZSTJoX0t0RGRwdjV6dWhLNXMxbzd6SmRtZmtlR0JsblVrVDE0VDd3cU1JQ0RHV2xWazF6Y3Y2QWtyT2s?oc=5) (Navigator Research)
@@ -404,11 +404,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Polls and forecasts
 
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
-- [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
-- [2026 Pennsylvania Midterm Election Results](https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5) (AP News)
-- [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [How Americans Voted in 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
-- [California Governor Election Live Results 2026](https://news.google.com/rss/articles/CBMie0FVX3lxTE9lMV9EckR4NlllNDdMY0tPZzhleG1YMVg3ZHZJY2NyTDBkVHpVMnVEZHcyV25XSFJCMDJmNk5qaUZONC16NnN4aXg3VERnNHY0MERvd1Jvbl93STZ1ZE01SWFjYkdEczNadGphU1V2S3dLYU8tVW1meHdpSQ?oc=5) (AP News)
+- [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
+- [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
+- [2026 Pennsylvania Midterm Election Results](https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5) (AP News)
+- [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
 
 ### International students and visa workers
 
@@ -417,7 +417,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
 - [US Government Shutdown Possible after December 11, 2026 - What It Means for Nonimmigrant & Immigrant Processing](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDlMcU0zZER2cG4yZ0tmQ05mWnVRNGRmYUhpdmFWcVp5LVpzVUxuQ3Q0dms4RDNkNElyczBQajVzdWVNa1g4ODJmTHF3VWQ2ZVBJaXFKVmU3UTdSdHQ2M0hNWTk1ZldtdXNuWlBIN2R0SW9DbS1FejNPZ2MxODlMZEtBZk10YkZucDUteEs4bmthY2kxc2xFUk9TNHlfc0dsaXVicnZJT2MwQ09iUV84RU1FamNVUkpSTlBUMnlTUWQ2Wm9qeW1ualpOR1Vmdw?oc=5) (Chugh, LLP - Attorneys & CPAs)
-- [Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5) (CNN)
+- [Louisiana House District 6 General Election Runoff 2026 Live Results](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5) (NBC News)
 
 ### Census and election data
 
