@@ -43,17 +43,17 @@
 Every minute a GitHub Action re-reads the public forecasters below, extracts the latest win probabilities, recomputes the averages, redraws every chart, and rewrites this section. If a source can't be read, its last good value is kept and marked **stale**, so numbers never silently disappear. Every figure links to its source.
 
 <!-- LIVE:START -->
-_Last automatic update: **2026-12-13 02:17 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
+_Last automatic update: **2026-12-13 02:32 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
 
 ### 🧾 Conclusion (auto-generated from all sources)
 
-- House: Democrats slightly favored (weighted average 56% Democratic across 4 fresh sources; 50% of sources favor Democrats). Range: 2% (PredictIt) to 94% (Kalshi). Sources disagree substantially, so treat this as uncertain.
+- House: Democrats slightly favored (weighted average 56% Democratic across 4 fresh sources; 50% of sources favor Democrats). Range: 1% (PredictIt) to 94% (Kalshi). Sources disagree substantially, so treat this as uncertain.
 - Senate: Democrats favored (weighted average 73% Democratic across 4 fresh sources; 75% of sources favor Democrats). Range: 7% (Manifold Markets) to 99% (PredictIt). Sources disagree substantially, so treat this as uncertain.
 - Expert raters (Cook, Fox News Power Rankings) see the Senate as closer than most models: Cook calls Democrats slight favorites and Fox rates Senate control a toss-up. Polling errors of 3 to 5 points in one direction have happened before, which would change the Senate outcome.
 
 | Consensus (weighted) | Democrats | Republicans | Fresh sources | Range across sources | Verdict |
 |---|---|---|---|---|---|
-| **House control** | 56.3% | 43.7% | 4 | 2% to 94% | Democrats slightly favored |
+| **House control** | 56.0% | 44.0% | 4 | 1% to 94% | Democrats slightly favored |
 | **Senate control** | 72.7% | 27.3% | 4 | 7% to 99% | Democrats favored |
 | **Senate seats (expected)** | 52.0 | 48.0 | DDHQ race odds | - | 51 needed |
 
@@ -63,7 +63,7 @@ _Last automatic update: **2026-12-13 02:17 UTC**. Markets refresh every minute, 
 |---|---|---|---|---|
 | [midtermforecast.com](https://midtermforecast.com/) | Forecast models | 91.0% | 76.0% | 2026-12-13 |
 | [Kalshi](https://news.kalshi.com/p/2026-midterm-predictions) | Prediction markets | 94.1% | 75.0% | 2026-12-13 |
-| [PredictIt](https://www.predictit.org/) | Prediction markets | 2.0% | 99.0% | 2026-12-13 |
+| [PredictIt](https://www.predictit.org/) | Prediction markets | 1.0% | 99.0% | 2026-12-13 |
 | [Manifold Markets](https://manifold.markets/) | Crowd forecasts | 2.6% | 7.3% | 2026-12-13 |
 
 All 179 sources, grouped by type (models, markets, raters, pollsters, news, TV, social, academic, AI, repos): **[docs/09](docs/09-all-sources-consensus.md)**.
@@ -88,8 +88,8 @@ All 179 sources, grouped by type (models, markets, raters, pollsters, news, TV, 
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
 - [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
+- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
-- [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 
 Headlines from all 16 countries: [docs/08](docs/08-global-media-and-research-sources.md) and the dashboard's World media tab.
 
