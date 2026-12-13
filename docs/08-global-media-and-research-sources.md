@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T08:02:48Z**.
+> Latest headlines refreshed: **2026-12-13T08:17:47Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -188,8 +188,8 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Disputa pelo Congresso pode definir os rumos do governo Trump](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJiVV84VEk0ek1tcnRVNFJ3Qm5HRmZtM3lwNGJaczN6VWNfWjlvbnBFd3M2ZEdZRzc2dDJEN0NMWV9RbjdwWktmVHZXeFlXZC1XWkQyZzFSTU4wWTF4aUN0S2ktSkdDQzY1RFRka0NSRHVNaVh3cHVOaHdzcmhqaGdlaWEwb0VwckpKM2w2U2x5YWlrYmc?oc=5) (Gazeta do Povo)
 - [Republicanos vencem na Louisiana e definem maioria democrata na Câmara dos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOEJyWEF1Ym56Y0ZtdkJCTUgxQ2MxbHVtcjBrQnRCeURmRFE4bG9id3BudC00RVNFSWo1SXU2ZFFJbXNtdlRaU284Wm9pMGdTQUR0ZlUySVdGTUREY3VfVnZaVE10RU5DaTk2X3Fvb1BpWXpMcjNMSWlrQUNYV0ZYUy1sMU4wOUdEa3ZGOEEtc0ZxcklIc2FYODkxZUFvME1CSVNreWZJTGVLSHM4dUYzUEhaOHhWcXdiU1hxQmhULTFkZ2gzSGctcVFB0gHYAUFVX3lxTE5uQUdVa0hQdkE4ZzdZMWpiSzNBWmNwOWtDQTFJdGRkaHRadk9UVDBpVl9lczExc2FhRDB2UHdjM2VrVnZYcGpPTGlyTHRlb0gyRkp5UjA2VXc0a1R0bVZMMTk0VDUzXzdLVkxlMTNrUE5jNWlEOFZoVXFwbUp6ZDlaMlY3SzI4R1hQOEdrMFRtdUdrVUxJQ1p0WHU0c3FWMHp6R0libzJQZjVHSUk5WkdobVFyVE92VUU4ZDRIQ0h4M3dIc0R0X1hzUjV1QU5iaXlGczR5Y3RMYg?oc=5) (G1)
 - [Vitória dos democratas transforma Texas em campo de batalha para eleição de 2028 nos EUA](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDBzQmNmb1hsZ0lMT20xeEYzbVlZbzJ0RHdSWTgtNllIQ2JHSXFFLUdzZFhSajhFVFRwa0lNWFA4MndNdGhtRUtJZklMbTM5WFdzcE8tZThMeTlsUllIZGhrWnVlaXNDdk81ekxJMnNNR1YwMVpDYV9qT2pIczdCWDhSaS1MZnZyQ3FQUUt3VTE2Qk1aU2N1NzhzM25Mam9hWWo5eEh4T1VGN2M4d2pVd2QzVG5nUGJDZTZFWVNfQmdMekV5WHBzLU1R?oc=5) (Estadão)
-- [Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGZJNm9sREJjSmVjSzduWXlNOVZkbFE5VzV5b0xTTERPVGdzd1V0RDZnZmIwNlZBVnhZSkc0a3AzczZKbFhqbnp4QjRWdzRzTmQ1OVp3SGpmck0xUjgwNW5IUmk3WFdhaXVfVWw4bGRadFlMT0lhX2pQZlpQMDNsTW5ZVHFwOEFk?oc=5) (CNN Brasil)
 - [Guerra no Irã ameaça acordo para evitar paralisação do governo dos EUA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm5ET01mM2dJZVFuTktadS03QW43aGV6X1B6YTRJWENSWXpyMkpRYUprVUZDSnEwcEZKQm9nNkk1cVdDbFBvOXY3WVBIaGhEbXBUbHplWnVmQkgwbkgtYWZ0RnlsX2J0VHlBX1MtLW16b2QzcHZqVFU2eHEwRXJfaF81UWdUYUNGY0phTHJudno3TEM2ZzB1SWNCSzIyS2tGMnNfb2V3?oc=5) (VEJA)
+- [Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3JlcWhNYllMSVJiYW1pZVo3bURxaXdxNHd6T0dOWE5USzF3eWVtamd2N0drSHhSQXBNQnBKVW5YOXppX2h4d3dycEhBNm1HS0E0aUgzXzhUanhDT0gxRGVodVc2cVRyV2dEcGkyWWFxc1FhN0kwSF91U2c1M3Z5a1BvaW1HX2xkeThtRHpTbkJWc3BBa1FoRGZtQlFXdmR6SWxqMVhiNzVjOWtZZ1l4cTVYaw?oc=5) (Vermelho)
 
 
 ## Bangladesh
@@ -229,9 +229,9 @@ _Note: State media present the official Russian government view; independent out
 **Latest headlines (auto-updated):**
 - [Последние выборы](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVzFSdV9nRjE4N1dkQjlRMTRrdldVWTRSRTY1a3M0RkY0UXZHajRiYmtqQ3RoV29ENHU2WGwtUXNrZ0NvQlVWa251SEtvazNfdkxLOWtCT2hlNDlQXzRkcnFpV2RKcGRoOG91dV92RUFkV1k1X1Y5Skw5ZFZuczZpVWY2YTk?oc=5) (ipg-journal.io)
 - [Сенат одобрил временное финансирование правительства до марта 2027 года, чтобы предотвратить шатдаун](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnRYWndiOUtHRnRiVnpJemFoUnZQM3U2MGlnMEJxOUtEQjVDeW1BV29TSFRBN3BZd01MWEdnb0VjNUY5TkJjUW03b1JSdGRCbVkyXzNLQXViaktEdjk2MGtWOTNRLXk4NFR4eUx0TGl1WlM3ejlUd1pCOGp3bGxFNGFRdjNFSXd4ZlF3VFNaTndEMnNaREhuMlBnRTFrWnPSAZ8BQVVfeXFMUEtJMFJCbUVKaU13SXgwNGdINURFR2tVX1oxS2ZEMHM5TEhVbTVRaEFmZ2ZEMTV3cUlRZG5KODNUUmsxVm1wN043WGUwbmJIbXJCVGdOX2lSRWFBWE5wZDR0ZDloNFdsdVVnN28xM0VOWDE4Y2t1SlFGSHdncnRZYTRnWGp6VEE3UFEyanY5bEJxLUcwd3JkTFRySHdxWkxz?oc=5) (DW.com)
-- [Трамп призвал выиграть выборы 3 ноября, которые уже прошли](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEwyeXkzTnNwamJjbGIxcWUycWczRGg0a0hsVktyOTI4RERQN004NDJHRzR3LU9wNnFNSEhhS2VzeldMUHhkT0pOS3JQSEJlWmNYWS1FLUFBby1CWm5mbjRXOWFSWk1VZFE1NGlIUGFtTWZZZks0R2VjczVzUGpPN2tqWkw0LVRtUWdPdjFCbS1hZ2ttaUZXaGs3OE5jSDlBdzl6Q01KX1ZtSVE?oc=5) (Around Prague)
 - [В США завершились промежуточные выборы в Конгресс: демократы получили не менее 260 мест - NEWSru.co.il](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpd1lVVjhqaUUyTU5zZHVBeVRxamRyTUplbFRIMzJ1dmhWVHNOVDRPNFBqUEFFamMyMzVZX0pzd1ByVENlOGV5UkhvYzF1YkNJZDV1aVRSTUFTMzU3clRIWkdsMWhFcl9IeUlQaHR30gF0QVVfeXFMUGRvT2tkUlV4Y1V5QkdMczhkVWpLLUVhQ0ZCWWstVkxyTU9ZT3hndGJ1NDFtbWIybEV1ZVFqdm5BVnJ0ejlTV1duWk42Vjgwb1poR2VfT19ZME9oQU1EeVgtLXNwM0VEMmpsTGxXbXBjT21sTTY?oc=5) (NEWSru.co.il)
-- [Трамп потратил почти полмиллиарда долларов MAGA на промежуточные выборы, но проиграл](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkx4dkp0UjRsTHVncWFhSjVyakw0RDJWVEVXY1F5SndVcURmekZ2UG51SVpHRkZTVWhHczlielMzTGtkTG1fbjVHalh4T1ZFUC1maThFUGJqTUNKQW9BU1lUNlkxWUlWRUtCWTJOMzQ0WF9KdWZGM0lyY0w4bmdyUEY3NFR5TlRlUUhiVS13ZzhqN05VbWdpVXFJOTlVLXJDa1Nld2EzNnR3RWZWOEHSAawBQVVfeXFMTTh1NFZxOG5vdko4TDY1amNyQzlseGhPLUZXSDNINEdOTHU0bUpmeFN6dlk1YkhKRF9yR2lOa3BoaTJFeGxNZXNWTkNlYVZ3XzBHLVE1aTIxSTNVWmtlTHpVaVl5dWVKd3JkeDh2ZW9xQkt3R0dINjgyeldVNjRIOUxIcHFaeUN2S05jLTFPQk8zRjZmTFpYbFgzZHdIbDhyYzZXS1pncFR3d1lvZA?oc=5) (Українські Національні Новини (УНН))
+- [Выборы в ноябре: международная панорама](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRU51T2U3bnBoNkxnYi02V2VxeVVRTnoxNVZlS19jM2huTFRxWW1KNDJUX3JVVXkwSVd0RVZJNFJrcUVQaFhQRDA0UkZUV2ZVUWFOa2MzY3l5UXNobEYxUHZOd05pR25ZNUNDMWlvTk5SZjRMOUswV2x3ZEk3VGtselU0U0c4Z1BHVWVsOXZ2bWJzM0VCNUE?oc=5) (Выбор народа)
+- [Трамп призвал выиграть выборы 3 ноября, которые уже прошли](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEwyeXkzTnNwamJjbGIxcWUycWczRGg0a0hsVktyOTI4RERQN004NDJHRzR3LU9wNnFNSEhhS2VzeldMUHhkT0pOS3JQSEJlWmNYWS1FLUFBby1CWm5mbjRXOWFSWk1VZFE1NGlIUGFtTWZZZks0R2VjczVzUGpPN2tqWkw0LVRtUWdPdjFCbS1hZ2ttaUZXaGs3OE5jSDlBdzl6Q01KX1ZtSVE?oc=5) (Around Prague)
 
 
 ## Ethiopia
@@ -300,8 +300,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
 - [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
-- [米中間選挙の連邦下院選、未確定の２選挙区はいずれも共和党候補が勝利…民主党２６０議席・共和党１７５議席で確定](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JWmtDN3NvRGhiYTlCT3JWUzE5WURkM1JHMlBYT2lTWGhhOUJtVm1SdF9qMERRRVJjUTBvQkVvb3FoX1hoYTBRam0tRmxldlMtQURUTXFDT1dDTDBtdHV0ek9B?oc=5) (読売新聞)
 - [【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5) (ガスエネルギー新聞)
+- [米中間選挙 民主党は260議席獲得 下院の議席確定](https://news.google.com/rss/articles/CBMiekFVX3lxTE9xcUdETmduN3lrRF9faHl3VUtWV011VlRBUUpfbTJLMVJZNV80U3NZYklhVlI2WldqUDdZb2VLbGVvQjJ0VTBfckxzenhRcEN1ZkFqWFkzMXh0bnd1azY0SHEyTGdtZnNXYTM5Nmx6b0V0UlZVaDNFZDJ3?oc=5) (テレ朝NEWS)
 
 
 ## United Kingdom
@@ -363,9 +363,9 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [USA. Elezioni di metà mandato e salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGVHb1VEVm9aalU3akU4cHh3OEdvZllkeW9rMmtjQ2xQWlEwUWJXRUJNUnFqZ1pncmsyM0Q3LWw3VjB3VjFzSmFRODJpSUx6NjlpZmJPckFYMHBfU2FtWkFkUE0yWmJ2d0xGczVHUnVxbjQ0bGFsZUN2ZTZoVk9CTV9GLWtyLWF2MkNDVw?oc=5) (SaluteInternazionale)
 - [Eric Trump definisce “manipolato” il calo del 25% del prezzo del petrolio dalle elezioni di metà mandato](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnprN2l5dGs0Z1E1bXJDa0ZMY2JOVjIzVjRGYTc0RFhhVjhiRzdKNFZPV1AxdU8yZk5CTnN3eFI0LWlKZzVGcEY2OVpBaWVsNEZXWUF5a09GdzJmQWJxdW9WazdwS1R1OHBkSXBLUUI2MnFlQ3RtX24za24yN3B4a1Y5bjZJVzZ1b2JXUUd1OA?oc=5) (Yahoo Finanza)
-- [Le elezioni USA le ha perse anche Tesla](https://news.google.com/rss/articles/CBMic0FVX3lxTE90V0FLX0U2TVNOU0MyblFKVzA3cEZsZER6bUQ5SlZxdjJrX20tTDZTMnZTejgxUFZoN3VEU3dIVDVfNnpvNFpfUENnb0pOeWpEME9MNGxOLXg2ZDZJNlM2TFpsTVc2LXU3WVFWTldQQVl4bmM?oc=5) (Motor1.com Italia)
 - [Dopo le elezioni Usa volano i titoli di birra e whisky. Perché gli investitori scommettono sui Democratici](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVm9ycEtETzBTWFBVWGpkTTVXd1ZubDRoelNjV1NLLTNwVElaNUI3d2NzUWR3Y2x5RXJUTTdJSXBoMExYU2dNODZVekpvMmJrX0ljYkZaRFpSRW4tT3l4R2V4MVItVTkwSjBBWjdDaW01ZFUzZ3dvNEpPVGVTYWxjYzdNdWkxVDZtS042bElrSlQxMEpHcndQQk5LQmtpSF9YQkRENG9VU1ZGcnVoM0draW5ZY2lYQ2FXT1BhTkxFYnd2Vzd1a19tcThEYVc2YUsyakoycGpB?oc=5) (Gambero Rosso)
 - [Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2I0MjRvQ2JnQXcwVWx4SnQtdERRVHkyUERKSTgyUllnTmc2LXd0bm1oWHBTclVhdklWQ1BHdzFpcUtYbTkyZnBobnI4UHNWMzYtV1RmX0N3XzlMOTZIZ0k3QkVueC10SlZqNUxqRTRpV1NqTTV3YXM1RmFDWU1rekxWeU9qOExGdC1OR1czVDN5LUFINzNPeHd3MXA3Y2phdDdQU1ZHNXIwMUpiZ0cxakYwYw?oc=5) (Il Sole 24 ORE)
+- [Usa, cosa si aspettano gli americani dai Democratici?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1JdjRicjhYQXFXbEYwdGRYaHNRY2xtNzhUUU5NdnNkaVZMbzlyRmF2LTdQWFY2akxfTXRSYWp2bkpYY2JQZHduazJCX3hwRERrY2RRcjEzb3cxcGdhSTJEcV9OQWUyT2NVOThtbQ?oc=5) (Sky TG24)
 
 
 ## Canada
@@ -404,11 +404,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Polls and forecasts
 
 - [2026 U.S. Senate Election Results](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5) (AP News)
-- [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
-- [2026 Pennsylvania Midterm Election Results](https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5) (AP News)
 - [How Americans Voted in 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
+- [2026 Pennsylvania Midterm Election Results](https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5) (AP News)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
+- [California Governor Election Live Results 2026](https://news.google.com/rss/articles/CBMie0FVX3lxTE9lMV9EckR4NlllNDdMY0tPZzhleG1YMVg3ZHZJY2NyTDBkVHpVMnVEZHcyV25XSFJCMDJmNk5qaUZONC16NnN4aXg3VERnNHY0MERvd1Jvbl93STZ1ZE01SWFjYkdEczNadGphU1V2S3dLYU8tVW1meHdpSQ?oc=5) (AP News)
 
 ### International students and visa workers
 
