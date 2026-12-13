@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T04:42:13Z",
+ "updated_utc": "2026-12-13T04:47:45Z",
  "countries": {
   "United States": [
    {
@@ -24,13 +24,6 @@
     "published": "Sat, 12 Dec 2026 14:28:00 GMT"
    },
    {
-    "title": "Live Results: Louisiana runoff election for U.S. House seats",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSG1ZR1MyaEg1Sm01cUpiZnRMVzZCMlJRZHBlNEtfYTdwZktNNVVRaXlNN2U0MjBHOFhYUHRIQ0VWRnIwVWVfMU93ZGZSNXRoVk1xY3h2eU5USi1pbkZycXdQb1ZTTFZLVFNyZVpuNTgyUWxIMktCc19xMEFib1lHaGFnWUFsbmRCTjN5Uk02NTZUTEZvbWVDSjhLT1I?oc=5",
-    "source": "PBS",
-    "source_url": "https://www.pbs.org",
-    "published": "Fri, 11 Dec 2026 20:12:06 GMT"
-   },
-   {
     "title": "Midterm Elections 2026: Congress Polls, Charts and More",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
     "source": "NBC News",
@@ -45,18 +38,25 @@
     "published": "Sat, 12 Dec 2026 19:00:21 GMT"
    },
    {
+    "title": "Live Results: Louisiana runoff election for U.S. House seats",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSG1ZR1MyaEg1Sm01cUpiZnRMVzZCMlJRZHBlNEtfYTdwZktNNVVRaXlNN2U0MjBHOFhYUHRIQ0VWRnIwVWVfMU93ZGZSNXRoVk1xY3h2eU5USi1pbkZycXdQb1ZTTFZLVFNyZVpuNTgyUWxIMktCc19xMEFib1lHaGFnWUFsbmRCTjN5Uk02NTZUTEZvbWVDSjhLT1I?oc=5",
+    "source": "PBS",
+    "source_url": "https://www.pbs.org",
+    "published": "Fri, 11 Dec 2026 20:12:06 GMT"
+   },
+   {
+    "title": "How Americans Voted in the 2026 Election by Race, Gender, Age and Education",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5",
+    "source": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "Thu, 10 Dec 2026 22:05:46 GMT"
+   },
+   {
     "title": "Young and minority voters helped Democrats win in the South. Will it lead to a 2028 presidential victory?",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3VQcFV2ZHhJdUpJZFdIMWRKQmJTdmhENTgyZzZQU3BUWmh2WG5Xb2FFbngzNEJGaGRTMi1rUENpNEFwS09RUjN0cEtoQkVwNEZWYjg3VFYwNl9RNDVocGpEZVlWU1FYTUVfcWE1c1hoOGVkZVlBQUZDOG9OMENKR3BmcnI?oc=5",
     "source": "Brookings",
     "source_url": "https://www.brookings.edu",
     "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-   },
-   {
-    "title": "The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5",
-    "source": "Carnegie Endowment for International Peace",
-    "source_url": "https://carnegieendowment.org",
-    "published": "Mon, 07 Dec 2026 18:04:36 GMT"
    }
   ],
   "India": [
@@ -358,11 +358,11 @@
     "published": "Thu, 10 Dec 2026 04:00:02 GMT"
    },
    {
-    "title": "Congresso dos EUA aprova novo orçamento para evitar paralisação do governo nas festas de fim de ano",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYU5oZU5fb0MybmJuUjltbmN1dEtNbXBQNXdtV05wcTZiUzBSdjM5QUptcHJaZ1dkMkVBVHB3ekh3TjliRUtUQzFwOEtidWlqVUl1WGxKYm1KWWFGbXgwRW0xbXlJSTA2bzNOd3lxUGFPR0dtb2NybC1hUUNTM3ZmNkdvVE1lUnNJU25KSTVaQmh1bnFDaUk5U05yVUlEY0ZaV0pNYTVKeURsaVJpbEtqbV8zUl9HM2JtZ1FBODJaMWpySkNabnlhMC1peGVKNGlfZXfSAeABQVVfeXFMT3IzeXgxY2hvTGRodU51bWV3V0xEaUhBU0R3RXpkTENEUGlmR1lKa3IzejI1T0xWb2RFeHpac01DRHI4WlYxcy03RzVHOHd1WWNqY3RkM3pnbU51cjZ0QldrMjNoel9NYTFIdnpYdkkxdk9hbDhGUkNyYzkyeDYxNEQ5OTBEMEp3RW5aR0NOMFB0RlJPTVRLcDRoNFlzT1E4eU9KZzJUcW1CRTBOWENzWEVoYjF6QmtpMlQxUnNZVXAtUmZLYTdzc3ZrRnR4WDA0bjN6UFVXRE5QczVhSThGNGc?oc=5",
-    "source": "O GLOBO",
-    "source_url": "https://oglobo.globo.com",
-    "published": "Sat, 12 Dec 2026 03:58:12 GMT"
+    "title": "Câmara dos EUA aprova projeto para evitar shutdown e envia texto ao Senado",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOC1MT1dFOVlBaW5fNTlLMXJtenYwUjZPWUFaY29yVTdzR3VQTklGZDlTXzJyME82YUNrNFEtaTN2cUh0SDlic21Kb0pHSm1SVk95eGxkcjJ2WWZaRTd2WlBLaGxzOTZGVFZxVEl5NE5wb3Z6NlZmUVY3SVlHcDhON01qclhPRWU1YVRvQUZPRjQ5eVZvYm9jSF90RU1PUEpvWnJuVUpyeEliZFJfeGpqQTZnS09aZi1ZVW5xRHBQcGx0Wm51bEtGbW5majlYdm5vNEhybDhR0gHWAUFVX3lxTE84LUxPV0U5WUFpbl81OUsxcm16djBSNk9ZQVpjb3JVN3NHdVBOSUZkOVNfMnIwTzZhQ2s0US1pM3ZxSHRIOWJzbUpvSkdKbVJWT3l4bGRyMnZZZlpFN3ZaUEtobHM5NkZUVnFUSXk0TnBvdno2VmZRVjdJWUdwOE43TWpyWE9FZTVhVG9BRk9GNDl5Vm9ib2NIX3RFTU9QSm9acm5VSnJ4SWJkUl94ampBNmdLT1pmLVlVbnFEcFBwbHRabnVsS0ZtbmZqOVh2bm80SHJsOFE?oc=5",
+    "source": "Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "published": "Wed, 09 Dec 2026 19:00:56 GMT"
    },
    {
     "title": "Como políticos muçulmanos dos EUA viraram alvo de republicanos nas eleições",
@@ -386,13 +386,6 @@
     "published": "Mon, 07 Dec 2026 14:16:59 GMT"
    },
    {
-    "title": "Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3JlcWhNYllMSVJiYW1pZVo3bURxaXdxNHd6T0dOWE5USzF3eWVtamd2N0drSHhSQXBNQnBKVW5YOXppX2h4d3dycEhBNm1HS0E0aUgzXzhUanhDT0gxRGVodVc2cVRyV2dEcGkyWWFxc1FhN0kwSF91U2c1M3Z5a1BvaW1HX2xkeThtRHpTbkJWc3BBa1FoRGZtQlFXdmR6SWxqMVhiNzVjOWtZZ1l4cTVYaw?oc=5",
-    "source": "Vermelho",
-    "source_url": "https://vermelho.org.br",
-    "published": "Thu, 10 Dec 2026 14:28:00 GMT"
-   },
-   {
     "title": "Sucessão de Trump começa sem favoritos claros na disputa presidencial dos EUA",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnE3UGhlS3d2Z0x5LXlVTW5ockYzWUpTT1ZKYzQyMjFYb2M2SXNqTnJyaE9uRTJ1VFMyNG9SM2xyWEtuOEpiUGhfRFRtdEE5SkNWXzg5YXRHTDFPUFNYX1NDXzRjMDBkTFpsU1h3blc1Z2lRT1JrcEFxZG1YbzE4RUhINVZJSGh1N2w4?oc=5",
     "source": "Jornal GGN",
@@ -400,11 +393,18 @@
     "published": "Sat, 12 Dec 2026 20:02:00 GMT"
    },
    {
-    "title": "Senado dos Estados Unidos tenta aprovar gastos para evitar \"shutdown\"",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERMUmpOVkdJdkpsT3ExLXgxdGNFU2gwQU1TWm11Zzl5QjU1b0JLdFZ1c3BrZU9MSFd6TkZQRHRsc1dVNExsaXBlM1hMR2RCSEpUU0ZaOUtGNFZQdUNRbUdDVExVOVh0UnhaT0RCY2p1VDFmUEZ0clczRENxa04zcklPbVp4aDZLTHZCT0kyZWI0c3RyV1ZaU2k0RWZOWGg4V0NJQm55QVRTNFpi?oc=5",
-    "source": "SBT News",
-    "source_url": "https://sbtnews.sbt.com.br",
-    "published": "Fri, 11 Dec 2026 13:16:34 GMT"
+    "title": "Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3JlcWhNYllMSVJiYW1pZVo3bURxaXdxNHd6T0dOWE5USzF3eWVtamd2N0drSHhSQXBNQnBKVW5YOXppX2h4d3dycEhBNm1HS0E0aUgzXzhUanhDT0gxRGVodVc2cVRyV2dEcGkyWWFxc1FhN0kwSF91U2c1M3Z5a1BvaW1HX2xkeThtRHpTbkJWc3BBa1FoRGZtQlFXdmR6SWxqMVhiNzVjOWtZZ1l4cTVYaw?oc=5",
+    "source": "Vermelho",
+    "source_url": "https://vermelho.org.br",
+    "published": "Thu, 10 Dec 2026 14:28:00 GMT"
+   },
+   {
+    "title": "Líder dos senadores democratas nos EUA vai se aposentar em 2028",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ0gwajFWbUJsOEpQd2t3OU5YXy1vdllsUXlBT21jdkJLVmN6bllrZm04QjlhRk14aVQ0QWZseTliNVgxOTBGX3c0LVBySVV2Z3dwQlhRUEkyWXU4U01FWENERFRZZnlkT2VpcXFEbzZ4dFgzLVdhVDA2WTZNNTZDcXdHNlRfSVBDeGpib3ktcXJNMURpd0V5Y2Y1YWJ4UzhHd3ZuUms3UktZUS12aWtWS0ZaWkt3c3RYYmdQM2hnemphdG5JSEE?oc=5",
+    "source": "UOL Notícias",
+    "source_url": "https://noticias.uol.com.br",
+    "published": "Sun, 06 Dec 2026 16:39:03 GMT"
    }
   ],
   "Bangladesh": [
@@ -618,18 +618,18 @@
     "published": "Thu, 10 Dec 2026 12:04:09 GMT"
    },
    {
-    "title": "Hedgefonds: Dritter Verlustmonat in Folge, interessante Lichtblicke im Gesundheitssektor | Investments | Aktuell",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUpPVHd2S2huQlV5YWNMaFJVcUtnTTBhcm5CSkEySGtJRWdNSkZVX1VlRWQzd2J1eTkxbVBMOEJnS2xGZGtSTjRCb2RIUi1JTVVkSVNlV1p1S0p0bnNKSW9oQ1NtR01USHc3bEhaaTRYU3Z4QWNYbGZDdFdaOFFSbDJjdnliTWZwRFNySQ?oc=5",
-    "source": "investrends.ch",
-    "source_url": "https://investrends.ch",
-    "published": "Tue, 08 Dec 2026 06:19:00 GMT"
-   },
-   {
     "title": "Benzinpreis, Texas, Trump: Fünf Daten zu den US-Midterms",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2kwWHpKbU1yN2dXTE5qYjhLa1BkcHVEdFpyZFZ1bzZMQ1VMejBLUndZQWQwUFFoYXBNdkljNVBNckJnOHRTM0twTWV2bjZQUzdYb092N0ZYckFPWXk5V0J1UnhQclpubFVCWVdNcF9GMkNsdm9XOFg2TEpEd2treG1IbVdDS1VlZnhWU0VuZF92ZDZqZ0E0dndnZkU0ZTBaN3BhaEF4TDZEbHZIM2dGQ1lxMDdRV0Z2VEF0WUFidWY2dk9lV2prRDFmMTliSFV2?oc=5",
     "source": "profil.at",
     "source_url": "https://www.profil.at",
     "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+   },
+   {
+    "title": "Hedgefonds: Dritter Verlustmonat in Folge, interessante Lichtblicke im Gesundheitssektor | Investments | Aktuell",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUpPVHd2S2huQlV5YWNMaFJVcUtnTTBhcm5CSkEySGtJRWdNSkZVX1VlRWQzd2J1eTkxbVBMOEJnS2xGZGtSTjRCb2RIUi1JTVVkSVNlV1p1S0p0bnNKSW9oQ1NtR01USHc3bEhaaTRYU3Z4QWNYbGZDdFdaOFFSbDJjdnliTWZwRFNySQ?oc=5",
+    "source": "investrends.ch",
+    "source_url": "https://investrends.ch",
+    "published": "Tue, 08 Dec 2026 06:19:00 GMT"
    },
    {
     "title": "Wirtschaftskalender: US-Zwischenwahlen im Fokus",
@@ -996,7 +996,14 @@
    "label": "Polls and forecasts",
    "items": [
     {
-     "title": "How Americans Voted in 2026",
+     "title": "2026 Pennsylvania Midterm Election Results",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZWo3RGs2X3R5WEEtcl9aWmhrcWd0Z0wxWGJySWdEZ1NuODlKdUY3ZjZjUDBiSWFmVng4M3VXYnQwV2NORmwwejNCSkZ6QXBZbUNibFZ3dzk5clY3akRyT2JzZEFLdnBOSnlkLWhHYVlSdw?oc=5",
+     "source": "AP News",
+     "source_url": "https://apnews.com",
+     "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "How Americans Voted in the 2026 Election by Race, Gender, Age and Education",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5",
      "source": "The New York Times",
      "source_url": "https://www.nytimes.com",
@@ -1010,11 +1017,11 @@
      "published": "Sun, 13 Dec 2026 03:11:54 GMT"
     },
     {
-     "title": "2026 California Midterm Election Results",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ha0poay11emY4V2pvcHFiV3pLbXNXWFVvd1o2bkZWOHRKNHIwSFg1Z1RuQjRaNWhLeTIwZTF2Vmx4OHMtaER3bFJmWjZjMHhpT3VUQ0lvRzVBUjRodlBrOW40MEVxNkl0TkVZLWdGTQ?oc=5",
-     "source": "AP News",
-     "source_url": "https://apnews.com",
-     "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+     "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLWtETWlxNms2M1Atc1NlcVdJSDBpTDhkUVF5LTMyV1pyRGIzaDBVb2pGQWxfX1ptMlBBV0g5VU9BelV6NkZlYXZYZ3RvQkJOVVdJeXd5ZDN1S0N1UWtzbURoamdEeHdiOHNUczlVOUJqTUxUczFLMThNOE4?oc=5",
+     "source": "MS NOW",
+     "source_url": "https://www.ms.now",
+     "published": "Sat, 12 Dec 2026 10:00:00 GMT"
     },
     {
      "title": "Latest U.S. opinion polls",
@@ -1022,13 +1029,6 @@
      "source": "Ipsos",
      "source_url": "https://www.ipsos.com",
      "published": "Mon, 07 Dec 2026 15:46:00 GMT"
-    },
-    {
-     "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLWtETWlxNms2M1Atc1NlcVdJSDBpTDhkUVF5LTMyV1pyRGIzaDBVb2pGQWxfX1ptMlBBV0g5VU9BelV6NkZlYXZYZ3RvQkJOVVdJeXd5ZDN1S0N1UWtzbURoamdEeHdiOHNUczlVOUJqTUxUczFLMThNOE4?oc=5",
-     "source": "MS NOW",
-     "source_url": "https://www.ms.now",
-     "published": "Sat, 12 Dec 2026 10:00:00 GMT"
     },
     {
      "title": "California Governor Election Live Results 2026",
@@ -1187,18 +1187,18 @@
     "published": "Thu, 10 Dec 2026 09:34:15 GMT"
    },
    {
-    "title": "How Voters and the ACLU Defended Our Elections",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xhYVcwbnc1VldsRVZMRkNQMlZTc20ydlh2RU9nUVBONWk5ZFVfc3BNYlFKMlp3MUpBQVdDcFZlM0ItVWctaHlsUW41bW9Kc3RYUXRuS2hyRU91VFFjSEVmSmV1aFI5OHRKZGpJMzg0MThpbXQ1dzlMSVNWNjFTSHpXT19yZ0t3M1dIbHVLNENNVEdOc3RaakFGV014VnUwVmRXcjVlMzhjZw?oc=5",
-    "source": "American Civil Liberties Union",
-    "source_url": "https://www.aclu.org",
-    "published": "Mon, 07 Dec 2026 20:17:22 GMT"
-   },
-   {
     "title": "Midterm losses spark a challenge for Trump’s RNC chair",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkE0WW12VjBuQjdjTE9HZVIwOVRyaXlpU1lkYzFkRUpOeWRGbmVnRTIzcVNCazY2UTBGcWh2YVFXc01FRFdCbUtlYTBPdjFFUWdXVUxHSER2WF93SUhEZDFBdmdnTDlfWjItZmpwSGY5ZEY3RkJTR1BsdmFCMUE1MkQwek1KbTk5WlZBN1dzN2JwbVZTTXlRaVdnbnFxNWtEWmpTeERrVDQ?oc=5",
     "source": "NBC News",
     "source_url": "https://www.nbcnews.com",
     "published": "Fri, 11 Dec 2026 18:33:34 GMT"
+   },
+   {
+    "title": "How Voters and the ACLU Defended Our Elections",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xhYVcwbnc1VldsRVZMRkNQMlZTc20ydlh2RU9nUVBONWk5ZFVfc3BNYlFKMlp3MUpBQVdDcFZlM0ItVWctaHlsUW41bW9Kc3RYUXRuS2hyRU91VFFjSEVmSmV1aFI5OHRKZGpJMzg0MThpbXQ1dzlMSVNWNjFTSHpXT19yZ0t3M1dIbHVLNENNVEdOc3RaakFGV014VnUwVmRXcjVlMzhjZw?oc=5",
+    "source": "American Civil Liberties Union",
+    "source_url": "https://www.aclu.org",
+    "published": "Mon, 07 Dec 2026 20:17:22 GMT"
    },
    {
     "title": "PHOTOS: Trump rallies for Republicans in Clarksville",
@@ -1224,18 +1224,18 @@
   ],
   "Barack Obama": [
    {
-    "title": "Obama warns Dems to not get carried away with midterm victory: ‘Don’t overread’",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXNxSlNPMktKLWt2ZVl2LWdzaVJBaDRqRDRNLXQ1QmVnR0VtODhaUi1hRFFqekQ3eFNNUktHZ2N5MEM0UXVfQlNRZ0RuZ3FSbklLajVoemVjcWtmRTdCY3dOMFNlQ0JIblBmdFRERjdPcWROSTRTME1uczBNOWR0YU9PZGN6dTJ3dWRsYVU2bDJxbm9kZW8xdVRiWGhPdTc1R2p3SmlXeWhWcTBDcjh2V3g0bXdJcmJldW1ic2lGOA?oc=5",
-    "source": "MassLive.com",
-    "source_url": "https://www.masslive.com",
-    "published": "Thu, 10 Dec 2026 13:00:00 GMT"
-   },
-   {
     "title": "Barack Obama’s Surprising Advice to Incoming Democrats",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzFpcTBnc0dlRWFOTV84d1JrbVd0TUdwNTRPbUFnWEYzUUMxQ0h2RlJ0Q2F2andoOUxUNDNFVW11SDRNQ1BnN1RVbE8zVS0yRDBYNzhaY2NrLVBuWTV5OXdLU3ppZXkybTIzamhBUjR5MTFhdVhQY3pCZ1ltU3d4ZjIzZ1pOU0xpaGxoNTNXNW0xYWs?oc=5",
     "source": "The Root",
     "source_url": "https://www.theroot.com",
     "published": "Thu, 10 Dec 2026 16:39:10 GMT"
+   },
+   {
+    "title": "Obama warns Dems to not get carried away with midterm victory: ‘Don’t overread’",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXNxSlNPMktKLWt2ZVl2LWdzaVJBaDRqRDRNLXQ1QmVnR0VtODhaUi1hRFFqekQ3eFNNUktHZ2N5MEM0UXVfQlNRZ0RuZ3FSbklLajVoemVjcWtmRTdCY3dOMFNlQ0JIblBmdFRERjdPcWROSTRTME1uczBNOWR0YU9PZGN6dTJ3dWRsYVU2bDJxbm9kZW8xdVRiWGhPdTc1R2p3SmlXeWhWcTBDcjh2V3g0bXdJcmJldW1ic2lGOA?oc=5",
+    "source": "MassLive.com",
+    "source_url": "https://www.masslive.com",
+    "published": "Thu, 10 Dec 2026 13:00:00 GMT"
    },
    {
     "title": "Beyoncé, Tinashe and Tems make Barack Obama’s favorite songs of 2026 list",
@@ -1384,20 +1384,6 @@
     "published": "Sat, 12 Dec 2026 19:00:21 GMT"
    },
    {
-    "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLWtETWlxNms2M1Atc1NlcVdJSDBpTDhkUVF5LTMyV1pyRGIzaDBVb2pGQWxfX1ptMlBBV0g5VU9BelV6NkZlYXZYZ3RvQkJOVVdJeXd5ZDN1S0N1UWtzbURoamdEeHdiOHNUczlVOUJqTUxUczFLMThNOE4?oc=5",
-    "source": "MS NOW",
-    "source_url": "https://www.ms.now",
-    "published": "Sat, 12 Dec 2026 10:00:00 GMT"
-   },
-   {
-    "title": "Does Anyone Out There Want to Be President?",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWE0dGpDaGUteDE5OVg4ZEFzc2JsVXhfM21kTmk2TkdZbVdsS3NxekZXT2lKT3VYeGdDZkNGb0p4MzMwZ3huempkOG5aTjZDYnB0aHlsYlhsWEJPV3F0ZldPZFVrRC01QkNtMFc0T2NQelRVb1JGTndCNnFmRXB0Nk5qSm5MN0pGLU4xUVNEeHpwUEE?oc=5",
-    "source": "The Atlantic",
-    "source_url": "https://www.theatlantic.com",
-    "published": "Wed, 09 Dec 2026 02:29:35 GMT"
-   },
-   {
     "title": "Republicans, Democrats battle for deep-red Louisiana House seats in final races of midterms",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXBVRlRfcm01YUR3M3hBdjc3aXdRbDZmbDBzWHlOS0tPNWVpTUduclhLT3N3VnpWU0pWRk42WE5RNUFKZmFnZG4zanlDQWhYbXdzcHhXZUxUaUl4ejVoVnVoTnNyWTZpZ2F5RXItSEpUa1drVEhuMl9PTEZIR1hGWXlMVWNLcmpQUEFra2J1SmpLVlNtVU02N0NOMHZueURmSWM2RWQ1RkpUOUHSAbABQVVfeXFMTnB1d3lXdGg3VlMxaWZyLUV2cXQzaXNhbkxJN0kwdmMxc0hXbnk3dWFzbFVmVFpkS0wzVkJhakdySWNIMUM3VE92Nmo4TDk1LTZRWXg2SFEwejhQN2piSmladE5wOUFpbEtPb0tIZDE3a2g1YXprUEZmTmhfOVVnMFdjUEROVkV2aTdMdWJNS09kTkdpZ0E4M2pxNlFtdG9FcnJiQm9CTkxaUk1kMTVnb1A?oc=5",
     "source": "ABC News - Breaking News, Latest News and Videos",
@@ -1405,11 +1391,25 @@
     "published": "Tue, 08 Dec 2026 21:21:36 GMT"
    },
    {
+    "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLWtETWlxNms2M1Atc1NlcVdJSDBpTDhkUVF5LTMyV1pyRGIzaDBVb2pGQWxfX1ptMlBBV0g5VU9BelV6NkZlYXZYZ3RvQkJOVVdJeXd5ZDN1S0N1UWtzbURoamdEeHdiOHNUczlVOUJqTUxUczFLMThNOE4?oc=5",
+    "source": "MS NOW",
+    "source_url": "https://www.ms.now",
+    "published": "Sat, 12 Dec 2026 10:00:00 GMT"
+   },
+   {
     "title": "🟥 🗳️ How worried should Republicans be about Louisiana’s runoffs?",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQzZQMk51RnZON0N0ODJGMFZNZndBWnEzSkZTTGpzWkxvTE5kbVJEYnEtbUYzRTVhS2l2TURDa3dNdnp1Wlowb2hzQ1NBQm9vQmRPYThLUjcxMXJFZ0hBVmR1Yi1XMHAtQTVWeTVPTkJFeWxwak1zaDZfaWtnQk50Q19SLUlWY1c2TjE3STBua3dZVkpGM3JwSk1ib1FtTkp3eWxMbG8wYkdPWTZTLTNfa0g0WjNJbDFnX18wRVZRVHJycHFvZUtZQ3k4Qm9wVi1XTS1QcWl2aXJ1dzA?oc=5",
     "source": "Decision Desk HQ | Substack",
     "source_url": "https://decisiondeskhq.substack.com",
     "published": "Tue, 08 Dec 2026 00:12:17 GMT"
+   },
+   {
+    "title": "Ohio 2026 live midterm results: Democrat Acton beats Ramaswamy in acrimonious governor's race",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVk4dlZYS19EMlBzc1FRekhVUm1QSm1LejdwRVZ3ajU1MnQ0bmt4cFhZQl9PbWw0N3dZNjFiTTZYcHdJTllzUXpXaEpCRXQyajlpNlRDc0puN05yaHE4dFVqa29FUFlPMTdEaDNQZ3NMNWd5Zm5qMjd3blVFWGhQNzlSa3NEMUhTamtaRm0wdnnSAZYBQVVfeXFMT0t6OVllUDUyNUdyTGFlZER1UTZWaElxRVZXcGc0SVgxZ3JjUS0tNFFwREg3d2FwSldmMk91UDZYbF9IaloyQ3loRlQtcXg3M2wtbXk0ZTZjUWNuZ0xGblhYSVJGTVFyUjFSWk9jenc3SURJZkZGZjJJR3JPTHVPSWI1bWxDM0dfb1lyZ2VrQm5UZjJGSGV3?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "source_url": "https://abcnews.com",
+    "published": "Mon, 07 Dec 2026 19:24:00 GMT"
    }
   ],
   "party_R": [
@@ -1435,18 +1435,18 @@
     "published": "Tue, 08 Dec 2026 16:52:00 GMT"
    },
    {
-    "title": "Midterm Elections 2026: Congress Polls, Charts and More",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-    "source": "NBC News",
-    "source_url": "https://www.nbcnews.com",
-    "published": "Sat, 12 Dec 2026 23:30:25 GMT"
-   },
-   {
     "title": "Republicans, Democrats battle for deep-red Louisiana House seats in final races of midterms",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXBVRlRfcm01YUR3M3hBdjc3aXdRbDZmbDBzWHlOS0tPNWVpTUduclhLT3N3VnpWU0pWRk42WE5RNUFKZmFnZG4zanlDQWhYbXdzcHhXZUxUaUl4ejVoVnVoTnNyWTZpZ2F5RXItSEpUa1drVEhuMl9PTEZIR1hGWXlMVWNLcmpQUEFra2J1SmpLVlNtVU02N0NOMHZueURmSWM2RWQ1RkpUOUHSAbABQVVfeXFMTnB1d3lXdGg3VlMxaWZyLUV2cXQzaXNhbkxJN0kwdmMxc0hXbnk3dWFzbFVmVFpkS0wzVkJhakdySWNIMUM3VE92Nmo4TDk1LTZRWXg2SFEwejhQN2piSmladE5wOUFpbEtPb0tIZDE3a2g1YXprUEZmTmhfOVVnMFdjUEROVkV2aTdMdWJNS09kTkdpZ0E4M2pxNlFtdG9FcnJiQm9CTkxaUk1kMTVnb1A?oc=5",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "source_url": "https://abcnews.com",
     "published": "Tue, 08 Dec 2026 21:21:36 GMT"
+   },
+   {
+    "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+    "source": "NBC News",
+    "source_url": "https://www.nbcnews.com",
+    "published": "Sat, 12 Dec 2026 23:30:25 GMT"
    },
    {
     "title": "Republicans thought they’d win 2026 with anti-trans ads. Their strategy backfired. Badly.",
@@ -1643,18 +1643,18 @@
     "published": "Tue, 08 Dec 2026 00:08:00 GMT"
    },
    {
-    "title": "Ohio Elections: Who Led In Prediction Markets",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTh6b1Q4d3F3YkQ5V2dyNE5NYTYwNWp5akFBTmZybjdMSVpIWU4wN21SMXRjWDNHYUJLZmFMZW9fOHA5b2VFTnJVVm16eVNyWGQ0OEVKOEZsekcwOGdLOHk1bnRNUUpyYUtKWUVGRjZhNWRZQmpUMm1KZVNTSG5zNW9mSXRBQmo4T1E?oc=5",
-    "source": "Forbes",
-    "source_url": "https://www.forbes.com",
-    "published": "Fri, 11 Dec 2026 13:00:00 GMT"
-   },
-   {
     "title": "Bernie Moreno’s frosty relationship with Sherrod Brown shows no signs of thawing",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVBvXzkxaDk0ZGFydGpaakNLa3RvVWdwUjhxbE1BcmdwaW1pLWlxeFNoRl9nbTVOSll5Zi01cmFEOHVjTVBVRUNsZ2pENW1RdzEwcUlib2VJNE80OVYwVzd1a3lsZVFoNVNHZHRab1hjbTBUN2tscjhIa1ZQSk96UGFaQkY1U182S0NVRG5UbVF3cWIwaDVjdmNOWi1GcGJRbmJPcklpeThIYTJU?oc=5",
     "source": "Washington Examiner",
     "source_url": "https://www.washingtonexaminer.com",
     "published": "Tue, 08 Dec 2026 11:00:00 GMT"
+   },
+   {
+    "title": "Ohio Elections: Who Led In Prediction Markets",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTh6b1Q4d3F3YkQ5V2dyNE5NYTYwNWp5akFBTmZybjdMSVpIWU4wN21SMXRjWDNHYUJLZmFMZW9fOHA5b2VFTnJVVm16eVNyWGQ0OEVKOEZsekcwOGdLOHk1bnRNUUpyYUtKWUVGRjZhNWRZQmpUMm1KZVNTSG5zNW9mSXRBQmo4T1E?oc=5",
+    "source": "Forbes",
+    "source_url": "https://www.forbes.com",
+    "published": "Fri, 11 Dec 2026 13:00:00 GMT"
    }
   ],
   "Jon Husted": [
@@ -1673,18 +1673,11 @@
     "published": "Wed, 09 Dec 2026 19:20:55 GMT"
    },
    {
-    "title": "Ohio 2026 live midterm results: Democrat Acton beats Ramaswamy in acrimonious governor's race",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVk4dlZYS19EMlBzc1FRekhVUm1QSm1LejdwRVZ3ajU1MnQ0bmt4cFhZQl9PbWw0N3dZNjFiTTZYcHdJTllzUXpXaEpCRXQyajlpNlRDc0puN05yaHE4dFVqa29FUFlPMTdEaDNQZ3NMNWd5Zm5qMjd3blVFWGhQNzlSa3NEMUhTamtaRm0wdnnSAZYBQVVfeXFMT0t6OVllUDUyNUdyTGFlZER1UTZWaElxRVZXcGc0SVgxZ3JjUS0tNFFwREg3d2FwSldmMk91UDZYbF9IaloyQ3loRlQtcXg3M2wtbXk0ZTZjUWNuZ0xGblhYSVJGTVFyUjFSWk9jenc3SURJZkZGZjJJR3JPTHVPSWI1bWxDM0dfb1lyZ2VrQm5UZjJGSGV3?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "source_url": "https://abcnews.com",
-    "published": "Mon, 07 Dec 2026 19:24:00 GMT"
-   },
-   {
-    "title": "Jon Husted prepares for life after U.S. Senate",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlY2Ui1yckJLRTJ0M1d2V1p1ZWJRVjFjLXZzT0VwWVZKNnJTVGNiZi1BeUhSOUdtX0RsRlhhb2VtWnlOMDBjVmxEdUZWNk40aFM2UnhCcEFBSWRpYTExR0NQcVZnaDZHWW5SWk1neGpYMHpPdG1oWmoydmtrVTAyYQ?oc=5",
-    "source": "Yahoo",
-    "source_url": "https://www.yahoo.com",
-    "published": "Wed, 09 Dec 2026 19:20:55 GMT"
+    "title": "The Autopsy: Ohio",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LSnphY1FURzVhUkVOMGNuVjAxeHg2ckhwZ21XRTRNd2VLSzdxVkQ3MGk0b0RvR0xibEhsTk9SVUhRa2JhRVBERk8wWHY0WDZ5elhtNzRNaFFvUllCZmc?oc=5",
+    "source": "The Intersection | Patrick Ruffini",
+    "source_url": "https://www.patrickruffini.com",
+    "published": "Wed, 09 Dec 2026 15:24:27 GMT"
    },
    {
     "title": "Senate Punts Test Vote on Stopgap as Shutdown Deadline Nears",
@@ -1692,6 +1685,13 @@
     "source": "Bloomberg Government News",
     "source_url": "https://news.bgov.com",
     "published": "Mon, 07 Dec 2026 21:51:00 GMT"
+   },
+   {
+    "title": "Ohio 2026 live midterm results: Democrat Acton beats Ramaswamy in acrimonious governor's race",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVk4dlZYS19EMlBzc1FRekhVUm1QSm1LejdwRVZ3ajU1MnQ0bmt4cFhZQl9PbWw0N3dZNjFiTTZYcHdJTllzUXpXaEpCRXQyajlpNlRDc0puN05yaHE4dFVqa29FUFlPMTdEaDNQZ3NMNWd5Zm5qMjd3blVFWGhQNzlSa3NEMUhTamtaRm0wdnnSAZYBQVVfeXFMT0t6OVllUDUyNUdyTGFlZER1UTZWaElxRVZXcGc0SVgxZ3JjUS0tNFFwREg3d2FwSldmMk91UDZYbF9IaloyQ3loRlQtcXg3M2wtbXk0ZTZjUWNuZ0xGblhYSVJGTVFyUjFSWk9jenc3SURJZkZGZjJJR3JPTHVPSWI1bWxDM0dfb1lyZ2VrQm5UZjJGSGV3?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "source_url": "https://abcnews.com",
+    "published": "Mon, 07 Dec 2026 19:24:00 GMT"
    }
   ],
   "Mary Peltola": [
@@ -1724,11 +1724,11 @@
     "published": "Fri, 11 Dec 2026 13:00:00 GMT"
    },
    {
-    "title": "2 Indigenous women are making Senate history. Here’s what they want to change",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHM0VFdGSzJubnU4MmVhTXdOdHlMcGVQVG8tZGVhckpLdHdvajVvWWt1M0l4ZmYxM0RVbE9sRnhxLXIyQnFPT0ZNbUVxd3p6V09nVVBNc2RHb1FoaklQXzE4VC1teEUzeG5GLUdQZ2l2MDE0RHVGVzBNR05UVVVMeUZGanowMGZIYnZyTjZR?oc=5",
-    "source": "The Hill",
-    "source_url": "https://thehill.com",
-    "published": "Thu, 10 Dec 2026 11:00:00 GMT"
+    "title": "2026 U.S. Senate Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+    "source": "AP News",
+    "source_url": "https://apnews.com",
+    "published": "Fri, 11 Dec 2026 08:00:00 GMT"
    }
   ],
   "Dan Sullivan": [
@@ -1807,11 +1807,11 @@
   ],
   "Ken Paxton": [
    {
-    "title": "Talarico walks back comments on religion and gender after Paxton's win",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+    "title": "Trump and Paxton attack Texas Senate candidate Talarico for absence from the campaign trail",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGlUZlFrbnBNSGVINWRvajE4UkFhbDBWbi1JTnZyWUdGSzNYV214TFF0RVZNSnNhdkVEQ3ZRbjNOWmZ4b19Rc1dUbjJOV2x5U2NVYkZpVjJsY3ZGODF4N2gtZEkwblNvZFBqcHhYWDdtZUNzd1V3OHlNUTJHeHZ2VW1pcnRBSmRTdTZtOWZsLWE5VUdPVl9JeENPZERWOGpIUUZRR1hRM0ZaNEHSAbABQVVfeXFMTTVsclpzdmJJenRIUm80WmQ1VXZQWEY0ZEpHeGxUVXVjREVrejR1Y1J1X2RCY1FpbnRzZjVEa29sWGF2UWY5amhhOTh2SGt5VTlHX3cwV2laNkZ4N1duZENxcEF1U1RpajMyNzZ4WWd4Z3M1Y3NFajloNVp4X2VXZE81SldKX3hPcjBCbDBMZFlnTUlWNWhtdnRFNEwwLWg4WHhFSktIM01mUmJmencwa3U?oc=5",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "source_url": "https://abcnews.com",
-    "published": "Fri, 11 Dec 2026 00:46:46 GMT"
+    "published": "Fri, 11 Dec 2026 03:13:56 GMT"
    },
    {
     "title": "About $1 billion was spent in Texas this election cycle. Here’s what else that money could have bought.",
@@ -1966,7 +1966,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalIzeC0ydnV4WURZQ0VFcUg0NDdWX3p4UW03LXd3ZUdzRVdCVlhoN3JGTDQtcXg0WUdCaUFabnJOOFdKU0EzYzcxU1AyekFuQ1Z6NVhhQ2EwenRtVWxrWWlTbjVxcjluMUdwUUFfeW9idHNVRGh0VzFEMWFJRUVNZWQ5NTc1X21JX3c3TXJETFFyOHBCTFZGR3kwNVQ2U3l3OFN1WUprYUlNUQ?oc=5",
     "source": "1019por.com",
     "source_url": "https://1019por.com",
-    "published": "Fri, 11 Dec 2026 14:32:35 GMT"
+    "published": "Thu, 10 Dec 2026 22:20:31 GMT"
    },
    {
     "title": "Sen. Collins pushes for federal crackdown on Chinese-run Maine pot grows",
@@ -1999,18 +1999,18 @@
     "published": "Wed, 09 Dec 2026 22:26:11 GMT"
    },
    {
-    "title": "Nebraska Sen. Pete Ricketts pushes chip security bill amid scrutiny of Nvidia CEO Huang",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkFjOFVNdHRxZ19jWU1KNjZBdkVDVTl4YVJXQ2swQVpjQ3lNc0RuUGRuQUlyYndSMzNJazU3a2VLMDRJSWhvZHZJRlZBdjZ0aVd5b3JpbVpqeWVfSk95SFhuSVc5VzE1a0UzbnY2Z0ZYSHhxX3l0TGRPaGplaXFYWExTTVItSUFUVjh2ejZoU0xadE1nNGVOMy1pb3J6WE9Xamo5LTlXMERiY0k?oc=5",
-    "source": "Omaha World-Herald",
-    "source_url": "https://omaha.com",
-    "published": "Fri, 11 Dec 2026 16:45:00 GMT"
-   },
-   {
     "title": "U.S. Judiciary Committee advances Nebraska judicial nominee to full Senate",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU005aWdMYklyWFVWNFV0V2FiNjVoY0ZWWjBocTVMWVNRcFVhYndQRVNfZHVRX2N2ZWY4RVhIQUg3UGJIdWdxU3hQSmU0WUlwNkY3b0JLZThOZ05HODFkbHQtMTlqUmV6ZUFLdmdRb2lQNUxWU194QlpocjI2NUYwOTBld1g2dzNGWXltV2xWekhUM2ZmZG5OOTNlME9TalhldnlndldETURrcTBONHFXUlpOWGE?oc=5",
     "source": "Nebraska Examiner",
     "source_url": "https://nebraskaexaminer.com",
     "published": "Tue, 08 Dec 2026 20:11:34 GMT"
+   },
+   {
+    "title": "Nebraska Sen. Pete Ricketts pushes chip security bill amid scrutiny of Nvidia CEO Huang",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkFjOFVNdHRxZ19jWU1KNjZBdkVDVTl4YVJXQ2swQVpjQ3lNc0RuUGRuQUlyYndSMzNJazU3a2VLMDRJSWhvZHZJRlZBdjZ0aVd5b3JpbVpqeWVfSk95SFhuSVc5VzE1a0UzbnY2Z0ZYSHhxX3l0TGRPaGplaXFYWExTTVItSUFUVjh2ejZoU0xadE1nNGVOMy1pb3J6WE9Xamo5LTlXMERiY0k?oc=5",
+    "source": "Omaha World-Herald",
+    "source_url": "https://omaha.com",
+    "published": "Fri, 11 Dec 2026 16:45:00 GMT"
    },
    {
     "title": "Sen. Ricketts says Senate needs to pass the Farm Bill",
@@ -2020,11 +2020,11 @@
     "published": "Tue, 08 Dec 2026 17:33:54 GMT"
    },
    {
-    "title": "Ricketts urges Congress to pass farm bill with E15, rancher recovery measures",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmF2NGlrS01LSDN4STFYNldpZ1lFTVFEam5FaGYyNXpwbFBvZDdWTkFJN2hfQVIwV0g3NzltcWtKSUhidGx5RW1yODZHYVU4dG1WMHpjZG9tdHFKSVROM0dJRGxvbFhzVW1JOFBHN0p0a05qc2NrVnQzeGp6RkVxV0NhREJ4TW9qQVZfUm1FaWZBSmtjQl9wNWliX0hjUWd0eDdRamZrNGJ1Xy1NVHNscNIBxAFBVV95cUxPWUl4cXJ3ZWV5bjZ2WFVCS1Vwc3Rka2FIbXJJZ0hSbEFjMml4c0l2X2hDOFFjaWZ0cGRLaWdTSXNnX1VIMHlNd0M5MWc2anVqMHFIdTc1andzLXIwZUxkYXNZS2tjTUI5MnE0Q2JzR0RMbXpydWR6c2NEUDh4ZHNzM2FBWUFtMzVvRUlKUHNyTUNoWkxSUWFxdmExczFvb1ZQcFlIbmJRTUh2ZHoyNWpTbVpwOVItTFdVcmJFN0xsMzk0XzJp?oc=5",
-    "source": "KNOP",
-    "source_url": "https://www.knopnews2.com",
-    "published": "Wed, 09 Dec 2026 22:09:00 GMT"
+    "title": "Senate Republican introducing bill to ban lawmakers and presidents from buying stocks",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcnlIOFBmd1d3TzdJSzF5TEN3WUlvekZLVllFUnRFMDQtbnpaZC13TW5uN3JMcUhvcXVsbEU1SWF4RGlMaGhqU0kyOFRuRWIxSUpTcTdRSk0tSU1SVk9MN211VkxZOE1YU0RFN0p4QnUxMkU?oc=5",
+    "source": "CBS News",
+    "source_url": "https://www.cbsnews.com",
+    "published": "Wed, 09 Dec 2026 13:00:00 GMT"
    }
   ],
   "Dan Osborn": [
@@ -2124,18 +2124,18 @@
     "published": "Fri, 11 Dec 2026 10:01:30 GMT"
    },
    {
-    "title": "Dems eye Senate holy grail of 60 seats as GOP braces for brutal 2028 map",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVY1SnJRMTJnTHdON1ItemtHTVktVEZXR3JVb2hQZHVPdm5VTEN4T05qZGE5cGlfbGgxZTFGQlRRVTRMZUZ3UmFSNmhhZ1JxQlhhTTFjeEhXVzg2TWc0ZXJVdDBkNlEzcE42ejFyQmYtbTd6dXprMlplLWFVQXdaZ0NRMXZlQXBHcnplM0pxangwbW9jTmNSWQ?oc=5",
-    "source": "New York Post",
-    "source_url": "https://nypost.com",
-    "published": "Sat, 12 Dec 2026 16:47:00 GMT"
-   },
-   {
     "title": "Florida Elections: Who Led In Prediction Markets",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDJpWHp4blpMckdhVTNGaXRCUFBiR3NYcmphQmo1YVJURjd1eWg2aF8weFdYenpuX0xFeGpJck1rNFExd3RaRGIwTHozaFZzUXFjdk9FT09KUXN0TGRiX0ZsWlNMVWZkNzMzbHRIM2N4S1U2R0hVWmdUTEh4eWJjM29GdTZRR0dpZ2k0U0tR?oc=5",
     "source": "Forbes",
     "source_url": "https://www.forbes.com",
     "published": "Fri, 11 Dec 2026 13:00:00 GMT"
+   },
+   {
+    "title": "Dems eye Senate holy grail of 60 seats as GOP braces for brutal 2028 map",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVY1SnJRMTJnTHdON1ItemtHTVktVEZXR3JVb2hQZHVPdm5VTEN4T05qZGE5cGlfbGgxZTFGQlRRVTRMZUZ3UmFSNmhhZ1JxQlhhTTFjeEhXVzg2TWc0ZXJVdDBkNlEzcE42ejFyQmYtbTd6dXprMlplLWFVQXdaZ0NRMXZlQXBHcnplM0pxangwbW9jTmNSWQ?oc=5",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "published": "Sat, 12 Dec 2026 16:47:00 GMT"
    }
   ],
   "Abdul El-Sayed": [
@@ -2348,11 +2348,11 @@
     "published": "Fri, 11 Dec 2026 13:00:00 GMT"
    },
    {
-    "title": "Trump’s Endorsement of the MyPillow Founder Falls Flat in Minnesota",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFhnRmIxTElZaXRuNU1TYU00bFpqUVFFdlEwQzVqM0x4dVBDdk5fZkZYcmNvUlpWRGRQMmNnQmhYUThvZTh4ZnVLeE5DSzlIOU5PWFJKRVQxVG1SREtxTHJzd3dOTktraVRqTzhUQ3lYZmxKTkliZHZhWG0xT3pXdnlTOFRiajh1VDZYZEJveS1UY2M5ZW9IUzZjVy1nSktTbS1SbEw3bHJUcnFiWjhqYkc3UzJ3NGhyVW1ERlUyNFBadU92dmxsazNpcXE?oc=5",
-    "source": "GV Wire",
-    "source_url": "https://gvwire.com",
-    "published": "Tue, 08 Dec 2026 08:08:20 GMT"
+    "title": "After losing big, Minnesota Republicans are split over how to win again",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemJHdHhOZ0dfUGxvLVhzY0pQNUk0bFBoMFphR0hObGlRT0xIQnZBLVZPMDdJbTktQWY5aGNDcmxjVTFqZ3p4RUtlaVNyUHJKT2xTWEM0VlZlOERJd2t2dlNMMkxaWGw2UkJFYkpWT29SS3FrT3NNYkNock5SR04zRmtkZ2dfSThTT2NaMnpLRTdJYjNIY1p2bFNlZFAxbnJQaDdnU0djNzJoUEd4?oc=5",
+    "source": "Star Tribune",
+    "source_url": "https://www.startribune.com",
+    "published": "Fri, 11 Dec 2026 11:00:00 GMT"
    },
    {
     "title": "How Minnesota Voted in the 2026 Election by Race, Gender, Age and Education",
@@ -2392,18 +2392,18 @@
     "published": "Mon, 07 Dec 2026 04:44:49 GMT"
    },
    {
-    "title": "Sen. Ted Budd ABC11 interview: Helene aid, hemp ban, Iran war",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbEtIUWZpSnBXNGV6YkZNWGNveE1LLU9mXzJQQ09RNUcwRl82cnhiRTh2RERtblFBaTF4Qnc3RGNPbmVWQ0FxY3FOcjRQSFJGckhrdWs3Z0tyN3NqcHJSelp1ZC1LZEhTWDI5bzE1YzUyY3hPWW9RZ1hTVGFEUlA5TFc3YWc0R2JKQzc2SUtwTThVQmdQ0gGaAUFVX3lxTE5NdHFPOEUxa0FBbndUVEZsREQ1WGVybkxDdzRmSjhKUk4zYlRfdGRBS1dTWTF4ek1wNVp5LTVTWWxXeXVQVF9SQ0FEU2RuQXd5UVlyQ2hDcUFDZXZ3a1kwWnZCaVZOYkdWSDNIejh5TE95RU5OZTV2VW80QnFkNGlRYlprNzhOaVptNUJIQ3liSm5pT05ZLXZXLWc?oc=5",
-    "source": "ABC11 News",
-    "source_url": "https://abc11.com",
-    "published": "Wed, 09 Dec 2026 23:17:47 GMT"
+    "title": "Tillis delivers final Senate floor speech, defends filibuster",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2ZYQ0RqcXdCZ1ZVUTE3S08wMmw5S2k5RVA2RkZuaFBYa1NHWEY4REd0VjJ4SlM0d3BLLW1SOWViTm44a01QbkdNTUNzUXhiWUx3dEd0c2FUTE1nenJxeFhfN0ZFQVI0TGhLTTZjVS1uVmZSc0JwVDV1Y0tfZVpyYnJLTzQzV01JR01VS1NGZTBHbFJmaU5SdA?oc=5",
+    "source": "Carolina Journal",
+    "source_url": "https://www.carolinajournal.com",
+    "published": "Wed, 09 Dec 2026 21:53:58 GMT"
    },
    {
-    "title": "Tillis highlights Lumbee recognition, defends filibuster during final Senate speech",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNalM1MTI2dnFXbGJsT09kOEROT0toaW9qMVB2dXNqU3d1Q3N1R1N1YllFbko2VV9tbHdEUHJja3NiNXhSNEZ0WUI3dERRNnNpWE4yamFvd3hpbUhHcFAzTkRLWU1fT1VnQ0RoVFZ1SDgydURZU2E4Y3laY3dvLXJvVUNvazZDS053QThCNTVOWjF3RGwza1NhZzNKbDNrMjgyWURQZzRzTkFVT3RJaEJRVUh0UGw3WFBV?oc=5",
-    "source": "NC Newsline",
-    "source_url": "https://ncnewsline.com",
-    "published": "Wed, 09 Dec 2026 21:03:17 GMT"
+    "title": "Republican Senator Thom Tillis delivers farewell address",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWZrUTVzTXFDaGttcS0tRkl6VDNlaTN2S1ZLaEpDMEJPYnR0REI0NlpVQnRhWW1ZQ2RTV1l4dWxNZUdfRmIzTWVDSTUwVEVOY1V6RG1HMEJIbGp1TTN5MXJRdlBqejhxd0xvWDNEY1k1LWdoN05fVTZKTU5PLUxpT3FDbGtKVUtKcG9kVFZERHBoa1BheV9MYmZiWQ?oc=5",
+    "source": "WRAL",
+    "source_url": "https://www.wral.com",
+    "published": "Wed, 09 Dec 2026 21:55:31 GMT"
    }
   ],
   "Michael Whatley": [
@@ -2496,11 +2496,11 @@
     "published": "Tue, 08 Dec 2026 15:25:00 GMT"
    },
    {
-    "title": "Donna Soucy: Ayotte wanted 2016 voters heard. What gives?",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0RBeld6amExN0g0M21walRKakhiemtkMlQ1aFZPUEZhUkdwVUFJTjlXajNFdWxkWjJnUU5UdHoxOWszUUY1alloRUhzdEFyLVEwMVFhUlg1eXdLa0NOLVZVck9pSG1RRU5Ic09FRFpxUGJMY1dhMEE1dXJDVk8zbHFpTVFPNVFrSmdfUXRPXzNMRUk1Y3dyUWNYRGc1VFJOdHdpcUIyNER1b1hhNFQ3WVF3Z2J0WW9WUEFIRGVR?oc=5",
-    "source": "New Hampshire Union Leader",
-    "source_url": "https://www.unionleader.com",
-    "published": "Sat, 12 Dec 2026 05:06:03 GMT"
+    "title": "US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEgzUmMwa3kzaV9pZkVUTWk1b0VvbzZ0WU1icHIta3ZNaE9iR0NvY0tFWjd6cEo4MkxrMzFPdVpHQTNhT0NmbVljSTdnR3FlTDdIQ3Rub2F0NjRUOU8ySXJoODdnNU5PQWRhSG1xNnNVNmw4QXI1Zi1HR0pKV3lrMFRpa1o4cWZLMnlqNTRIWmM2Tm1TNDhNaTREYUw2UzJrZnF2OEZVWVI?oc=5",
+    "source": "EnergyNow.com",
+    "source_url": "https://energynow.com",
+    "published": "Sat, 12 Dec 2026 02:36:38 GMT"
    },
    {
     "title": "Shaheen bids farewell to constituents and Senate colleagues",
@@ -2510,21 +2510,14 @@
     "published": "Thu, 10 Dec 2026 22:26:48 GMT"
    },
    {
-    "title": "US Aims to Loan About a Third of Heating Oil Reserve in Bid to Tame Prices",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEgzUmMwa3kzaV9pZkVUTWk1b0VvbzZ0WU1icHIta3ZNaE9iR0NvY0tFWjd6cEo4MkxrMzFPdVpHQTNhT0NmbVljSTdnR3FlTDdIQ3Rub2F0NjRUOU8ySXJoODdnNU5PQWRhSG1xNnNVNmw4QXI1Zi1HR0pKV3lrMFRpa1o4cWZLMnlqNTRIWmM2Tm1TNDhNaTREYUw2UzJrZnF2OEZVWVI?oc=5",
-    "source": "EnergyNow.com",
-    "source_url": "https://energynow.com",
-    "published": "Sat, 12 Dec 2026 02:36:38 GMT"
+    "title": "Donna Soucy: Ayotte wanted 2016 voters heard. What gives?",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0RBeld6amExN0g0M21walRKakhiemtkMlQ1aFZPUEZhUkdwVUFJTjlXajNFdWxkWjJnUU5UdHoxOWszUUY1alloRUhzdEFyLVEwMVFhUlg1eXdLa0NOLVZVck9pSG1RRU5Ic09FRFpxUGJMY1dhMEE1dXJDVk8zbHFpTVFPNVFrSmdfUXRPXzNMRUk1Y3dyUWNYRGc1VFJOdHdpcUIyNER1b1hhNFQ3WVF3Z2J0WW9WUEFIRGVR?oc=5",
+    "source": "New Hampshire Union Leader",
+    "source_url": "https://www.unionleader.com",
+    "published": "Sat, 12 Dec 2026 05:06:03 GMT"
    }
   ],
   "Jamie Davis": [
-   {
-    "title": "Louisiana Elections: Who’s Leading In Prediction Markets?",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRERuVTFyWlpqQWxkYUJFZDN4QlIyRkxNYzhnS0tSUmxRdkZtVG11NmNuaTBFNmhsUUgxazh4Y0M0TWhrYnpwT2hKMGxnMTJqWFlieHVVT21fWlctYjlTWUpvRFJhQ0xUa0otdVNQLUh6aVF6WVVNaFZLYjlqWENlaTVOVi1fdExzMDFzOVdLci0?oc=5",
-    "source": "Forbes",
-    "source_url": "https://www.forbes.com",
-    "published": "Tue, 08 Dec 2026 14:44:00 GMT"
-   },
    {
     "title": "In defeat, Jamie Davis eyes run for governor",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DWnFqeFB6U1Y2SkdudS1CVlE0SWRDSmZrdnZveEdRQVJNS2tXb21VZkU2ekpCVkcyTWc0bTBBRGY0SnN5N3dXVXlNdE1MOS1uZHc0eV9ZOVpLTm1TbG94UXJkREo1Rml5LTJqTlNkbEIxQ2FoT21n?oc=5",
@@ -2533,11 +2526,18 @@
     "published": "Fri, 11 Dec 2026 01:17:56 GMT"
    },
    {
-    "title": "🟥 🗳️ How worried should Republicans be about Louisiana’s runoffs?",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQzZQMk51RnZON0N0ODJGMFZNZndBWnEzSkZTTGpzWkxvTE5kbVJEYnEtbUYzRTVhS2l2TURDa3dNdnp1Wlowb2hzQ1NBQm9vQmRPYThLUjcxMXJFZ0hBVmR1Yi1XMHAtQTVWeTVPTkJFeWxwak1zaDZfaWtnQk50Q19SLUlWY1c2TjE3STBua3dZVkpGM3JwSk1ib1FtTkp3eWxMbG8wYkdPWTZTLTNfa0g0WjNJbDFnX18wRVZRVHJycHFvZUtZQ3k4Qm9wVi1XTS1QcWl2aXJ1dzA?oc=5",
-    "source": "Decision Desk HQ | Substack",
-    "source_url": "https://decisiondeskhq.substack.com",
-    "published": "Tue, 08 Dec 2026 00:12:17 GMT"
+    "title": "Louisiana Elections: Who’s Leading In Prediction Markets?",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRERuVTFyWlpqQWxkYUJFZDN4QlIyRkxNYzhnS0tSUmxRdkZtVG11NmNuaTBFNmhsUUgxazh4Y0M0TWhrYnpwT2hKMGxnMTJqWFlieHVVT21fWlctYjlTWUpvRFJhQ0xUa0otdVNQLUh6aVF6WVVNaFZLYjlqWENlaTVOVi1fdExzMDFzOVdLci0?oc=5",
+    "source": "Forbes",
+    "source_url": "https://www.forbes.com",
+    "published": "Tue, 08 Dec 2026 14:44:00 GMT"
+   },
+   {
+    "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLWtETWlxNms2M1Atc1NlcVdJSDBpTDhkUVF5LTMyV1pyRGIzaDBVb2pGQWxfX1ptMlBBV0g5VU9BelV6NkZlYXZYZ3RvQkJOVVdJeXd5ZDN1S0N1UWtzbURoamdEeHdiOHNUczlVOUJqTUxUczFLMThNOE4?oc=5",
+    "source": "MS NOW",
+    "source_url": "https://www.ms.now",
+    "published": "Sat, 12 Dec 2026 10:00:00 GMT"
    },
    {
     "title": "Democrats Underfunded Black Candidates. Now They Must Pay Up",
@@ -2547,11 +2547,11 @@
     "published": "Wed, 09 Dec 2026 15:07:37 GMT"
    },
    {
-    "title": "It’s election night in Louisiana. Follow along with us as we watch races for Congress.",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWRVRUR4dG1ZQVZ3dDdTd0ExRFVzLWdiUDBLWTkyY2JRNnp1LUxVeHJibW5VRGxCQk02bi1qU3VicTZMQ3RnTnM1R1NqNGxxY3h1c1psZmNZSnV2d2lMZUpVQ3pSSHZLUWl4bkhhdmZkRFo2ME9wRjJlTTZQMnVMVXg5VG1sX2ktV2FWU0RlZm45VnFHVXhHOWdNV01pazd1dGdKQlFzbHExdzdsUVdFOUZwQ2Y2cnRSMThUOW5Rbl9LeVg2XzcwOUgxb2psVHFES0RZNE5Jc29USWxQVGfSAd4BQVVfeXFMUDlkVUVEeHRtWUFWd3Q3U3dBMURVcy1nYlAwS1k5MmNiUTZ6dS1MVXhyYm1uVURsQkJNNm4talN1YnE2TEN0Z05zNUdTajRscWN4dXNabGZjWUp1dndpTGVKVUN6Ukh2S1FpeG5IYXZmZERaNjBPcEYyZU02UDJ1TFV4OVRtbF9pLVdhVlNEZWZuOVZxR1V4RzlnTVdNaWs3dXRnSkJRc2xxMXc3bFFXRTlGcENmNnJ0UjE4VDluUW5fS3lYNl83MDlIMW9qbFRxREtEWTROSXNvVElsUFRn?oc=5",
-    "source": "NOLA.com",
-    "source_url": "https://www.nola.com",
-    "published": "Sun, 13 Dec 2026 01:15:00 GMT"
+    "title": "🟥 🗳️ How worried should Republicans be about Louisiana’s runoffs?",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQzZQMk51RnZON0N0ODJGMFZNZndBWnEzSkZTTGpzWkxvTE5kbVJEYnEtbUYzRTVhS2l2TURDa3dNdnp1Wlowb2hzQ1NBQm9vQmRPYThLUjcxMXJFZ0hBVmR1Yi1XMHAtQTVWeTVPTkJFeWxwak1zaDZfaWtnQk50Q19SLUlWY1c2TjE3STBua3dZVkpGM3JwSk1ib1FtTkp3eWxMbG8wYkdPWTZTLTNfa0g0WjNJbDFnX18wRVZRVHJycHFvZUtZQ3k4Qm9wVi1XTS1QcWl2aXJ1dzA?oc=5",
+    "source": "Decision Desk HQ | Substack",
+    "source_url": "https://decisiondeskhq.substack.com",
+    "published": "Tue, 08 Dec 2026 00:12:17 GMT"
    }
   ],
   "Julia Letlow": [
@@ -2785,18 +2785,18 @@
     "published": "Tue, 08 Dec 2026 19:02:48 GMT"
    },
    {
-    "title": "Marc Markwell Appointed to Commission on Construction Education by Governor Joe Lombardo",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX25GV25aeXVpZzBaOVhrQ2RfTVpnNmw3NEU2dFgzYy03eW5ucHh6OHdoWjlVZFowNldRZkJkV0xoMHN1QlRkSUszbmVXVG9SaGJkZ2NEbGg5N096YVJYRVNIMkRPZ2NwZlhQbkN4Ull4V1E2SzVFTGJVc0x2akNmTkpoYXNxZVRPaExWeGV6UXNzTnR5SF9UVUJTTEhIQ3JyWW8zczFWQmUxVzU4TTNiRlA5U3JJaXFJaS04UE9veTNEUQ?oc=5",
-    "source": "Nevada Business Magazine",
-    "source_url": "https://nevadabusiness.com",
-    "published": "Mon, 07 Dec 2026 17:03:15 GMT"
-   },
-   {
     "title": "Gov. Lombardo will not fill upcoming Clark County judicial vacancy",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzNHelhEQUg2czVnUDUtb0dtcW42b05XMGh5N0JsbVdqckdla1E0UURGaXFQUFlaRUVmYkNkcm8xTnJCekd6MHpZNVV1NUJUb0xNT0JZdU9QS2M3Y2dKNFVnUWY2NTFyYldNSzJ3RVBoVS1RMXlDbkd3dTVBU2lJZGJPdldpVUtBc0pULTl5YjZpTmU0dVM1R3V1anN0elBTR3JYekotdEdUMmvSAbABQVVfeXFMTVhkdmZEeDdBV2pMaXZqZFVEb2IwdUpvd0RVQkZuMzRiUFZaZGttdVlCeVR5eUVGQnl5Q2xUOGNnTmF3OTVSTFNEZUdqN1ZQLU9mamc4Ymc1Ujg2TjNBa1NTSlBHNks3TXN6RWVkakExMklGM3E4Z0w1UmtYQkhuLUlWVWY4YUtqTkRuak5fNThFOFV4R0hsX29COTBrSG0yM0pqNXgwYzYwbUNUNkszNU0?oc=5",
     "source": "KLAS 8 News Now",
     "source_url": "https://www.8newsnow.com",
     "published": "Tue, 08 Dec 2026 02:14:01 GMT"
+   },
+   {
+    "title": "Marc Markwell Appointed to Commission on Construction Education by Governor Joe Lombardo",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX25GV25aeXVpZzBaOVhrQ2RfTVpnNmw3NEU2dFgzYy03eW5ucHh6OHdoWjlVZFowNldRZkJkV0xoMHN1QlRkSUszbmVXVG9SaGJkZ2NEbGg5N096YVJYRVNIMkRPZ2NwZlhQbkN4Ull4V1E2SzVFTGJVc0x2akNmTkpoYXNxZVRPaExWeGV6UXNzTnR5SF9UVUJTTEhIQ3JyWW8zczFWQmUxVzU4TTNiRlA5U3JJaXFJaS04UE9veTNEUQ?oc=5",
+    "source": "Nevada Business Magazine",
+    "source_url": "https://nevadabusiness.com",
+    "published": "Mon, 07 Dec 2026 17:03:15 GMT"
    },
    {
     "title": "Lombardo defers District Court judge nomination to new governor",
@@ -2866,6 +2866,13 @@
     "published": "Wed, 09 Dec 2026 11:03:00 GMT"
    },
    {
+    "title": "Elderly Ohio couple sues to halt Amazon’s predawn data center construction: Capitol Letter",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTkF1VG9kM2FJdkY5NjJhRWtzellNZmJqcWpHbndZRlJYOHY2SERuVjcxM05EZW9EWjg1eTNmeUpCVHBsdFBMR0hmYkJnTUVnc3JNcng0aUdseHRaT3ByaDRCSVo1d3FEWjRPaXZWWTVMaGc5TTU5WDhuTjNRcU1HLW8yZWg0LWpVSzFwaVdpNkJkZDdpS1V4RWxlYkRBbUNoMUVxRVktbHA2UFFGdjNQeFduVy1PbkpHcGpuSmNlNmJ6UGZYbk14eHJ1bkQ?oc=5",
+    "source": "Cleveland.com",
+    "source_url": "https://www.cleveland.com",
+    "published": "Tue, 08 Dec 2026 13:00:00 GMT"
+   },
+   {
     "title": "Ohio Governor Race Odds: Dr. Amy Acton Leads Race",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjhlSWtpbmJIQldjUU5CQ1hITTFzNkpkamVpa0xyZzNWOWctbWIwQkZvOE5CZFpyYjFTNlhnZzN0MDNEaFhPQ3pIZ3lPM1N6MDJQVFd0ZEgyR2JrbXNaMG44X0JEY25QaFNhTUx4YndoQ180TXZid05SWUI1dVRkTjRSVVhFWWdYdFM5Yjl3RF9kUEczWFE?oc=5",
     "source": "VegasInsider",
@@ -2878,13 +2885,6 @@
     "source": "Wisevoter",
     "source_url": "https://wisevoter.com",
     "published": "Tue, 08 Dec 2026 21:06:00 GMT"
-   },
-   {
-    "title": "'Republicans, The American Taliban': Ohio Residents Blast GOP Over Move to Block Gov.-Elect Amy Acton's Medicaid Expansion",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWGJMdWs2Y2ZvQlA4bkR5QWpMVUwxV1cwekpUSkZxeTVCNVZVbXdkSmxQR05vb2g5UkQybHA3dG0xODRla0YxdDlPWjdSRU4zcFZfdlpBd2tYY0RoQXd0aUl2Zkk2VXRwTTN0eU9uTUZPTGhuZ3ZTVXk4N01vV25oUE1QODltYTFUdHM0U0Rsd3FuTHdvb3ZRdldlUUxZX2t1Ti1NTmZ5dDNlbUxIQm1uQ3BTbEVQdlB5TTFieFFNbU5TZmNfemhZUVNhem9QNzNXcTNEblJkU19QUQ?oc=5",
-    "source": "The Nerd Stash",
-    "source_url": "https://thenerdstash.com",
-    "published": "Tue, 08 Dec 2026 16:00:00 GMT"
    }
   ],
   "Keisha Lance Bottoms": [
@@ -3065,11 +3065,11 @@
     "published": "Mon, 07 Dec 2026 22:07:47 GMT"
    },
    {
-    "title": "Why Cindy Holscher won the Kansas governor race | Opinion",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDI5VEw0bFFrd0tNSG11dWpPenh2R1VXclVIbWk4elBsOTBFc2M0MmlaSFpQbmNOQlZZS2JCNmxNRnlGUm9rdFB6ZjlMZXJSZXZyNkxRNm9qRHllaWJQZkFsS3dyRVlmOVgzaHpfSU1GaVkweVdVenkxaWo2Y3FzeEk5V2xKTGJOaDdNcE1SREZOOFVKRnFxdU5USE1HM2VPZ1h6Z1V0b3pCdXpVMVhUSURnbDZlVU94ZVJuVkJjZzMxZTFU?oc=5",
-    "source": "Salina Journal",
-    "source_url": "https://www.salina.com",
-    "published": "Fri, 11 Dec 2026 10:00:00 GMT"
+    "title": "Kansas Elections: Who Led In Prediction Markets",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRfeTZzRlQtMWVlMWJwUWpIbnpWSEVnUDdUZkljMnZoR2hjWkNsd3E4Zmp0SFFRdl9WN1JBcW42TndhcmNyMlNoeTMtcmJLV2FTNDFqTUt3OS0xRURHVnRHdnVzeUJEcHlfcE9HeUpBcHBiQzBtNWo2SUxLMnhUcFlNaFY3aXlNSS1yQg?oc=5",
+    "source": "Forbes",
+    "source_url": "https://www.forbes.com",
+    "published": "Fri, 11 Dec 2026 13:00:00 GMT"
    }
   ],
   "Ty Masterson": [
