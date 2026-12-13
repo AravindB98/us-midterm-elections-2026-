@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T00:32:16Z**.
+> Latest headlines refreshed: **2026-12-13T00:47:14Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -98,8 +98,8 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [2026美国中期选举](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc3N2QVYyT29uVHh3OUJoQUF1dUgtUjhEOUZRaVJ4bHZLWmwyeWV5VFFqZktxb3p3cVFvNXVQLXBvSWlRQzlTS2Fua2wtc3U1V0hTSzZwLXJHRXNKUUE?oc=5) (美国之音)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
 - [来稿 | 美国中期选举：左翼的一个机会窗口？](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91U1UxUW1lNHdhaS0xM0dNQWo0akRCU1NYaHlCOGRUbDFncDQ3Q0p2VTJmdmZuR2gzV3JtX01oaDNwNVk2V0JQalhSSm5zTnRYeWdEN0hsMjNQM1JPNXpGcHU0c1hscExp?oc=5) (乌有之乡网刊)
-- [美国中期选举三种结局全解析：特朗普将面临什么？2027年财政大战难避免-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLQjRWekpnNzRjeVhTODNzVUdxWGxQZU11RDhldlFQUU16anRlOV9OVWllZV9ySW5FTlJfMkFXSE1IbFo1eElJcF84NHBiUjA?oc=5) (金十数据)
-- [特朗普：若共和党赢得中期选举，将向美国成人发放5000美元](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWthY2t6aFo3YVRqZG8tZ09ROC1GbG9LQVg4dUhKYzE5TFRDRTFzQXZjMHIySnZkQTRlMGQzQnVEMmNQdm1EMklNNXhDbmhfU05CQzc5bkZDX1lKT3JjODZrT3N1ZWtQZ0NVZ3dhOENsQk1BMFdIX3hIbTFXXzBZMjdqWmNDZ3B3M05sWS1n?oc=5) (朝鮮日報中文版)
+- [摩根大通拆解美国中期选举四种剧本：民主党横扫概率66%，共和党守住两院最利美股-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sc01vMzVDelZSSlJpbURWTGlOZ05XamZPY3kzaUhWQkxFbk5tOVo4c0VoUXZPelFIUm1IVGt5ZzN1aGZZeGFfRWlKcU9Tek0?oc=5) (金十数据)
+- [解析美国对华政策：拨开噪音，看清信号](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4NVE2Qy1jemZGSGp3MC1oZXF0Y0EwcDcwVF9BMERfX2p5eFlFbEhVdXRiY2pkZTV0M0k5NUZHOXlzckZvZGUxcTBNeDdZWjd2V0E?oc=5) (中美聚焦)
 
 
 ## Indonesia
@@ -344,8 +344,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Les limites physiques et démocratiques aux ambitions de Donald Trump](https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2dGTkVpOVpEb1U5Y1Y3OGJRNjd0cDZ5ODl0N2hlZXhUZzhXR3JEamlKTXlkYVEzQlJjbXU4cDU5SjE4MUx3OTRoLXo2SEg1SzBpNnU3M0UyMUlaVDZPdFpZbHZ3YXNhRzRtTlBXakFRQ2FuXy13eS1jbGpyQUhHWUFva1BsSlNwMGxtOEVHcEctY0Z3SGpPU1F4MjZNd28wWEgxQ3ZvbnJhUWY2Zm1zbUNxbW1SU0FoTzV3cw?oc=5) (l'Institut français des relations internationales (IFRI))
 - [Les midterms de 2026, un nouvel âge du long mouvement pour les droits civiques aux États-Unis](https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVozTUFQQlVtTWpFSUNPc19OdE5RbnVOUmlTU1M3MHcxU2dia0JQV3VuTFVEWUZyZ25Ncmt5UVl0QTNsZXdFVVdKd3R4bTdtMWJ4ODlibk82ajE3VGVuQ1Znb1lIUGNtUldoX2JDNkJNRUxMRDFjaUx0am1NNV9OLWptS3RObXFMWDZtcUF5b2lvYjZPVWVNcFctWk5lY0RWdXpJOG9idlBEdnBzQzNZY3A0b1hYaWZCczFQZ2JqRENOM3RJMnV0NHdn?oc=5) (AOC media)
 - [Trump menace de réduire le soutien militaire à l'Ukraine et en Europe en cas de paralysie budgétaire aux Etats-Unis](https://news.google.com/rss/articles/CBMihAJBVV95cUxOX3BzdWVJR2FVajc2VU1aY01ocEtmbjZyUXdCWVd4V1h6OXZoMkItWEdLRWdTZFZkR294aUVoZ0dkUW9KRE52NFlRTzNOOUhUeVkyZFBubDVCQV9KVEtWNjVrUFFlckJDQlJBLXpKZW9SODVNbE5DMW8zQ1lKczhabVJHSlBxeDA3SlpFaTdGMVl5cDVmZXBWejI2OWJYQ1RYYjhDUWpWZ3Zta05yUU1HejZWV0hzX1lHSGNYSTdiN0dhUl9VR0d1MTFOZmtrM0lpUkhGV0pPWlFVeXFZajZjbzlJREZRQjl3N1dabVl0VEZuNTJ6eW5rc0ktX3VrZ0lWOUNpTQ?oc=5) (Les Echos)
-- [Midterms : la déroute des républicains se confirme dans le Mississippi](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3lSdHRPU3VFaldRYTlpMC1TckVCeWE0UDV1T0F0Y0pvWXlibV83YTIzVkFpS3M5ZWNqeUhaQU5RM0xhYVY2M0tzaDA1R0g4cmgyc2c4eERvOFJvaWo5NV9vSkJXejZ3b1YzaVRHajFJNGpZaDNsNURqZ3duWnN2d1hDSkxfNXUtRTBmNG1nUUVuVmp6eXBURm44U0tKNjdrU3FYdEdXUzBzWFdMZ1hITUtEN2ZIajU4XzUxc0FpNnFfSGdObjZDbUhJdXJnMDVT?oc=5) (L'Express)
 - [Et si les midterms signaient la fin des présidents américains élus sans majorité ?](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPREIweE1YemlQelpqUzZnVFFkakd0VU5HWXhhNEp2TWVYXzdLTzhSb05GdE4zUl96MFVwa0w4dTI3UmdxVjh3eEZtR0NhSDl6eGFlYUZ3eWMwN1FTaHFManRIdktJN2ozLVdUbElZYzlmNGF4QUhSeFRJRWtSUW1VSXg2ajl0cElVc0RBYTYzSlVTN2duZEhNVGt3UXdKQU4yUnNtQTJvNGFiSk5tdUJVRmJQMDFTVk5MV29xc3M2ZXJTRnpuanMtbFVIVmE2VFlwSEk4cEhLUHpoYnM?oc=5) (Courrier international)
+- [Candidate au Sénat en 2028, Alexandria Ocasio-Cortez renonce à la Maison Blanche](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOVhsX1Z6VE00OWpzVFlTMGVFNDNITWI3VnBocU1EYzZ5Sl9SYk9WRksyVmVJdkRZZGRWeFZESGdwY2p2eWhTa1pSZ3NTaU5zblItUnNkOXZfM2R2SlI4cXJGeEZvT0tKck1mb3ZrWXkzY3BoY05zUHNGdkVyMmphMUFJZDRIQmlobm5NbHJ0cjV0STVDOVZDNWRPajBOUHZoMkRDUEhwUnM1U0QyY3dOcEotNFpaRE5yeWNmQk13Q2RHSFBXcVFLYlRYanlZSGlrU2gwaWh5M3drdWRPVlBNX1UtZXVDN2FKRDJtMjFBTmQ1U01sSEVWRQ?oc=5) (Libération)
 
 
 ## Italy
