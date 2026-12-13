@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-13T22:35:30Z**.
+> Latest headlines refreshed: **2026-12-13T22:50:31Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -99,7 +99,7 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1BabGVpeVM3S1hIMEd6UDFZdDdpX3o2bGJwYXN4OXd4dV9WZnpRZ3l5RVA3ZG5ReW1rbHpDV0dPc3V0VllDVXF3S2hhaVNTMFlweTNlcTE1LUlkYk5hb05kMUdMWXpv?oc=5) (中国新闻网)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
 - [来稿 | 美国中期选举：左翼的一个机会窗口？](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91U1UxUW1lNHdhaS0xM0dNQWo0akRCU1NYaHlCOGRUbDFncDQ3Q0p2VTJmdmZuR2gzV3JtX01oaDNwNVk2V0JQalhSSm5zTnRYeWdEN0hsMjNQM1JPNXpGcHU0c1hscExp?oc=5) (乌有之乡网刊)
-- [共和党赢下路易斯安那州两众议院席位 中期选举尘埃落定](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tMnd3NWh2cTltTXZpbUxuQjYwbFZUbzhUWWxMY1piczM5M3Z2ZXE1cUhjeDZ4eXpTLW1mMDluejF3dFBFWXdRanh2amV0NjJ6ZkRlQlhuLVZLby1YSVB0VXNRRnNkN1VJQm84?oc=5) (联合早报)
+- [美国中期选举三种结局全解析：特朗普将面临什么？2027年财政大战难避免-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLQjRWekpnNzRjeVhTODNzVUdxWGxQZU11RDhldlFQUU16anRlOV9OVWllZV9ySW5FTlJfMkFXSE1IbFo1eElJcF84NHBiUjA?oc=5) (金十数据)
 
 
 ## Indonesia
@@ -164,10 +164,10 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
-- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [The Midterm Results Are Not a Clean Bill of Health for U.S. Democracy](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJlUzh5dlZyX2djVkFLOXhTVEdncFFPZTBpU1FCTHpkb3AxaW02NnFOYlZnUWFaYS05VGJhOHZKUkNDc2JiN2Z1anFIZWQtRFpxOWlMU1lNU2pyMWp6M2lkS0R5ZUtXVUZTYmU0SERGaS1PUnhBTzIwZE5EeFRGd3JjQWtETlhIRlE?oc=5) (Carnegie Endowment for International Peace)
 - [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## Brazil
