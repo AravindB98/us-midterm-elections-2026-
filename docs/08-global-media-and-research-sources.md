@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-14T01:05:31Z**.
+> Latest headlines refreshed: **2026-12-14T01:20:31Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -99,7 +99,7 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 - [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1BabGVpeVM3S1hIMEd6UDFZdDdpX3o2bGJwYXN4OXd4dV9WZnpRZ3l5RVA3ZG5ReW1rbHpDV0dPc3V0VllDVXF3S2hhaVNTMFlweTNlcTE1LUlkYk5hb05kMUdMWXpv?oc=5) (中国新闻网)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
 - [来稿 | 美国中期选举：左翼的一个机会窗口？](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91U1UxUW1lNHdhaS0xM0dNQWo0akRCU1NYaHlCOGRUbDFncDQ3Q0p2VTJmdmZuR2gzV3JtX01oaDNwNVk2V0JQalhSSm5zTnRYeWdEN0hsMjNQM1JPNXpGcHU0c1hscExp?oc=5) (乌有之乡网刊)
-- [共和党赢下路易斯安那州两众议院席位 中期选举尘埃落定](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tMnd3NWh2cTltTXZpbUxuQjYwbFZUbzhUWWxMY1piczM5M3Z2ZXE1cUhjeDZ4eXpTLW1mMDluejF3dFBFWXdRanh2amV0NjJ6ZkRlQlhuLVZLby1YSVB0VXNRRnNkN1VJQm84?oc=5) (联合早报)
+- [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMieEFVX3lxTFBtMmNHR09GY2VaOVNJVmhSdGdoal84a0VZS3dCRjZWbGp1bGZjbjNveEo0Q1Z2ZUpQWEVFQlpzYzRYR21abEdLVU1HcmtEaGNFQldLQUx1TXdDeFo4QlMwLW1FYW43VVd4dW1UWmtQTUpxbnZaalVaYw?oc=5) (新浪财经)
 
 
 ## Indonesia
@@ -299,8 +299,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 **Latest headlines (auto-updated):**
 - [米中間選挙 上下院結果別の4つのシナリオで「株価反応」を予想 野村證券ストラテジストが解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZT0djTUdjcHAzQU5hN2tEN3hwVGV0OHBpTlhDTzdyN1lLVklaeGpIbGFIWnh5dVpnd3dwcll5UFlVaVhxTHd6YTh2QWtBeVpLS0FiVjhJaVlvYU14ekM4?oc=5) (野村證券)
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
-- [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
 - [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
+- [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
 - [【米中間選挙まとめ】民主党は260議席獲得 下院の議席確定 民主党が上下両院の“多数派奪還” 18年ぶりアラスカ州で上院選、民主党候補が勝利確実 約2週間でようやく上院選のすべての勝敗が決まる](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQ016Q1lpbUlvaUFYQVlZTFdGTS0zZmRZSndaRWlmZW9wWFFSVFJOMFlUcURtSmhoUmZZWFl5Ynl0NWdBMUgxeVg5eFlEbms5Z0xBQkVYNDF3RlJCTlhlX0dBZl9FaEFmdmNJLUdaZjBUTU9ZVkUtMkx3?oc=5) (テレ朝NEWS)
 
 
@@ -364,8 +364,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [USA. Elezioni di metà mandato e salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGVHb1VEVm9aalU3akU4cHh3OEdvZllkeW9rMmtjQ2xQWlEwUWJXRUJNUnFqZ1pncmsyM0Q3LWw3VjB3VjFzSmFRODJpSUx6NjlpZmJPckFYMHBfU2FtWkFkUE0yWmJ2d0xGczVHUnVxbjQ0bGFsZUN2ZTZoVk9CTV9GLWtyLWF2MkNDVw?oc=5) (SaluteInternazionale)
 - [USA: elezioni di midterm 2026 - Politica e società | ARTE in italiano](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmVlZnhPTlVnYUNHNVFtZzVqS2VmajcxVHJIX1I0U3FNcFRwZ1ZYOE94SUZNOTdYbmFmbmoxWXo1WHMtQzlINl9WakQ2YmQ5Z3AzOGZnMXBCSE1rYm81OHptSVZiMnNLamwtOWZUUlBhSlUyUTJhQ1prRUhmZGV5b3ZB?oc=5) (ARTE.tv)
 - [Eric Trump definisce “manipolato” il calo del 25% del prezzo del petrolio dalle elezioni di metà mandato](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnprN2l5dGs0Z1E1bXJDa0ZMY2JOVjIzVjRGYTc0RFhhVjhiRzdKNFZPV1AxdU8yZk5CTnN3eFI0LWlKZzVGcEY2OVpBaWVsNEZXWUF5a09GdzJmQWJxdW9WazdwS1R1OHBkSXBLUUI2MnFlQ3RtX24za24yN3B4a1Y5bjZJVzZ1b2JXUUd1OA?oc=5) (Yahoo Finanza)
+- [Le elezioni USA le ha perse anche Tesla](https://news.google.com/rss/articles/CBMic0FVX3lxTE90V0FLX0U2TVNOU0MyblFKVzA3cEZsZER6bUQ5SlZxdjJrX20tTDZTMnZTejgxUFZoN3VEU3dIVDVfNnpvNFpfUENnb0pOeWpEME9MNGxOLXg2ZDZJNlM2TFpsTVc2LXU3WVFWTldQQVl4bmM?oc=5) (Motor1.com Italia)
 - [Dopo le elezioni Usa volano i titoli di birra e whisky. Perché gli investitori scommettono sui Democratici](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVm9ycEtETzBTWFBVWGpkTTVXd1ZubDRoelNjV1NLLTNwVElaNUI3d2NzUWR3Y2x5RXJUTTdJSXBoMExYU2dNODZVekpvMmJrX0ljYkZaRFpSRW4tT3l4R2V4MVItVTkwSjBBWjdDaW01ZFUzZ3dvNEpPVGVTYWxjYzdNdWkxVDZtS042bElrSlQxMEpHcndQQk5LQmtpSF9YQkRENG9VU1ZGcnVoM0draW5ZY2lYQ2FXT1BhTkxFYnd2Vzd1a19tcThEYVc2YUsyakoycGpB?oc=5) (Gambero Rosso)
-- [Usa, cosa si aspettano gli americani dai Democratici?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1JdjRicjhYQXFXbEYwdGRYaHNRY2xtNzhUUU5NdnNkaVZMbzlyRmF2LTdQWFY2akxfTXRSYWp2bkpYY2JQZHduazJCX3hwRERrY2RRcjEzb3cxcGdhSTJEcV9OQWUyT2NVOThtbQ?oc=5) (Sky TG24)
 
 
 ## Canada
@@ -399,7 +399,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 ranked choice voting elections break voter turnout records](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3N0dDBCdDJxa1h3TTA3Rnd0UlFtdktwdzhZRWp3dmJUOHNQTk1ha1RGdzRYUzNqVDg4c213ZDdCRXE5UkUxSDR0SXdrZ0xGcUw5alNGdUhldy1uajZkTGVCcHRMWkZnd2ltdlNCdnVWWjhJejA5SmNZRE03ZndjbTFoUlRaWi1zTjIxZkJ3?oc=5) (FairVote)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [College students showed up to vote in Virginia’s 2026 elections](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5) (VPM)
-- [Behind the Blue Wave: Where Midterm Voters Got Their News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUlaeEFZY0VBYUE1eVZheERpWVM4NXVObXVwUmpncTV5UWVSSjRQRGU3RzBuNlJGX0ZBaXpZRllvRy0zWjJnNms2S01ORl9jbDVFYmFZSTJoX0t0RGRwdjV6dWhLNXMxbzd6SmRtZmtlR0JsblVrVDE0VDd3cU1JQ0RHV2xWazF6Y3Y2QWtyT2s?oc=5) (Navigator Research)
+- [Young and minority voters helped Democrats win in the South. Will it lead to a 2028 presidential victory?](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3VQcFV2ZHhJdUpJZFdIMWRKQmJTdmhENTgyZzZQU3BUWmh2WG5Xb2FFbngzNEJGaGRTMi1rUENpNEFwS09RUjN0cEtoQkVwNEZWYjg3VFYwNl9RNDVocGpEZVlWU1FYTUVfcWE1c1hoOGVkZVlBQUZDOG9OMENKR3BmcnI?oc=5) (Brookings)
 
 ### Polls and forecasts
 
