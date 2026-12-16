@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-16T09:55:09Z**.
+> Latest headlines refreshed: **2026-12-16T10:10:10Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -164,8 +164,8 @@ _Note: Interest centers on US visa policy, travel restrictions and Nigerian-Amer
 
 **Latest headlines (auto-updated):**
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [US mid-term outcomes could result in volatile policy for Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMi1IeUV0eW9PN0dIdlVFdjZuWHdLSnN1dUtxRlNRRW1WSENyaTJxNFlTSk5JVmNfWE8xWEtyRno0WkYtWTVDNjI4bHFDR05QdGRXZkJiaWpHZUZSV0dCbVhCUUtoMW5GaHZhbzd6V2s5WUFNQ1JUY01MOVdXWHZ1NnVqYlNYa25HWm1Obk1YaC0zUGpQaFlVUF9oZ0xkb2hMSEo1OGhWMk1fYkU3?oc=5) (ISS Africa)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
+- [US mid-term outcomes could result in volatile policy for Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMi1IeUV0eW9PN0dIdlVFdjZuWHdLSnN1dUtxRlNRRW1WSENyaTJxNFlTSk5JVmNfWE8xWEtyRno0WkYtWTVDNjI4bHFDR05QdGRXZkJiaWpHZUZSV0dCbVhCUUtoMW5GaHZhbzd6V2s5WUFNQ1JUY01MOVdXWHZ1NnVqYlNYa25HWm1Obk1YaC0zUGpQaFlVUF9oZ0xkb2hMSEo1OGhWMk1fYkU3?oc=5) (ISS Africa)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The world in 2027](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmtycnI1aUF5N2xVLXZPMF9JNGdDVWVIanE5azM5NjloM1p0RVc2akZJOVUxczVjWU05ZzR3OEJtX0JxU210VGZJamFObVQxZldWZ2x6c2xRYWNadjNkdW1NSG1NOXVkbkswUjloSElSc0NQTWxxLUF3SEo0VE8wbFJn?oc=5) (Chatham House)
 
@@ -189,7 +189,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGFEMkpuaUtJcW93aXR4MGVjRk01WVBuUGcwLWhpRVhISVA3Smx0QTRjWC1OQU05VE9oUVNSTWhoSTI1eVNPblgteDdGUnNFRTBteHJ2ZXM3YmhZQTVZY0hOTWtSTS1lTkNrNTJEaVFqdmdUWjBETVFnUzVaZWczUWxPQXNWWE9ZOXZDMkFxYXBxcjB1dWt1MEJrQ01GQUQzUTlmZDQ3Mjg3SV9JU2JEaFEyTTRURnNoS3MtZkkzUHh5eTg?oc=5) (Jovem Pan)
 - [EUA: Republicanos ganham últimas cadeiras das eleições de meio de mandato](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTQ2QktXaWwwQ24xb1B6M3ExcU9jR2Zja01aR1ZsSFpLZ3ZVVExTLS1xb1Y3WUdjWHdiMTJ5TnRRTW91ZE5qMmVxbWZGX2tMWDVjZUdhWktzdjRXWmRkQm9TQktxZ29aVVJoYWJHSVBlVmd0RU9YSFE2YUl1c0gwUjMxNzN3TE1lSHQ1MlZudHAxV2hsb0xHSmVyLTVhaHZCWWJXem9QOGY?oc=5) (Metrópoles)
 - [Trump reúne líderes mundiais no sul da Flórida para cúpula do G20](https://news.google.com/rss/articles/CBMixwFBVV95cUxQS19mT1R2Z2Z6aG5aRTJOaXdZcWZlckZTeXpWMHFuTWR1dGppS2tLZ3hfS2xmZDFPQjJfeExTbW9uRTRzRWkzZU85OVQ4dmpzdllxejRuOUp5T2t2UmhteXhZX0FXTkRFNDhrXzdpWWlYOTNBaVlXVGQzcU9lTEI0ZVRqbHdBSmZmakd0TjJoTXlheGl1OTNpbnYtUENUWkk4bTBrZklfZTJwSDRyVldOWTVOQVFqZk5BZDVzc3pjUXBWbDhRZGhn?oc=5) (Agência Brasil)
-- [Republicanos vencem últimas disputas das eleições de meio de mandato nos Estados Unidos](https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHp0WDFnM3FmR2VRTXlBV0VXSk1tLUNlU2p4QklzRGJ6b0w4dkpmU1R1UEhMNi01ZXhUaHY4THZiZHpDUHVzeU1OTFU5QW5pZjY5Ny1objZmRWtOMlhtVWowUUJlakdFS3Y2UnlCQ3JqOVM3aHR6SHM1VFZsdUtPQlYxMTZyenF4NUtja2hvZldNaUdHelg4bmlSSWVPdjZPQjhMY0FfUENNNVVwYTJSNG83SjV4QUJtZEt4V1NvSWNQcEVL?oc=5) (Portal VV8)
+- [Um Trump enfraquecido vai ao G20 na Flórida em busca de uma vitória](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFJrN1hZOWtmYjF0dmYxWE9mOEVFUG1TVVpCaF85STlROXBRNUcwU2tIczhpSnFLcHA1eHdDME9nZ1FxVk1hMTdEbU1vZ2ZOMlhPWTladU9TTlE5eVZNTktzcG93R1h0a19NWnU1SEtxanhmZEdMUmhENkJ0TGN1LU1pMzRWMHRsOGZyc1AtekdJdnRCWVZCek05NGtmQWVqcFF3eEJ30gGrAUFVX3lxTFBjTFNQaUI4aEFBbkw2N0ZTT0ljTjdCdk9fMmw2dGtWTWdTRTlrcHQta0tYVUNSbEFtRXVoUGxabzg4TTFqdWZIb2tsOWxnX25WWVgzOGRtMXNuVXlEc1ExVjlKLWhxaVNfRml1cWhMSmJkNGd0REp3LWJoNUVScEwzaVczUXkxQk5kU3l3elREUE5hUUpKZXZHV2dHZzNPRFNRUGFoMGo1SnlCTQ?oc=5) (InfoMoney)
 
 
 ## Bangladesh
@@ -298,10 +298,10 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 
 **Latest headlines (auto-updated):**
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
-- [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
-- [米中間選挙の全議席が確定…下院は野党・民主党「２６０」、共和党「１７５」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wR3E4UVMtbDdxbUhmUzJEdE03Yl9zNG1pQVhqOWx5MjAtUVZNaWhtUkppWFJSa1BuNnAtWkNhQ0JBc0hzZkdrQ0w5Yy1UMnZWNFV4aUxNLWV0dU5tN1NYV2pn?oc=5) (読売新聞)
+- [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [【米中間選挙まとめ】民主党は260議席獲得 下院の議席確定 民主党が上下両院の“多数派奪還” 18年ぶりアラスカ州で上院選、民主党候補が勝利確実 約2週間でようやく上院選のすべての勝敗が決まる](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQ016Q1lpbUlvaUFYQVlZTFdGTS0zZmRZSndaRWlmZW9wWFFSVFJOMFlUcURtSmhoUmZZWFl5Ynl0NWdBMUgxeVg5eFlEbms5Z0xBQkVYNDF3RlJCTlhlX0dBZl9FaEFmdmNJLUdaZjBUTU9ZVkUtMkx3?oc=5) (テレ朝NEWS)
+- [米中間選挙の全議席が確定…下院は野党・民主党「２６０」、共和党「１７５」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wR3E4UVMtbDdxbUhmUzJEdE03Yl9zNG1pQVhqOWx5MjAtUVZNaWhtUkppWFJSa1BuNnAtWkNhQ0JBc0hzZkdrQ0w5Yy1UMnZWNFV4aUxNLWV0dU5tN1NYV2pn?oc=5) (読売新聞)
 
 
 ## United Kingdom
@@ -345,7 +345,7 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Ces deux dernières victoires républicaines clôturent des midterms ravageuses pour Trump](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczRDNHhNN3JSNG9IQnlnSm1WSzh3bF82My1CYVg1YXRPRVp5OEpRZW95ZHVBR2lNbTlQTWdFTC1JcTg0MDEwc1J4SU9GUTBNM0xQaHJYNF9MMHJuNjNFX1laeUo0eXNaWFZhMlBzMWx1LWkwTGstbWZZRldnX1c5TXFSNndQVkhXTDVWU211a0tmMUZQNnI1LXRWNlVSc3ItcEdqV1BTQlo1TEJ2ZmhQLVhRd2NOVDJLb2VKN0RKRkFFR0xDci14M3dZd3A4ZkZWcEZvdmJxeDFkTTdyVDExZlJEN3Z4aFFTZlJ5SWwzdEN5Q2c?oc=5) (Le HuffPost)
 - [Les élections de mi-mandat aux États-Unis vues par un spécialiste, mardi 15 décembre à Auxerre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FLMERCQ3J0dWZQVWg4S3lZNjBVWlVQeVRva2w2Q09rR25DM2FwbDNGMkVHYnVybHd0Y19tQTkyZTJFMFYtUV9JYWVVNkk5MHR6YkUxZTN3ZjJjS0wtbE5NN1pMR2IyN2tNYXZlZTc4WkJMcFNXX1pVTXhmQ3JOeEo5OEFKaDZ1ejl5RXlYaUlfY3dTOHZpc0NIM1BQOE1obU9NV3NFMFdCNG9jUlBMTExad2tybkFSUlFQZUgxUlBiUkdZSFhmZmRVMW1LSWx5NkhFeWxyOUh6NG5pSFpEclB0ZWY?oc=5) (L'Yonne Républicaine)
 - [Mi-mandat américain : vers une politique africaine plus volatile ?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFk2UDVndVhka3Q1TGV4THlSNmFodXY0ajNMbkVEeVUzbkRaeERIX2V2MEFJY3RlaGdnZVowQUJiNjMzQzdHYng5SXhSZUphd09obFpoM3lQZHhwaUFUaGp0Sk5vRzE5X3Utdng4SXF6YVlReWhZaDBpNWZXaW5kQzQ2ZGtyZ2xkZ1R4dkd4NGQ3NzZydTNLZm94enQ2LUFPUU96TGJOUm04d3M?oc=5) (ISS Africa)
-- [Élections de mi-mandat aux États-Unis : victoire républicaine aux deux derniers scrutins](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVxNXVUS0cyX1VBRG1GMEpybnFBOGhKNmt2VXl3cmRoQlZJa1hOam9lejFCOEc5REhnYzcyUkdieEZ2S1lYZ3I1MGJ5bkVtZ0VEcEJfek84dzU0Rm9xWUNzWVZHV2pqNnppMTMzZEkwUGdfWm5KWXFQUWtlU0g0NlpEcWtXY1NUbU9PNHlzSmxLUFpTVGVBUVFtWE5xQlp5R2JUOUZaNHJBR3BrVTI4ekJmc05Fd0FxYUx4TU1FSlo?oc=5) (RTBF)
+- [Les élections de mi-mandat aux États-Unis : comment poursuivre sur cette lancée ?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWk9OQkk1emhsZWlaSlhaaXNfLUtuZzFjUnNTQ1hQTzBvREs1R29EOWxhcVNoekx3WDhuY2ZUdGE0U0djWVB2eGVqWm1INW9NZzRqbXdJZ2YwcElRalZfSGRqSlY1WE1RUjBkeG9TQ3JtQ3RNMUo2T3VyQlFrdWliWkFFLVhLdjVtVU9HOFFYVkxvYkRZS0FCazB5TWJXd3ZEbTlLUmpfSGRYQQ?oc=5) (Presse-toi à gauche)
 
 
 ## Italy
@@ -363,9 +363,9 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [USA. Elezioni di metà mandato e salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGVHb1VEVm9aalU3akU4cHh3OEdvZllkeW9rMmtjQ2xQWlEwUWJXRUJNUnFqZ1pncmsyM0Q3LWw3VjB3VjFzSmFRODJpSUx6NjlpZmJPckFYMHBfU2FtWkFkUE0yWmJ2d0xGczVHUnVxbjQ0bGFsZUN2ZTZoVk9CTV9GLWtyLWF2MkNDVw?oc=5) (Salute Internazionale)
 - [Negli Stati Uniti è finito lo scrutinio delle elezioni di metà mandato: alla Camera i Democratici avranno 260 seggi su 435](https://news.google.com/rss/articles/CBMifkFVX3lxTE95OGhRVjdTNWRjcmFtWFFjUmdObnZ6Y2xuMkNubTdGb2c4Z01WUVFnWVRpdFVBX19XVmc1ZWl2N2tFWkhzVkdKUGtKUDBMQ1lFRWJCSXg0SHdEdWxQeEwwU0xYRjd5b1JQOHZMZDFLXzFYdkE3cmh4UWpBQ3RWZw?oc=5) (Il Post)
-- [Se la sinistra vuole vincere abbandoni la logica del Sì/No](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUxVUHluTGFGQ0NMMjRjRTJndFB0UGFyRmJxbmd2MEdZVEVncm5zUFk2OGRIUFVSZlB1YTMxbkk5cWZmSHA1TU1zenNid3Fjc0RxeUF6VTc4LXlNZDkwMnBVOHpZbDhFZ2VzUEhLcUVRc1lMd2o3LWtDMWE2RDgxVld6Vy12ZkNPUnpoNzB6N2RXcEhnYXVqQ3VtZkE1TmRGeFM3Q1piNVhXZ0Ixb25EZ0luUGlmRU9TZXNUUlNCemN4MUtFZ3BDN19qMHFkRG9selRmVFJoa1hRRW1QVFJXUg?oc=5) (Domani)
-- [Chi ha guadagnato sulle Midterm dai mercati predittivi?](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHVVNldUcWdkeVE4YXBRNG9VUWd4YmR4NnpTZXo2VlllR0ZnMXlnU0NCTUZWMEk1aHQ5NXZDQ0NtTTd3TFFjeWg4c1V6UW91MjkxUHFQbEtDeTN0RWp1b1NhQWszUFlPcE5OQkNLNkRrY0JrRmFpM25Dd3AtZHVXSGpzRUgxOUU?oc=5) (Sky TG24)
 - [Le chance socialiste negli Stati uniti](https://news.google.com/rss/articles/CBMickFVX3lxTE13MHVOM2Q2ZHhYUkVGZ1k4bGZrTHJjNjdLN3BBTzliaE9QQ0lnNUVHcC1NZFRBU0twTTV1S1ZZVTdRRWpNT0NRb1Y5Ykd2VDc5MHBiZHJSTEE1a2dEaFo5QnRYTlhWX05mQlBCNk1sSUpJdw?oc=5) (Jacobin Italia)
+- [Chi ha guadagnato sulle Midterm dai mercati predittivi?](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHVVNldUcWdkeVE4YXBRNG9VUWd4YmR4NnpTZXo2VlllR0ZnMXlnU0NCTUZWMEk1aHQ5NXZDQ0NtTTd3TFFjeWg4c1V6UW91MjkxUHFQbEtDeTN0RWp1b1NhQWszUFlPcE5OQkNLNkRrY0JrRmFpM25Dd3AtZHVXSGpzRUgxOUU?oc=5) (Sky TG24)
+- [Se la sinistra vuole vincere abbandoni la logica del Sì/No](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUxVUHluTGFGQ0NMMjRjRTJndFB0UGFyRmJxbmd2MEdZVEVncm5zUFk2OGRIUFVSZlB1YTMxbkk5cWZmSHA1TU1zenNid3Fjc0RxeUF6VTc4LXlNZDkwMnBVOHpZbDhFZ2VzUEhLcUVRc1lMd2o3LWtDMWE2RDgxVld6Vy12ZkNPUnpoNzB6N2RXcEhnYXVqQ3VtZkE1TmRGeFM3Q1piNVhXZ0Ixb25EZ0luUGlmRU9TZXNUUlNCemN4MUtFZ3BDN19qMHFkRG9selRmVFJoa1hRRW1QVFJXUg?oc=5) (Domani)
 
 
 ## Canada
@@ -394,12 +394,12 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 ### Research, studies and surveys
 
+- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [Striking Findings From 2026](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTJfV2E3em01bDJ5aXNtZnladktXTGp0a25ZU3l6eTFpc0Rfb0NoZ05DRHBBNms1aEJYLS1Jc1kzYWFTckhyd1g3QjNrdUVXS1RWWkg3Y1dOVERDa1VxSE5NQWNsQi1jbXF2d2lDZG1EUzFUaTczNS1FeVVMbV9Za1daZk1Edw?oc=5) (Pew Research Center)
 - [The 2026 US midterms: a political rejection of Trump, but not a permanent realignment](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHgtYkRzT09MRmw5RGItQUp2MGY0MVBWYXAtUGE2VXBGTlBWY2drd1AybE9ISlNDelpoYXQtd2ZXT0pTQkRkYVVxcWRPREJDYUF4ZDdQT0ZOQ1BBTzRRMkh4dmJVVENweUtiUV9Xd1M3SEMzcXFzVEhCY1FyNFdRWFpIcTdvbGhfUVpXbTl2WmxWT2VIZFJzbUVIMDlyMExFQldGeGlYOXlaZkRXTUJoMTBKU1VEdHFjMlk3eUFZYmJ5V3hEcENHUlJkeXg?oc=5) (Real Instituto Elcano)
-- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [2026 ranked choice voting elections break voter turnout records](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3N0dDBCdDJxa1h3TTA3Rnd0UlFtdktwdzhZRWp3dmJUOHNQTk1ha1RGdzRYUzNqVDg4c213ZDdCRXE5UkUxSDR0SXdrZ0xGcUw5alNGdUhldy1uajZkTGVCcHRMWkZnd2ltdlNCdnVWWjhJejA5SmNZRE03ZndjbTFoUlRaWi1zTjIxZkJ3?oc=5) (FairVote)
 - [College students showed up to vote in Virginia’s 2026 elections](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5) (VPM)
-- [Democracy Under Pressure: Lessons from the States in 2026](https://news.google.com/rss/articles/CBMic0FVX3lxTE9COEFYZkQwWktKTXhVMWZxdDFKb2VuY1hjN1hlRkRNNlZLT0E2aG0xR25zV2JfQjRBRE9KUjFOWkJGX1VFMjhTUUZFa0FQMGxyZzNVTi1HVjBfWG5wcDVkYVJCVlNlVkZYU0ZlTm1wV056VEE?oc=5) (States United Democracy Center)
+- [Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5) (The New York Times)
 
 ### Polls and forecasts
 
@@ -407,8 +407,8 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
-- [Election Dispatches: James Talarico Returns to Campaign Trail in Texas After Absence Raised Questions](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPc2NOTmVTTjdyM092d2VoNnRrWlNnQjlMQUVlYXJqUE9FWWg0TmNhaFZPZ3o4NVZMSmI0Mk0wRnVHYWc4VVNqcGlPcWhaU2w0TFJGNmdZeXhfamNnN3RvLTllNXYwekUzc1ROVGVR?oc=5) (The New York Times)
 - [Kansas Governor Election Live Results 2026](https://news.google.com/rss/articles/CBMidkFVX3lxTE1nWHBNNWZibldPNElQNFdGbHpZVmdlaFY0em9Va3BrSlZ6djdaV0ZYQWdXLVIyQm1rb2xpeVdueDdvRmRZdjc3SEJ4WFk0V1ZqWW1zUG12eEpoVmxnbXd1SlpITzBEMHVlZVNyTlE0ekYwVmRQS2c?oc=5) (AP News)
+- [Election Dispatches: James Talarico Returns to Campaign Trail in Texas After Absence Raised Questions](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPc2NOTmVTTjdyM092d2VoNnRrWlNnQjlMQUVlYXJqUE9FWWg0TmNhaFZPZ3o4NVZMSmI0Mk0wRnVHYWc4VVNqcGlPcWhaU2w0TFJGNmdZeXhfamNnN3RvLTllNXYwekUzc1ROVGVR?oc=5) (The New York Times)
 
 ### International students and visa workers
 
@@ -426,7 +426,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 Virginia Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5) (AP News)
 - [🚨 League of United Latin American Citizens v. U.S. Department of Justice](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2J3cFpheV9hTDVseVB5Q05ualdxblpWQXJmV0piSUQtOUlIZVhjcDgyTmpnSjFBVmdUeS1BTzB4eWoyQ1ZNZnVMb21hMm5OZnJUc25KUTF2cmlBRk9mZm9DU01TS0s3Nk04amcxNlBtb29fdDE3a3ZuZ09wT0tRUUgtQXNXS3NYdEkxdEJpbHBzOFpSb2wyemJYZlBWbzNkZXc?oc=5) (Democracy Docket)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
-- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
+- [How Michigan Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWg1eWNnYnFMRE5RaklmcEZZTXd5a1VBQnpGVkIwQXZHY2kzYmQtZS1jTC1aaGhoZGczYnh0RnRiLVh0UVM0N0dVM1poZzN6OHBkeFFGaExYMFVhODRYd1hHVDJhOWRubV9RSWhwRjJ3WHJ0TUpHV2NKNnRJY29xWF9kTQ?oc=5) (The New York Times)
 
 ---
 
