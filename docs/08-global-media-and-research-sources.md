@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-16T08:40:10Z**.
+> Latest headlines refreshed: **2026-12-16T08:55:09Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -97,8 +97,8 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 **Latest headlines (auto-updated):**
 - [2026美国中期选举](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc3N2QVYyT29uVHh3OUJoQUF1dUgtUjhEOUZRaVJ4bHZLWmwyeWV5VFFqZktxb3p3cVFvNXVQLXBvSWlRQzlTS2Fua2wtc3U1V0hTSzZwLXJHRXNKUUE?oc=5) (美国之音)
 - [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1BabGVpeVM3S1hIMEd6UDFZdDdpX3o2bGJwYXN4OXd4dV9WZnpRZ3l5RVA3ZG5ReW1rbHpDV0dPc3V0VllDVXF3S2hhaVNTMFlweTNlcTE1LUlkYk5hb05kMUdMWXpv?oc=5) (中国新闻网)
-- [美国中期选举最终收官：民主党85席优势掌众议院，共和党赢下路易斯安那州最后两席](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ySGY3SVJyS0RjT1htb1BpdGVXSTRURG5wcEJKUnMwdDRmYlJpZUthV2hWTG9fdWlVcGVBRXIzM3NpdzZGSV94TXVVMVg4VXY2ZXRFTFZUTWlLb3VMQVkxeA?oc=5) (ThePaper.cn)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
+- [美国中期选举最终收官：民主党85席优势掌众议院，共和党赢下路易斯安那州最后两席](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ySGY3SVJyS0RjT1htb1BpdGVXSTRURG5wcEJKUnMwdDRmYlJpZUthV2hWTG9fdWlVcGVBRXIzM3NpdzZGSV94TXVVMVg4VXY2ZXRFTFZUTWlLb3VMQVkxeA?oc=5) (ThePaper.cn)
 - [美国中期选举或重塑黄金避险逻辑：政治僵局能否成为金价反弹的催化剂？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOUpwX1dSX0dkZTJLZll5VnpJcFh5cnRQM0RfZ1Q1NFJiVXpZcWItLTdHM21RNVZBdzRaWS1WN1VMOWhaY3NjVERlQ1J4T00?oc=5) (金十数据)
 
 
@@ -120,8 +120,8 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 - [Seberapa Untung Rusia dari Lonjakan Ekspor Solar ke Negara Ketiga?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlBhYjJXNzZYNEI0cFRzMUNPQWZTbHFEVHN0SzRKYlFPbURacDVvVWM0aC1oX2xWVENWTHJ6eTdwMTB1X25sNWVQU2VZYnNTXy1vbkUwZzhKRk1HM3hBUDhhaVNZV1lxLVBHcHR4VnNLc01GOV83eVE2RFVTSmEwODVvQUllM3pvNmlXZDFNelhhNTlIN2cw0gGXAUFVX3lxTE9oMXItTUtjZXV0blBGSkZaV09JTGl2Ql8tNUtYR1l2V0M1alMtVjI4ODJua1RYUDRGMHBLcG9WbXZOMnFaT3F5eHFPOWp2cmo1MHM2Z1hiVEVuOGNGbWkySUFwSWd3MkxBdm5OWlVYd2lobGxGQTRKRDVTcE1GRWxJSzBSdGJtQU10aHlYbmlmVEZ3WVR2bWM?oc=5) (DW.com)
 - [DPR AS Setujui Resolusi Akhiri Perang Iran, Perintahkan Trump Tarik Pasukan](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDBFVURuTUNBYUY1Q01hSXBtZUZFbTF5LVpCdERac2NVeE5zZE1NdGRpZDRWQ0RoZ0gwZk1IMDAwQkJOVXY4WlJyb0g2S1RrcjBUSm5lQ0xOYlk3ZE9LYVVJOFBmbkI2NG9zblFhQ1BDdkVjUG1HVmJnVVlHME91WnFiMUdJNHJPbUI0ajZpbEZoa1pLdjRlVHU2dF9SMy1TY09mNkNEMjJYai1OUnF5RGRQNDRBMi1vYWI4WHFn0gHDAUFVX3lxTE1FTVF5VnRKcTZ6S0tfS2p2aU8wYjBvMUV3Ykl5ejdyMnF3SkR1Qkt4VUt2Y29ENjhnbVFXb1V0WmxDMU51RFJXMWU2cVJOY2JPeFZ1X3d1eV9aT1dydG1zeEZ2c0tiRXc0UmZzUG9mTThtbjhZXzI0VFl0Wm52VDBLejB3MGxndTNsRjR4enZFTlU4VWpQWXQ5NGdqRld5T3VjZXo3T0dqRGJuOXdNSkxZMFlnTEdTSW9EcjZkWDVvUWljTQ?oc=5) (detikNews)
 - [Babak Belur di Pemilu, Trump Malah Pamer Resor di KTT G20 Miami, Prabowo Gaspol Bela Gaza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Uem9LNzJaSFdqUkVDdDRyR2Z0MThPYmlySkdITW9tNWdwbWdNR29SMlV2MUl1SXFEMGhTQ0RkYUxia0pGVnZlblpIV3RzYVAxTjJvMEU2Sy0tblZMVXN4UVJ2X3VJYnBDZlNFYUJ6TF9uTlBaQlJJRk1R?oc=5) (diksimerdeka.com)
-- [DPR AS Minta Trump Tarik Pasukan dari Perang Iran, Empat Republikan Membelot](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGpRbm8xcWRBYWt2WXhtbFZURWZzUm50azZmc3FFUlZDajY4Rm93cW91aHF4NWw5NFI4amlPMVljMnJ3amFaTDRzQVlObUVjaGRGcnY3ZWtqY1A2ZDVLRDdJVjZIUFJMTjVCRy1UM3dOQlNQaE54emV4aWhaWl95MWNTaUhwYmVUbWp0MzY0ajlETUZ6UENac09WWWpQZFJ5dElIZ0I2WjNzekJzUHhXa1EtZV9SdVpKQi1DWHRB?oc=5) (republika.co.id)
-- [Midterm Election AS, Pemilu 2029, dan Sikap Pemilih Muda Indonesia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWhSTjh4Q2dwTWlXa3dXVTZMMmxUV1Q3aFA0YXR2R29LQ0FLUThZMUtZd0JQQ1JmNDJPUFNuYWwxdHREMElXc0FlcWtsUWtWd2VjeFVFYndCR2xpQWFhTjkzYk00ZktDRG5SVHdHUV9JYmgwb2pXWHhyWWJnUTNsdkVaT2FMTVVRRHppX1I5NXpyaHhVZUZfLTZ1Y2M2VjI1NG9yUmhRNWN4NjFONFlnQ25RdmE2TkQ3dHfSAb8BQVVfeXFMTUpEcy1qdzVLYi1fQ1pnclYzNklVZ0VHN2c0QVVlN1BCaXZqNTZnWktFWlF3cW96c3RMOWJzUndFS2l6eUtfYXlTcXZ6N0o2S2gtZy1WWkJZUEpRamFacS05VmVoUTlEQXdQOFNURDJtRTFROEJpSUR6eTRQOTdVaHlSNUl0Yy10R0cwcnZFS2hmdjlyNlZ0czh5ZEhFaTczWkxYN184YXNlMmluSW95Y2N2SEV0RDdaSkdTb2JmMXM?oc=5) (Radar Surabaya)
+- [DPR AS Desak Trump Tarik Pasukan dari Perang Iran](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85c19BUWZNS1B2bXpwem5UQkppSzZ4bzk5OTFIazIzTTFSZHp3V1FlNlJheUU3dFQ5T1p6RjBZTzFhbHp2Tmxwd0VReHBIVFUwMU01NGp0Ri1VYk1YZWhlTQ?oc=5) (Limapagi)
+- [Terus Dinaungi Momentum AI, TSMC Catatkan Pendapatan Rp313 T](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSm1lRjdkMnBNWGlOcHhNVEVOdjNPaTNSakQxanNnNU5wWnRYNnRsTENLdEpoWWNQYzhEc0lKSEVVbE9iUmFLdVhZbzNZOG9YWU5TNWJJMTE1MG9sUmZtNWRvYjRZaHRqUnhzSkc1Y1o0b3pPelppQWdqSW5hMEd0UDJYV0pnRzBpaW1JLUUyRnFETkhiVW9RQXY3VmtDZ2lybjhoMHBBdGljaFE0MEI0UQ?oc=5) (Bloomberg Technoz)
 
 
 ## Pakistan
@@ -189,7 +189,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGFEMkpuaUtJcW93aXR4MGVjRk01WVBuUGcwLWhpRVhISVA3Smx0QTRjWC1OQU05VE9oUVNSTWhoSTI1eVNPblgteDdGUnNFRTBteHJ2ZXM3YmhZQTVZY0hOTWtSTS1lTkNrNTJEaVFqdmdUWjBETVFnUzVaZWczUWxPQXNWWE9ZOXZDMkFxYXBxcjB1dWt1MEJrQ01GQUQzUTlmZDQ3Mjg3SV9JU2JEaFEyTTRURnNoS3MtZkkzUHh5eTg?oc=5) (Jovem Pan)
 - [EUA: Republicanos ganham últimas cadeiras das eleições de meio de mandato](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTQ2QktXaWwwQ24xb1B6M3ExcU9jR2Zja01aR1ZsSFpLZ3ZVVExTLS1xb1Y3WUdjWHdiMTJ5TnRRTW91ZE5qMmVxbWZGX2tMWDVjZUdhWktzdjRXWmRkQm9TQktxZ29aVVJoYWJHSVBlVmd0RU9YSFE2YUl1c0gwUjMxNzN3TE1lSHQ1MlZudHAxV2hsb0xHSmVyLTVhaHZCWWJXem9QOGY?oc=5) (Metrópoles)
 - [Trump reúne líderes mundiais no sul da Flórida para cúpula do G20](https://news.google.com/rss/articles/CBMixwFBVV95cUxQS19mT1R2Z2Z6aG5aRTJOaXdZcWZlckZTeXpWMHFuTWR1dGppS2tLZ3hfS2xmZDFPQjJfeExTbW9uRTRzRWkzZU85OVQ4dmpzdllxejRuOUp5T2t2UmhteXhZX0FXTkRFNDhrXzdpWWlYOTNBaVlXVGQzcU9lTEI0ZVRqbHdBSmZmakd0TjJoTXlheGl1OTNpbnYtUENUWkk4bTBrZklfZTJwSDRyVldOWTVOQVFqZk5BZDVzc3pjUXBWbDhRZGhn?oc=5) (Agência Brasil)
-- [Um Trump enfraquecido vai ao G20 na Flórida em busca de uma vitória](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFJrN1hZOWtmYjF0dmYxWE9mOEVFUG1TVVpCaF85STlROXBRNUcwU2tIczhpSnFLcHA1eHdDME9nZ1FxVk1hMTdEbU1vZ2ZOMlhPWTladU9TTlE5eVZNTktzcG93R1h0a19NWnU1SEtxanhmZEdMUmhENkJ0TGN1LU1pMzRWMHRsOGZyc1AtekdJdnRCWVZCek05NGtmQWVqcFF3eEJ30gGrAUFVX3lxTFBjTFNQaUI4aEFBbkw2N0ZTT0ljTjdCdk9fMmw2dGtWTWdTRTlrcHQta0tYVUNSbEFtRXVoUGxabzg4TTFqdWZIb2tsOWxnX25WWVgzOGRtMXNuVXlEc1ExVjlKLWhxaVNfRml1cWhMSmJkNGd0REp3LWJoNUVScEwzaVczUXkxQk5kU3l3elREUE5hUUpKZXZHV2dHZzNPRFNRUGFoMGo1SnlCTQ?oc=5) (InfoMoney)
+- [Republicanos vencem últimas disputas das eleições de meio de mandato nos Estados Unidos](https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHp0WDFnM3FmR2VRTXlBV0VXSk1tLUNlU2p4QklzRGJ6b0w4dkpmU1R1UEhMNi01ZXhUaHY4THZiZHpDUHVzeU1OTFU5QW5pZjY5Ny1objZmRWtOMlhtVWowUUJlakdFS3Y2UnlCQ3JqOVM3aHR6SHM1VFZsdUtPQlYxMTZyenF4NUtja2hvZldNaUdHelg4bmlSSWVPdjZPQjhMY0FfUENNNVVwYTJSNG83SjV4QUJtZEt4V1NvSWNQcEVL?oc=5) (Portal VV8)
 
 
 ## Bangladesh
@@ -277,7 +277,7 @@ _Note: ARD, ZDF and DW are public broadcasters._
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Marktrücksetzer zeigt, wie wichtig resiliente Portfolios sind](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUMxanNjb25fVTN4SV9MWE9GR2l5T3lXQVdFTWVKeDVwS2V5R3FlOWF4elRWdE11dndoOWpPMnNIOHpfMnFheGFRZlBKQTRuNkdtTEc1eF9tVFJob05aV3MtaHdtQ1NRRWNDZmtYUk05NzZkRWdlbzU4ZVlTZEk3YkhaT215REFuRFA0R24teGtDNW1XX05GRk53eDhnUjFwSXh5T1FDbTZMeFI0Q2Q1d1pBZEtPZHN5NUVXVFZVSTZOTGFrVzE5bkZHWW84U00?oc=5) (Deutsche Bank Wealth Management)
 - [US-Staatsanleihen: Wie sicher sind sie wirklich?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2Y0dTFpamc0cF9KbHI4b0N3bnE1WjFHZExwdlZ2WUNYYjhWYU5ZVVF3OS1yNmlUbFNxWVJvV1dsaGNYSDZSQ2FJWnNrR1JMR3dXRTliN3IxbzdOVHJNa1d5eXNneUFTd19ZVktJXy1TUEpLZllBQkhCbTIwcFhLX2tSaXBTclpKVFVLeFNORWtleTRxVGNkZDc5WUs0T1U?oc=5) (FAZ)
-- [Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOZERUVFVEU3FpSmFyZnlpeGNqdWxKVm0zOG00eEV2UXYycGdoNW13X1dkbi0wb0hYNFVXMlNBMUZZQlBMVXBjdDZGbGJqQ2dlb21GaTl5X2pnNllU?oc=5) (taz.de)
+- [Trump-Niederlage bahnt sich an: Demokraten erobern Mehrheit im US-Repräsentantenhaus](https://news.google.com/rss/articles/CBMingFBVV95cUxNTjJRR253UUdjSmFHUTlBcjljMV9tTzNwUUNUeFMwWkM4V2NpUlhMTHdnLXQ2QTlITG9KWXpvMWIwdzVXNHE5RDExbzZHRGV5V2lfNnY1ZW9xUEljY0JjYlNHWkJaTWE3Y0d6amRXNVloUTlPaU5PcE1SVEl6ZlFCaHlJcU9PdTNXWkdCclZRR2c1eUs4ZjFmWWEzR213UQ?oc=5) (n-tv.de)
 
 
 ## Japan
@@ -298,8 +298,8 @@ _Note: Nikkei Asia frames midterms around tariffs, China policy and markets._
 
 **Latest headlines (auto-updated):**
 - [米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WEVvV2hJMkFTY25SQm9aa19zeW1KYmhoQllXOFNBLUdUaGk3TWNVR25pc1ZLc2lBUF9xZHhFOU1zYmdUNk1qaXJtNXpINWUwa3NsMmxCRzFocC1uTXBMQ0R4ZkdrY3M?oc=5) (朝日新聞)
-- [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRzFZdkNrMjJUeFdld1RrVFZRTXRJWVdycTdlckI5M1RSTDVRNmpKeno1QjNyb0JMZXdOYmVZT09ObXJ0bFRUbVFvVzZjVFFlVkJXTWFEbzlONWtEbnRxWGRWVVVhZzJ4YmhjZw?oc=5) (日本経済新聞)
+- [米中間選挙 下院の全議席が確定](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYnN1QkV1NGJkZmtMUU42RGhQMVhRaF92dDJsOVJfVFI4aW1mc2lCTk5OdThZVnpmdXMwamlQQVVZY2s3TmhRVlBFNU96MFRn?oc=5) (Yahoo!ニュース)
 - [米中間選挙の全議席が確定…下院は野党・民主党「２６０」、共和党「１７５」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wR3E4UVMtbDdxbUhmUzJEdE03Yl9zNG1pQVhqOWx5MjAtUVZNaWhtUkppWFJSa1BuNnAtWkNhQ0JBc0hzZkdrQ0w5Yy1UMnZWNFV4aUxNLWV0dU5tN1NYV2pn?oc=5) (読売新聞)
 - [【米中間選挙まとめ】民主党は260議席獲得 下院の議席確定 民主党が上下両院の“多数派奪還” 18年ぶりアラスカ州で上院選、民主党候補が勝利確実 約2週間でようやく上院選のすべての勝敗が決まる](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQ016Q1lpbUlvaUFYQVlZTFdGTS0zZmRZSndaRWlmZW9wWFFSVFJOMFlUcURtSmhoUmZZWFl5Ynl0NWdBMUgxeVg5eFlEbms5Z0xBQkVYNDF3RlJCTlhlX0dBZl9FaEFmdmNJLUdaZjBUTU9ZVkUtMkx3?oc=5) (テレ朝NEWS)
 
@@ -365,7 +365,7 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Se la sinistra vuole vincere abbandoni la logica del Sì/No](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUxVUHluTGFGQ0NMMjRjRTJndFB0UGFyRmJxbmd2MEdZVEVncm5zUFk2OGRIUFVSZlB1YTMxbkk5cWZmSHA1TU1zenNid3Fjc0RxeUF6VTc4LXlNZDkwMnBVOHpZbDhFZ2VzUEhLcUVRc1lMd2o3LWtDMWE2RDgxVld6Vy12ZkNPUnpoNzB6N2RXcEhnYXVqQ3VtZkE1TmRGeFM3Q1piNVhXZ0Ixb25EZ0luUGlmRU9TZXNUUlNCemN4MUtFZ3BDN19qMHFkRG9selRmVFJoa1hRRW1QVFJXUg?oc=5) (Domani)
 - [Chi ha guadagnato sulle Midterm dai mercati predittivi?](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHVVNldUcWdkeVE4YXBRNG9VUWd4YmR4NnpTZXo2VlllR0ZnMXlnU0NCTUZWMEk1aHQ5NXZDQ0NtTTd3TFFjeWg4c1V6UW91MjkxUHFQbEtDeTN0RWp1b1NhQWszUFlPcE5OQkNLNkRrY0JrRmFpM25Dd3AtZHVXSGpzRUgxOUU?oc=5) (Sky TG24)
 - [Le chance socialiste negli Stati uniti](https://news.google.com/rss/articles/CBMickFVX3lxTE13MHVOM2Q2ZHhYUkVGZ1k4bGZrTHJjNjdLN3BBTzliaE9QQ0lnNUVHcC1NZFRBU0twTTV1S1ZZVTdRRWpNT0NRb1Y5Ykd2VDc5MHBiZHJSTEE1a2dEaFo5QnRYTlhWX05mQlBCNk1sSUpJdw?oc=5) (Jacobin Italia)
-- [Trump e Warsh: la luna di miele è finita, l’inflazione no](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmgzVEc4X1NuV045NU1oWkpMUmxrLUxrYXUtM3U2TjlVZG5sMkZvLTFwS1lFSzF4LWJfZE4zZU00UWdMME1PYlB5dmdYd1JBMHJKWFl3alcwckRDMzJ5LXhnYjYteXdZN24zRk9kR2ZOQmRzbUpUSlFVNWdpRjBKalJsRDBfUXlWWW5WYzVlbGg2TVJjNVE?oc=5) (Lavoce.info)
+- [Louisiana alle urne per gli ultimi due seggi della Camera](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjFFOXJHcmpwZHZ6Ymp4c0NPYkMxWGtxMFlSdmZPa3hFSHQ3azlNOURYU00xaW81TjBqLXp6anVjaWVyT0F2Q0lBUXdWNzhVcVpleXUtYmxnNm1nNHYyLTl0a2tkc1JPdmZ5MHZkWmZIYTUzNjJyYzZyVHltdFEwLVc1LWNuZU1JQzdTTjdqUEVFam9aUVBsdnRva3V5VXlIYUdTbg?oc=5) (La Voce di New York)
 
 
 ## Canada
@@ -426,7 +426,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [2026 Virginia Midterm Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5) (AP News)
 - [🚨 League of United Latin American Citizens v. U.S. Department of Justice](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2J3cFpheV9hTDVseVB5Q05ualdxblpWQXJmV0piSUQtOUlIZVhjcDgyTmpnSjFBVmdUeS1BTzB4eWoyQ1ZNZnVMb21hMm5OZnJUc25KUTF2cmlBRk9mZm9DU01TS0s3Nk04amcxNlBtb29fdDE3a3ZuZ09wT0tRUUgtQXNXS3NYdEkxdEJpbHBzOFpSb2wyemJYZlBWbzNkZXc?oc=5) (Democracy Docket)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
-- [How Michigan Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWg1eWNnYnFMRE5RaklmcEZZTXd5a1VBQnpGVkIwQXZHY2kzYmQtZS1jTC1aaGhoZGczYnh0RnRiLVh0UVM0N0dVM1poZzN6OHBkeFFGaExYMFVhODRYd1hHVDJhOWRubV9RSWhwRjJ3WHJ0TUpHV2NKNnRJY29xWF9kTQ?oc=5) (The New York Times)
+- [2026 Texas Midterm Election Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5) (AP News)
 
 ---
 
