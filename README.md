@@ -43,7 +43,7 @@
 Every minute a GitHub Action re-reads the public forecasters below, extracts the latest win probabilities, recomputes the averages, redraws every chart, and rewrites this section. If a source can't be read, its last good value is kept and marked **stale**, so numbers never silently disappear. Every figure links to its source.
 
 <!-- LIVE:START -->
-_Last automatic update: **2026-12-16 07:55 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
+_Last automatic update: **2026-12-16 08:10 UTC**. Markets refresh every minute, headlines every 5 minutes, everything else every 15 minutes (GitHub Actions)._
 
 ### 🧾 Conclusion (auto-generated from all sources)
 
@@ -89,7 +89,7 @@ All 179 sources, grouped by type (models, markets, raters, pollsters, news, TV, 
 - [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [Plurality wins in the 2026 midterms](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GS1FFbEZoaFd6NDlYTzFwZ1lPZ25TX01JSDgxQXkwVzh1a25CQzdJaHYzOUNrWllwN0NhUkVCNi11QkNsTlNoSXdVUlBiOEJ2ZW10N0RxVzhnTVJCTG45a0NtTFRTMmtY?oc=5) (FairVote)
+- [State Navigate’s 2026 State Elections Summary](https://news.google.com/rss/articles/CBMikwFBVV95cUxObS1iZHExbUdFa1N5T2JHS2poVWJHODluNHBNYjBiRlEyOVdMUGI1aUVaLTQyYVBKZXZlWTMwNGRLRGdmLTJMQ1ZBa0MzUzNOVVgyVnVhSlVmRWNjUEJiakdJeFp1VlhkNVFGZktnQjh2ODlQSWJtOTNHYTgzUHNYWlp5QTg1UHktVUdKMGQtamptSmc?oc=5) (State Navigate)
 
 Headlines from all 16 countries: [docs/08](docs/08-global-media-and-research-sources.md) and the dashboard's World media tab.
 
