@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-17T13:42:31Z**.
+> Latest headlines refreshed: **2026-12-17T13:57:32Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -344,8 +344,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
 - [Élections américaines de mi-mandat 2026 - Carte des résultats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzkyYzFscE1RZ3EzZ1pSYnMyNGtQZmh2LTNfMHp4YW1sekVabnhuZEJSTXlSR1NyUjYwN3hfdUhINDFfU0xnTDZ6a0VMWGRPOU5neFBBQnhXbVZQZW9fd2VEUWU4NUhBN1QyYzdrZDFPdDVzaW1pVklLTXZKNldmbkxn?oc=5) (RFI)
 - [Ces deux dernières victoires républicaines clôturent des midterms ravageuses pour Trump](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczRDNHhNN3JSNG9IQnlnSm1WSzh3bF82My1CYVg1YXRPRVp5OEpRZW95ZHVBR2lNbTlQTWdFTC1JcTg0MDEwc1J4SU9GUTBNM0xQaHJYNF9MMHJuNjNFX1laeUo0eXNaWFZhMlBzMWx1LWkwTGstbWZZRldnX1c5TXFSNndQVkhXTDVWU211a0tmMUZQNnI1LXRWNlVSc3ItcEdqV1BTQlo1TEJ2ZmhQLVhRd2NOVDJLb2VKN0RKRkFFR0xDci14M3dZd3A4ZkZWcEZvdmJxeDFkTTdyVDExZlJEN3Z4aFFTZlJ5SWwzdEN5Q2c?oc=5) (Le HuffPost)
-- [Mi-mandat américain : vers une politique africaine plus volatile ?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFk2UDVndVhka3Q1TGV4THlSNmFodXY0ajNMbkVEeVUzbkRaeERIX2V2MEFJY3RlaGdnZVowQUJiNjMzQzdHYng5SXhSZUphd09obFpoM3lQZHhwaUFUaGp0Sk5vRzE5X3Utdng4SXF6YVlReWhZaDBpNWZXaW5kQzQ2ZGtyZ2xkZ1R4dkd4NGQ3NzZydTNLZm94enQ2LUFPUU96TGJOUm04d3M?oc=5) (ISS Africa)
 - [Les élections de mi-mandat aux États-Unis vues par un spécialiste, mardi 15 décembre à Auxerre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FLMERCQ3J0dWZQVWg4S3lZNjBVWlVQeVRva2w2Q09rR25DM2FwbDNGMkVHYnVybHd0Y19tQTkyZTJFMFYtUV9JYWVVNkk5MHR6YkUxZTN3ZjJjS0wtbE5NN1pMR2IyN2tNYXZlZTc4WkJMcFNXX1pVTXhmQ3JOeEo5OEFKaDZ1ejl5RXlYaUlfY3dTOHZpc0NIM1BQOE1obU9NV3NFMFdCNG9jUlBMTExad2tybkFSUlFQZUgxUlBiUkdZSFhmZmRVMW1LSWx5NkhFeWxyOUh6NG5pSFpEclB0ZWY?oc=5) (L'Yonne Républicaine)
+- [Mi-mandat américain : vers une politique africaine plus volatile ?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFk2UDVndVhka3Q1TGV4THlSNmFodXY0ajNMbkVEeVUzbkRaeERIX2V2MEFJY3RlaGdnZVowQUJiNjMzQzdHYng5SXhSZUphd09obFpoM3lQZHhwaUFUaGp0Sk5vRzE5X3Utdng4SXF6YVlReWhZaDBpNWZXaW5kQzQ2ZGtyZ2xkZ1R4dkd4NGQ3NzZydTNLZm94enQ2LUFPUU96TGJOUm04d3M?oc=5) (ISS Africa)
 
 
 ## Italy
@@ -405,10 +405,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
+- [2026 Washington Midterm Election Results](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSa2QyWW5ad3dFUzk2UURQVGRoUWJ5NGJQUDVGbExBQWpWQzRSOWFqQnJaNjZrV3V6clBTbUE5QXVNY3p1eVBiaHd1dWdhRVk2c0hVVlZPNWlvUmtmc0VsTXRwUmtFUUppRFJPeXgtRQ?oc=5) (AP News)
 - [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 - [Latest U.S. opinion polls](https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Njh3Nmdmc1dSamlYMnEwVlliUHYtYnBHNmg0QlhRdE5Xb0lFUzFnY0hJc2dXOHZSQVNZNWZtOVlPei1IOW1aUHlROUNYQkx1NGcwZ0FfbnJ4QS1qZ1g3bg?oc=5) (Ipsos)
-- [2026 Washington Midterm Election Results](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSa2QyWW5ad3dFUzk2UURQVGRoUWJ5NGJQUDVGbExBQWpWQzRSOWFqQnJaNjZrV3V6clBTbUE5QXVNY3p1eVBiaHd1dWdhRVk2c0hVVlZPNWlvUmtmc0VsTXRwUmtFUUppRFJPeXgtRQ?oc=5) (AP News)
-- [Election Dispatches: James Talarico Returns to Campaign Trail in Texas After Absence Raised Questions](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPc2NOTmVTTjdyM092d2VoNnRrWlNnQjlMQUVlYXJqUE9FWWg0TmNhaFZPZ3o4NVZMSmI0Mk0wRnVHYWc4VVNqcGlPcWhaU2w0TFJGNmdZeXhfamNnN3RvLTllNXYwekUzc1ROVGVR?oc=5) (The New York Times)
+- [West Virginia U.S. Senate Election Live Results 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0JkNjRLNG51RHhrdThOSXRmMU9wSWd1VnI1ZFAwWERUVDJackNncFNfaTVBeG9NSlJKQ2xxOHNmeFllWW83M3J6bXRwZlcxcW4weTNuVjZJdy1SeE9CVlJNN2dMT2R6OTdRMEg3Z041d3ZQMEdWNFV5UVRXMk5wVg?oc=5) (AP News)
 
 ### International students and visa workers
 
@@ -426,7 +426,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Midterm voter turnout beats 2022 in Wyandotte County, sets record](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5) (The Kansas City Beacon)
 - [Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5) (ABC News - Breaking News, Latest News and Videos)
-- [2026 Nevada Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sNmJHdG1ncUhKYlVPc0VKRzZORlhncVhhWlFPeXpaQnZyWFVaRDF2ME1UR3N4UW9nT1JXUmE0c3RoMUoxSmI1VDgtNUlBcEdEd1FUclZlTEVQZGpNNEtzVWxSX2Q0blEzWGc?oc=5) (AP News)
+- [🚨 League of United Latin American Citizens v. U.S. Department of Justice](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2J3cFpheV9hTDVseVB5Q05ualdxblpWQXJmV0piSUQtOUlIZVhjcDgyTmpnSjFBVmdUeS1BTzB4eWoyQ1ZNZnVMb21hMm5OZnJUc25KUTF2cmlBRk9mZm9DU01TS0s3Nk04amcxNlBtb29fdDE3a3ZuZ09wT0tRUUgtQXNXS3NYdEkxdEJpbHBzOFpSb2wyemJYZlBWbzNkZXc?oc=5) (Democracy Docket)
 
 ---
 
