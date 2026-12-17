@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T21:28:01Z",
+ "updated_utc": "2026-12-17T21:43:01Z",
  "source_note": "Unofficial. A winner appears only after Wikipedia editors record it on the race page (winner field, or the winner bolded per Wikipedia convention once AP or major networks call the race) and two consecutive checks agree. Official results come from state certification.",
  "races_found": 71,
  "tally": {
@@ -430,7 +430,7 @@
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_North_Carolina",
-   "source_revised": "2026-12-17T01:07:53Z"
+   "source_revised": "2026-12-17T21:29:24Z"
   },
   "New Hampshire|Senate": {
    "state": "New Hampshire",
@@ -451,12 +451,12 @@
      "name": "John E. Sununu",
      "party": "Republican Party (United States)",
      "votes": 268682,
-     "pct": 42.11,
+     "pct": 42.12,
      "party_code": "R"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire",
-   "source_revised": "2026-12-12T18:22:00Z"
+   "source_revised": "2026-12-17T21:37:29Z"
   },
   "Louisiana|Senate": {
    "state": "Louisiana",
@@ -1245,19 +1245,19 @@
      "name": "Kelly Ayotte",
      "party": "Republican Party (United States)",
      "votes": 324734,
-     "pct": 51.39,
+     "pct": 51.3,
      "party_code": "R"
     },
     {
      "name": "Cinde Warmington",
      "party": "Democratic Party (United States)",
-     "votes": 296834,
-     "pct": 46.97,
+     "votes": 297834,
+     "pct": 47.06,
      "party_code": "D"
     }
    ],
    "source": "https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election",
-   "source_revised": "2026-12-12T08:13:33Z"
+   "source_revised": "2026-12-17T21:35:56Z"
   },
   "Wisconsin|Governor": {
    "state": "Wisconsin",
