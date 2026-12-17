@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T18:13:49Z",
+  "updated_utc": "2026-12-17T18:28:47Z",
   "chambers": {
     "ddhq": {
       "house": 84.0,
@@ -153,7 +153,7 @@
       "url": "https://manifold.markets/",
       "lean": "Nonpartisan / unrated",
       "status": "live",
-      "house": 2.6,
+      "house": 2.0,
       "senate": 7.3,
       "as_of": "2026-12-17"
     },
@@ -199,7 +199,7 @@
   "consensus": {
     "house": {
       "value": 56.0,
-      "median": 46.8,
+      "median": 46.5,
       "n": 4,
       "min": {
         "value": 1.0,
@@ -210,11 +210,11 @@
         "source": "Kalshi"
       },
       "share_favoring_dem": 50,
-      "stdev": 45.4,
+      "stdev": 45.5,
       "by_type": {
         "forecast_model": 91.0,
         "prediction_market": 47.5,
-        "crowd_forecast": 2.6
+        "crowd_forecast": 2.0
       },
       "sources": [
         "midtermforecast",
