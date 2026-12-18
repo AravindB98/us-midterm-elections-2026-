@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T14:20:36Z**.
+> Latest headlines refreshed: **2026-12-18T14:35:36Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -191,7 +191,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGFEMkpuaUtJcW93aXR4MGVjRk01WVBuUGcwLWhpRVhISVA3Smx0QTRjWC1OQU05VE9oUVNSTWhoSTI1eVNPblgteDdGUnNFRTBteHJ2ZXM3YmhZQTVZY0hOTWtSTS1lTkNrNTJEaVFqdmdUWjBETVFnUzVaZWczUWxPQXNWWE9ZOXZDMkFxYXBxcjB1dWt1MEJrQ01GQUQzUTlmZDQ3Mjg3SV9JU2JEaFEyTTRURnNoS3MtZkkzUHh5eTg?oc=5) (Jovem Pan)
 - [EUA: Republicanos ganham últimas cadeiras das eleições de meio de mandato](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTQ2QktXaWwwQ24xb1B6M3ExcU9jR2Zja01aR1ZsSFpLZ3ZVVExTLS1xb1Y3WUdjWHdiMTJ5TnRRTW91ZE5qMmVxbWZGX2tMWDVjZUdhWktzdjRXWmRkQm9TQktxZ29aVVJoYWJHSVBlVmd0RU9YSFE2YUl1c0gwUjMxNzN3TE1lSHQ1MlZudHAxV2hsb0xHSmVyLTVhaHZCWWJXem9QOGY?oc=5) (Metrópoles)
 - [Trump reúne líderes mundiais no sul da Flórida para cúpula do G20](https://news.google.com/rss/articles/CBMixwFBVV95cUxQS19mT1R2Z2Z6aG5aRTJOaXdZcWZlckZTeXpWMHFuTWR1dGppS2tLZ3hfS2xmZDFPQjJfeExTbW9uRTRzRWkzZU85OVQ4dmpzdllxejRuOUp5T2t2UmhteXhZX0FXTkRFNDhrXzdpWWlYOTNBaVlXVGQzcU9lTEI0ZVRqbHdBSmZmakd0TjJoTXlheGl1OTNpbnYtUENUWkk4bTBrZklfZTJwSDRyVldOWTVOQVFqZk5BZDVzc3pjUXBWbDhRZGhn?oc=5) (Agência Brasil)
-- [Um Trump enfraquecido vai ao G20 na Flórida em busca de uma vitória](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFJrN1hZOWtmYjF0dmYxWE9mOEVFUG1TVVpCaF85STlROXBRNUcwU2tIczhpSnFLcHA1eHdDME9nZ1FxVk1hMTdEbU1vZ2ZOMlhPWTladU9TTlE5eVZNTktzcG93R1h0a19NWnU1SEtxanhmZEdMUmhENkJ0TGN1LU1pMzRWMHRsOGZyc1AtekdJdnRCWVZCek05NGtmQWVqcFF3eEJ30gGrAUFVX3lxTFBjTFNQaUI4aEFBbkw2N0ZTT0ljTjdCdk9fMmw2dGtWTWdTRTlrcHQta0tYVUNSbEFtRXVoUGxabzg4TTFqdWZIb2tsOWxnX25WWVgzOGRtMXNuVXlEc1ExVjlKLWhxaVNfRml1cWhMSmJkNGd0REp3LWJoNUVScEwzaVczUXkxQk5kU3l3elREUE5hUUpKZXZHV2dHZzNPRFNRUGFoMGo1SnlCTQ?oc=5) (InfoMoney)
+- [Investigação sobre candidatos com mesmo nome no Alasca termina sem evidência de crime](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGFsZWt6eWwzQnp5X1lDOVI2cm5ZTFpiTjZpVmtnUVE5THB3dG5aUmwxWGQ1R0dkUE8xZ1NHTEM2eTZGdkdLR28wdmlJYWM4aEEwY09DR2VneFBlbllCcGFIbktNR0cxcDZlQnZzZHVwUWVaV2ZEdHp0ZXQzdTZLeGhIZnY5dl9uY2JwQzFyb2llbWJGVGZhcndlT0JrZWFyc3hBMkpHNnZ4Vy03XzhaZ0FWWnYwU3V4MWJKOTVOSVRpeE4yaGlvcnlKYWFacWhC?oc=5) (Folha de S.Paulo)
 
 
 ## Bangladesh
