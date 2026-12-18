@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T10:58:49Z**.
+> Latest headlines refreshed: **2026-12-18T11:13:48Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -48,10 +48,10 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 
 **Latest headlines (auto-updated):**
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 - [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
+- [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
 ## India
@@ -74,10 +74,10 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [US Midterm Elections में हार के बाद अमेरिकी राष्ट्रपति Donald Trump ने SAVE America Act को लेकर US Senate पर निशाना साधा। Trump ने नाराजगी जताते हुए कहा, “You gotta do things!” देखिए उनका पूरा बयान।
 
 #DonaldTrump #SAVEAmericaAct #USSenate #MidtermElections #USPolitics #TrumpSpeech #USElections #RepublicanParty](https://news.google.com/rss/articles/CBMioARBVV95cUxPdUU4cEpLUmVvMm00T2RYY2ZBdjl5d1hkWlhNWElLdkdwd3RCT1FyQXZoVnZBeFRCS0toTTgyTGpyWHpDWEJLbnYwY0JjM1lOUlN1MFp1ek56RnpNVG1sVjhzVU8xT292SUtVOFRPbmRaRFFISGNySEdPc0tlb1Biem5mS0ZCdVNpaWJYT3VhZnh3cjZzdDJEQ3gtNlRsaWMzV3VpQVdiM3plVEVEX0pBNWJ0ZlRtMVU4NURYdnVIMEcwM0ZQaW10MEd3QzlwdHJnYWk3QkttNHZjYWM2eFB5MW1QQXhUZFpGSFV5TjA3VVFUOElHaHZ2SVJSeUdkOWxTN0cyLXpNX09ja2VxUkJxbUQta0M0Mnpqd3VpSXNoWTBmS3VDYzdMbWFZem10ZGZBYXY1VlZqMFJFekUzMXNaVG5QMHVjUG1yeUMtMENXckthM3FMdS01clV5V1pidmpwQ01hMmQwLWhsR3FlMmJIYjFQREIyNGFleC1KM3kzdGNNa1JDMzhHWE5MeE5NYS1UY1Zzb1V6WTJnWFUyempNRUEwWC01OWJubXY2YmtoVUhTcGtfV2hsT1FiY1dLSDY3WnlrUmNsUHZfWmpTNHg2UXVxVjFMYXRsa2djZEQ5a3NVRUZlYXdBODBVOHc4ZTZBRF9IN3VhWENoa0tjQ0RkN3J1ckRPZFByQ0pFSDBFUlRVajNPSGh2SzdfMm9Ucjkt?oc=5) (Facebook)
+- [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
 
 
 ## China
@@ -146,8 +146,8 @@ _Note: Dawn's Washington correspondent provides regular midterm coverage._
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
+- [Rule of law: recent elections show strength of democracy in the face of ‘strongman’ regimes](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkNiRFFhejhnWmxnVkJRMThHeEo5Qml5VFlLbWFKS0hfRVAxdnFBRXFXWEF3ZktXdm5yUjVxeE4tWkZZUDE2SzBRb1ZzN3BJWkx0WHZQUmFXR3BfQ1BYb19WU08weFIwdmQ4T3VCaUFwUE1ZMmY5MHB6djdHazlnUWNjbWVkamVPMGtsWUxIYXpfVFRqQl9KZlJwVG9nQlFWUHFZMnQ4UFA5ekdibFh6VA?oc=5) (International Bar Association | IBA)
 
 
 ## Nigeria
@@ -208,10 +208,10 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 
 **Latest headlines (auto-updated):**
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 - [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
+- [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 
 
 ## Russia
@@ -251,11 +251,11 @@ _Note: US election coverage is limited; international wires (Reuters, AP, AFP, B
 **Research and think tanks:** [Institute for Security Studies (Addis Ababa office)](https://issafrica.org/) · [Policy Studies Institute (Ethiopia)](https://psi.gov.et/)
 
 **Latest headlines (auto-updated):**
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 - [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
 - [2026 Election Center](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5) (MS NOW)
+- [Prospects for the Midterm Elections from a Trade Policy Perspective｜News from the Institute of Geoeconomics(IOG)](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HaklLbFBGbW56b0F2aUhMQTJVZHUwQkZLUGhYVVZyekVrOVc2OGRoSmo1b1YzRlcxcTIxT1BjczgtZ3pFQnE1amJCbkZjTXkwQi1lcUlzdm1vbnZyUGNrQUo3a2hBVXU0SjBj?oc=5) (地経学研究所)
 
 
 ## Germany
@@ -323,11 +323,11 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Verified 2026 midterm coverage:** [The Guardian US news (midterms coverage hub)](https://www.theguardian.com/us-news)
 
 **Latest headlines (auto-updated):**
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
+- [‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office | US midterm elections 2026](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQck9OWlluTWx5eWl2M2NMMjRfUlAwcmM0aEZuaW5BSmF2RnJ0U2dGa3JuTDRfdHdCNm1XdFIzVGo2NEdCaXBoRlNfUGRrTU85SWp1WUZPUlU5cldWb1BVMzNvUzJmS1VxWWhrQno5a3psNFNTVWhHWGlJMncwalRvSXlrZ0l3bDhf?oc=5) (The Guardian)
 
 
 ## France
@@ -386,10 +386,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 **Latest headlines (auto-updated):**
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [Trump Says US Will Not Attack Iran Before Midterm Elections in November](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR290WXJtVE12RWV6V1R2Vm1SVkRKTDFUUUhGei1YSmlFcVBuT2NxMzRoZ3RuLTBsZVJhTGN5SEhEanREOEJyOGFPOC11WWlrQUxic0dYb1hXdXdDVW13Wm11WndwZXdSemEwOWdIb0M5T1AxZjlUMEJPbTdmVnhlaEVDSE96ZjdhZ291Zms2aGdwV3Jaalh0LVdyZno4cFBxOGRj?oc=5) (EnergyNow)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
+- [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTElpSlpZSlNJTVREUW9GWElvYndsQ1JFc3g0TktVLXJmZDhQR214YURzcUZJci1vNVFPSGw2NFdMZjhKSnUxcW04RlJZVVRNdVdoVXJ0a01qNGtELWJjaWJ0dHNKT2NwV184bDhGei13QmJnemV1d2N0VldaMTB5bHNkV3M2eU50WjBTc0lvLUFsMG9NQno1clZ4YkZQN2xQMUJldG90OVViWEJ4bHI3TA?oc=5) (IAPP)
 
 
 ## Live topic feeds
@@ -399,18 +399,18 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [Striking Findings From 2026](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTJfV2E3em01bDJ5aXNtZnladktXTGp0a25ZU3l6eTFpc0Rfb0NoZ05DRHBBNms1aEJYLS1Jc1kzYWFTckhyd1g3QjNrdUVXS1RWWkg3Y1dOVERDa1VxSE5NQWNsQi1jbXF2d2lDZG1EUzFUaTczNS1FeVVMbV9Za1daZk1Edw?oc=5) (Pew Research Center)
-- [The 2026 Midterms: Trump may be extraordinary president, but ordinary midterm election dynamics doomed his fellow Republicans](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTQ2RjFza0xENm9lMXZwWDJGZFUzaE82V0Z4TlMwZ0wtelZ5R3pOdnFtMjNadl9zMy1ZUG1aLWxVbjRhU1VPY1FWU0p6VFRQaER3VzhZU2VHVjgxU2pFdDBUaG9MaThzWnQ2ZFhMa1ZwWmp2U3F0d0tWV1JlcnhlSTgyQ25FQnpQZlUyMG1hUVAzdTk4Z2tSanlUbUM?oc=5) (LSE Blogs)
 - [Democracy Under Pressure: Lessons from the States in 2026](https://news.google.com/rss/articles/CBMic0FVX3lxTE9COEFYZkQwWktKTXhVMWZxdDFKb2VuY1hjN1hlRkRNNlZLT0E2aG0xR25zV2JfQjRBRE9KUjFOWkJGX1VFMjhTUUZFa0FQMGxyZzNVTi1HVjBfWG5wcDVkYVJCVlNlVkZYU0ZlTm1wV056VEE?oc=5) (States United Democracy Center)
 - [College students showed up to vote in Virginia’s 2026 elections](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5) (VPM)
+- [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 
 ### Polls and forecasts
 
 - [Latest Senate Polls: Midterm Elections 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5) (The New York Times)
-- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
-- [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
+- [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
+- [North Carolina U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5) (The New York Times)
 
 ### International students and visa workers
 
