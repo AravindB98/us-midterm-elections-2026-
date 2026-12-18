@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T17:10:34Z**.
+> Latest headlines refreshed: **2026-12-18T17:15:03Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -120,10 +120,10 @@ _Note: Coverage typically focuses on trade, tariffs and US policy toward Southea
 
 **Latest headlines (auto-updated):**
 - [Seberapa Untung Rusia dari Lonjakan Ekspor Solar ke Negara Ketiga?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlBhYjJXNzZYNEI0cFRzMUNPQWZTbHFEVHN0SzRKYlFPbURacDVvVWM0aC1oX2xWVENWTHJ6eTdwMTB1X25sNWVQU2VZYnNTXy1vbkUwZzhKRk1HM3hBUDhhaVNZV1lxLVBHcHR4VnNLc01GOV83eVE2RFVTSmEwODVvQUllM3pvNmlXZDFNelhhNTlIN2cw0gGXAUFVX3lxTE9oMXItTUtjZXV0blBGSkZaV09JTGl2Ql8tNUtYR1l2V0M1alMtVjI4ODJua1RYUDRGMHBLcG9WbXZOMnFaT3F5eHFPOWp2cmo1MHM2Z1hiVEVuOGNGbWkySUFwSWd3MkxBdm5OWlVYd2lobGxGQTRKRDVTcE1GRWxJSzBSdGJtQU10aHlYbmlmVEZ3WVR2bWM?oc=5) (DW.com)
-- [Presiden Brasil soroti sikap Trump terhadap hasil pilpres negaranya di sela KTT G20](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVnVvdVRvcTRFdmp6RFM4dDFHa2wyYmExb3pVamNwZERPcUhIalY5b2xpWmJoMDJoR2pGNkRuYTUyMy1RLXJLVml0VThmcjNiX1EtWjBEeFdvVmxBMTMzRHpLZjY4WU9UZUozLXdjSi02dVlwQkhqYThIUmkyRXctemp6T1NIeENxUEVvbXRBdHV5X0twV055cjdydlBpMmMyZmgtbHpVRTl1bmNOa1FEM0x1cS1xbnVvNmhmSVhRdU40dkFBZUE?oc=5) (Anadolu Ajansı)
 - [Kongres AS Batalkan Vetonya untuk UU Dokumen Epstein, Trump Bilang Gini](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1NDNkNoVzNSLWtpUUs1MWtUM3VGWEIwUDRES0NlVUlmSFFJb3h1dkRGQy0xUDdNV0ZEZXl2cUZSQ2tkS2V0bTBnTVU0ZUY5alJVbUlNS3FtWlZVa2RhQWs1XzdzSHhFeXNOU0lvYmM4S1daNXExdDRKZC1CY0lxQmRyRGUwMncwLW9jVF9acVJwRTVoQkJaa2RoelhWM21zV2RGa3EydUhZdS1iQ25UTjl4UGRQelUz0gG-AUFVX3lxTFB6NnZYdnFhTjVCUzZnVmY2TG03aUgtaFhuVmp3a3VaZUFPTTNWVElwWHAzVEJCNXpEZnVNaFRabURtY2NXZDlnSDBrSDlxbGlHUU9RSVB1UHJNcllMa1BuYjhtS2Q2OFJXVzJnTDZUMUtSUEhoSVlBN2NyNzdGZldYbWxVeFA3M0Fkb2ExYi1ta0ptNkt4T2lzcjktelJhTHVDSzcxRmJlS041ZGVNN1lOT1hXWVNudVFwMU9jNlE?oc=5) (detikNews)
 - [Foto : Kekayaan Kripto Keluarga Donald Trump Anjlok, Hampir 4 Miliar Dollar AS Menguap Halaman 2](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN1BBcE80VHAyVnBpeDg0UWM4YlVNM05UOWIyUnhJMlI2bW1Iclp0Q01vdjRhR240Z243U05qTUtDb1paUGFhYklVQVB2aEthaGEzSmJZNVBzczlEbC0ya1BDcUstYkh2U2pSZjYxZjlPdmhtZWlEazBUakJYOEZwUURZNm1pOERWYkpSZlBKVm5hNWt6NjFEQmZaaW1OckdNWDA3MDVOTzZGa005YWZWNWJELVVDRWZ6VmZkc0daTmNySjB5NEh5dGktWXBuNlduMGQ0?oc=5) (Kompas.com)
 - [Babak Belur di Pemilu, Trump Malah Pamer Resor di KTT G20 Miami, Prabowo Gaspol Bela Gaza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Uem9LNzJaSFdqUkVDdDRyR2Z0MThPYmlySkdITW9tNWdwbWdNR29SMlV2MUl1SXFEMGhTQ0RkYUxia0pGVnZlblpIV3RzYVAxTjJvMEU2Sy0tblZMVXN4UVJ2X3VJYnBDZlNFYUJ6TF9uTlBaQlJJRk1R?oc=5) (diksimerdeka.com)
+- [Lula kritik Trump karena belum akui kemenangannya dalam pemilu Brasil](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ183ZTBrQUtlbzB4cEdiYXVQZDUwczRlN3kyTHAxYmx6eVZwbEJkTTJoNlI1RGV0OEpjcGtMVk9GOFRZOHJuQkdLOHhaNktRdHhac0RIOWIzdWttcTBvZG9KUnV3TnlKTjhKeGZNeDZiZm5pTFJ0elVhWUp0eW5WOTFBak9pM1RaZDkzRUlnVEdITTU5cWpDSmR5N2FDaDZOajNFaFlXbkFhR1UxSFlWWFFTMNIBswFBVV95cUxQZ183ZTBrQUtlbzB4cEdiYXVQZDUwczRlN3kyTHAxYmx6eVZwbEJkTTJoNlI1RGV0OEpjcGtMVk9GOFRZOHJuQkdLOHhaNktRdHhac0RIOWIzdWttcTBvZG9KUnV3TnlKTjhKeGZNeDZiZm5pTFJ0elVhWUp0eW5WOTFBak9pM1RaZDkzRUlnVEdITTU5cWpDSmR5N2FDaDZOajNFaFlXbkFhR1UxSFlWWFFTMA?oc=5) (ANTARA News)
 
 
 ## Pakistan
@@ -406,11 +406,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Polls and forecasts
 
 - [Latest Senate Polls: Midterm Elections 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5) (The New York Times)
+- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
 - [North Carolina U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5) (The New York Times)
-- [Montana U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkJha2xvY1JodndZRHhqZ2t4SGphOGVzZ1M4WGtFZFJPczNoRWx1X040UHRpVk5vVFVlZkRfZkIxaENBZFRwWGdTbjEtY2VhNVJhWVJ2Z0taNXZIeVpKTXRaTkxiRzg3RHJqanA0OGE1dEM1MkptUlZUM0dpWExhYmo3Q0NHNk9uRHVuaw?oc=5) (The New York Times)
 
 ### International students and visa workers
 
