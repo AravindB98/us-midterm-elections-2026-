@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T04:58:26Z**.
+> Latest headlines refreshed: **2026-12-18T05:13:27Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -425,10 +425,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [Nation's Net International Migration Hits Historic Low](https://news.google.com/rss/articles/CBMingFBVV95cUxOd0sxLUFmM1R1aENia3NBM2sxSmNFd0JGTjg4SktXcXZ5NkJOeDA0VVhuY0JObzJvYkM3WS1ETGJsOHgyOEZnRVJ6THFEZ21TdU9jZF83T2JadWFndEVSSTNjdF9aT2doR1B6eXhnSHNXTUFZY3hHNGZSbnQ2MkZEbXVZWTM4VGtNanRPbEpwMkRDelhaM1RNSmtTVVhTZw?oc=5) (Census.gov)
 - [How Americans Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
+- [Monthly Retail Trade - Sales Report](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTZ0xCM0k1TjhISk1PSHVjZmNkRkluTlhWVXFXTzRXWEY5ek02S0ZKT3NBbzgtNVVPdmN5ZDc1ZzQ5QzBjd0lOUW50RmxRVnlfUnc?oc=5) (Census.gov)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Midterm voter turnout beats 2022 in Wyandotte County, sets record](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5) (The Kansas City Beacon)
 - [Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5) (ABC News - Breaking News, Latest News and Videos)
-- [U.S. population growth slows sharply as 17 states and Washington, D.C. see declines](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZERJNzBnVnpJdXVZeVJRbHhkSXpzZEQ0aG1Id2F1dUZHS01ZaWlOOURUOFBhSkhBdkpvdzRuNXFGRzVybUpEOHVKVmNDaVl6RHIzZGV6RDk2RUJqeFFBc21QcnBjX1JKMW9ucjhJQ2RENXIyOC1WaVdMNS1wT1hHWjJ4cWMxRzc1NkY2bXJadW5uTmZGTmNvZmVZVzRLYXpma3ZmdzU0SWU0c24ycGFpdzc0UnJyYU5JMHZhZGVFVQ?oc=5) (Michigan Public)
 
 ---
 
