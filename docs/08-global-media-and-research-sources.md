@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T07:28:47Z**.
+> Latest headlines refreshed: **2026-12-18T07:43:47Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -276,9 +276,9 @@ _Note: ARD, ZDF and DW are public broadcasters._
 
 **Latest headlines (auto-updated):**
 - [Mit Bibelzitaten gegen Trump: Wie christliche Demokraten die religiöse Rechte herausfordern](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdyOHlyY3BXWlhMRzFoUGhEUDE5b21GUXhqWm94X0VyTHo4UF9oMmt0RF90TjBqcUwyNTl5bFh2Rm5reUttQURuVUVwVndPeXZKTzVaQjBYTUhCeVdBVm5yRzM1Zi1XYUpSLUlTOEgxcU9ETTdJeVVJQldKZDVzdFhYRnk2X1RLbm5qVHdBYnZ0NEhK?oc=5) (Deutschlandfunk)
+- [Nun droht Chaos: Was die Trump-Niederlage bei den Midterms für Deutschland bedeutet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWZSN3FRYXJIYmpJWlRjc0F6X3ZrU0h6NTZnVkppWm1vY1F6RW9sQWdIU0FlYzdHNG5YSWJPWUhvYk1pa0ZzSGlrV29qOTdyLUpGRHVyUDc1bURxT1MxWnJxZllHMnVGWVJackRMV2tpc25OSU9QVDUxaWxJa01Fa0ZmMEZOZ2xZWDFhbG80R0VKdFdJNUg3eUFtOUZEcmdXd252TjVVZ3BkMkF0R3JHYlFQOV9vcU12UTBPZVd3XzQyRFFIZWliT1pHaFl0R2tjZ2YwMA?oc=5) (T-Online)
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOZERUVFVEU3FpSmFyZnlpeGNqdWxKVm0zOG00eEV2UXYycGdoNW13X1dkbi0wb0hYNFVXMlNBMUZZQlBMVXBjdDZGbGJqQ2dlb21GaTl5X2pnNllU?oc=5) (taz.de)
-- [Editorial: Zehn Leitthemen für das neue Jahr – Das wird 2027 wichtig](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVBlUUt4MC1QRGkzNFVjMzNybkNtc24tN2NKWXRRck1rQ3NXYi1fQldReWNLU29nVzVpajE1S090NG9WcVNrTjhxeHI3TTFaRDQtTnhBdU55NkZhQWRNOG9KR21nMEItOGs3Q0JzSDZPaTlxb0cwYXhIRVp4T01fNXl4QkRyMW9UVXFSaV85VWV0NmdGWEtrY21aWjhLWHF5cTA5eUNWeVE2R2VIN05ab1NPYng0T2pabGFTbXAxdmhtUTk5MGc?oc=5) (Handelsblatt)
 - [Neue US-Machtverhältnisse - Hoffnungen der Community](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTJKQWFLc2kxM3hyd1VOWFpOMTZIblRlNmJrV1c1RTFUV2U1R1oyWGlVTTI0dHNNYWdnN21nMFp1SWFqRU9JTTNPQVlodldPQ0xHMi1tSFRZQmRkZkI4cXZlVzBYWDV2RkNicVFycUpqSHpNWHRlOVdGZ3FLb3RCcFNrYnBaR2JKbnk5N3lVR1o?oc=5) (schwulissimo)
 
 
@@ -416,10 +416,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities](https://news.google.com/rss/articles/CBMid0FVX3lxTE1nb2VkY3NnMlRlQ01YcnlaNnVMYWR5UjVCRDJEMTNVTC1ZcC1XWEdFbXNJajZCR3BJamsyRjBaQ2dZRV92dEU1eHgxS2E2eU82NGpxcVE3ZzVzV3I5TGo1c3VRaXo5WkNnWnlJREY0OEh6MVhJaS0w?oc=5) (American Council on Education)
 - [This Week in Immigration: December 11, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
-- [U.S. Senate Could Still Opt for One-Year Farm Bill Extension and Address Existential Health Issues in New Congress](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbG9LTjNOcFF0aVp5Q3RaMTFYV1c5Mjg3TjYzamNHQV90REk5UTY2Yi1KZHZwVnRfZElVOGkxRUNaUE4zTUtNN0tfU1ZwLVdmMWJ3emxMS1BXS2F3T1FXRE5BWDlVZ0NzaEI5TDRKT0tvUkFNbFRuMzMzb2F4VTVrcGpXZHdhWTdIdGdsZEFleXUxWTF1SGh3ZDFXQTFNbmFBV3pPTDR1c1JvZ1NfaEo4ZGszbUVvdWtKeFhMaFpqQW9TQmZqbTV6b29qV3J1TTJaNVdFU0hVcjNCTGRURjh1SlU4eE1sNy1rVEVkcm9JenBDVjhLWk10eQ?oc=5) (Beyond Pesticides)
 - [Bush Institute Immigration Agenda Splits With Trump on OPT, Refugees](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDdnVmNWSHNFZGZuelJVZXItVDdMSXZvTVZ2c0tsTGl5V2pYbzRTWDhaZFIxbjNTMnMySjl5SlIzQTNOc2JfREItN3BpQnh3UFpPWHJsc0pIbi01X2VWNExVZFAxUTdqUlNrTWUzcmlPTUZBNTBWbWpTQnJHNDk2UVVITF9RaXhDNmdEXw?oc=5) (immigration-analytics.com)
 - [GOP Congress](https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bkRjNVNHTVRBTnY3S29FTGRBUFU3blBsbnE5aDNHcjZlc3cxMXV0M251dFB2cDFSbXd6dm52aHZSS09PUlhsQUg3dlZkVkJ2bk5oRWRMa0I5cUxKS0NGQzd0Y2NsVWY4STZJSXpB?oc=5) (Chattanooga Times Free Press)
 - [‘US Congress failed to reform immigration’; Congressman Shri Thanedar seeks stable H-1B rules and faster g](https://news.google.com/rss/articles/CBMipgJBVV95cUxQaDlfdzJSellNYkhhQlg2Zk9XV0lqMml6MGtpVFYtbW9JWlJwaEo3MFdMWVFDeEZPdmVSU2RsNzhzYlhuLXd6bnlMUDVRWFYwR1RLN05vTzRvd19nVjkzLVNOMU8yUDZDMDQ0VGhoajM5MVJnQ1k5UDVVQ3p4aDVYN19ZM2F2aHZnVjhnWnplVHI1cnhWRlBfandZSEVnOUZBSnYzZjdELTF0d01XSGR3ZXl2Y0h2cGpXcG1LRWloM3RsV3VGUEJNNUFDU2lzeFdDUGczV08zUUIyMmgwZkxSYU1nSFp5X2hkY2psWE5HRWw4ZUFaaGVGaFlNVFJBNlNiUXdPb1FLUGwza0VVdXZMLTBmeFNiNU5ZSlFIQ2UxNGRwRVh4VkHSAasCQVVfeXFMTm56X2VITUxhc2xJdkV2WHRSYllkSDMzb3ZzeGdrc3FqbXMzMWNFWTZjZnY2MEo1VE82OTFyMTREeUJTSzQ3ek1wT3VrbmFCbE52VVBpbG5VclFmOHJqMFdWLWhRR2VPWl9XMjZKczhJUmhVMkYwM3B3Vjc3MzJ6MDhkR2Q3YVNwZ2RheEdZbndKRDJNNDlhOWQyZjM5UzQ5VGNCRnZycGVseExqVGE0ZWpKSzdGUWJZcFdULVZBbzNubHotQklqbG42QlBDMVJZQjB1S0luVXdkcVdTQTRDX1RTY01XWmVKRk1NR2NKM0xYU1hlU1ktQ3JqUDIybGNHLXhSb3FHOUNibWRNdURkREdYV0lFM2g3a0RFSEk1Z2lLaEM0RldHTEQwTXM?oc=5) (The Economic Times)
+- [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
 
 ### Census and election data
 
