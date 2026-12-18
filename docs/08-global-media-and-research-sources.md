@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T09:43:48Z**.
+> Latest headlines refreshed: **2026-12-18T09:58:49Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -255,7 +255,7 @@ _Note: US election coverage is limited; international wires (Reuters, AP, AFP, B
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 - [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
-- [Prospects for the Midterm Elections from a Trade Policy Perspective｜News from the Institute of Geoeconomics(IOG)](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HaklLbFBGbW56b0F2aUhMQTJVZHUwQkZLUGhYVVZyekVrOVc2OGRoSmo1b1YzRlcxcTIxT1BjczgtZ3pFQnE1amJCbkZjTXkwQi1lcUlzdm1vbnZyUGNrQUo3a2hBVXU0SjBj?oc=5) (地経学研究所)
+- [2026 Election Center](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5) (MS NOW)
 
 
 ## Germany
@@ -276,10 +276,10 @@ _Note: ARD, ZDF and DW are public broadcasters._
 
 **Latest headlines (auto-updated):**
 - [Mit Bibelzitaten gegen Trump: Wie christliche Demokraten die religiöse Rechte herausfordern](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdyOHlyY3BXWlhMRzFoUGhEUDE5b21GUXhqWm94X0VyTHo4UF9oMmt0RF90TjBqcUwyNTl5bFh2Rm5reUttQURuVUVwVndPeXZKTzVaQjBYTUhCeVdBVm5yRzM1Zi1XYUpSLUlTOEgxcU9ETTdJeVVJQldKZDVzdFhYRnk2X1RLbm5qVHdBYnZ0NEhK?oc=5) (Deutschlandfunk)
-- [Nun droht Chaos: Was die Trump-Niederlage bei den Midterms für Deutschland bedeutet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWZSN3FRYXJIYmpJWlRjc0F6X3ZrU0h6NTZnVkppWm1vY1F6RW9sQWdIU0FlYzdHNG5YSWJPWUhvYk1pa0ZzSGlrV29qOTdyLUpGRHVyUDc1bURxT1MxWnJxZllHMnVGWVJackRMV2tpc25OSU9QVDUxaWxJa01Fa0ZmMEZOZ2xZWDFhbG80R0VKdFdJNUg3eUFtOUZEcmdXd252TjVVZ3BkMkF0R3JHYlFQOV9vcU12UTBPZVd3XzQyRFFIZWliT1pHaFl0R2tjZ2YwMA?oc=5) (T-Online)
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Neue US-Machtverhältnisse - Hoffnungen der Community](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTJKQWFLc2kxM3hyd1VOWFpOMTZIblRlNmJrV1c1RTFUV2U1R1oyWGlVTTI0dHNNYWdnN21nMFp1SWFqRU9JTTNPQVlodldPQ0xHMi1tSFRZQmRkZkI4cXZlVzBYWDV2RkNicVFycUpqSHpNWHRlOVdGZ3FLb3RCcFNrYnBaR2JKbnk5N3lVR1o?oc=5) (schwulissimo)
 - [Trump-Niederlage bahnt sich an: Demokraten erobern Mehrheit im US-Repräsentantenhaus](https://news.google.com/rss/articles/CBMingFBVV95cUxNTjJRR253UUdjSmFHUTlBcjljMV9tTzNwUUNUeFMwWkM4V2NpUlhMTHdnLXQ2QTlITG9KWXpvMWIwdzVXNHE5RDExbzZHRGV5V2lfNnY1ZW9xUEljY0JjYlNHWkJaTWE3Y0d6amRXNVloUTlPaU5PcE1SVEl6ZlFCaHlJcU9PdTNXWkdCclZRR2c1eUs4ZjFmWWEzR213UQ?oc=5) (n-tv.de)
+- [Weihnachtspredigt von Senator geht viral und sorgt für Kritik](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWJxTDdLejFsdlNQOFVOX3dvaWNOXzRLMXVDeVlzWk1nMnFZUmlCMGx0SFBzX21RZGhlYjlpdldkcm1HZU15MjBEbDl0QVhpUi1VZnlyTTk0Z29GaHUzOFh6Z2hETFdLR0paRTQzMTZUdmxtOE9DV0k1NjN2UmQ1UHRXa3pVZ2tTV0c4UVVUd1VUZTNlN2lvWVJqQzRNeV9IMTBnR1hGemR4UmtfTUV1MG5hbXo5ZGFiTkE?oc=5) (Katholisch.de)
 
 
 ## Japan
@@ -365,9 +365,9 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [USA. Elezioni di metà mandato e salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGVHb1VEVm9aalU3akU4cHh3OEdvZllkeW9rMmtjQ2xQWlEwUWJXRUJNUnFqZ1pncmsyM0Q3LWw3VjB3VjFzSmFRODJpSUx6NjlpZmJPckFYMHBfU2FtWkFkUE0yWmJ2d0xGczVHUnVxbjQ0bGFsZUN2ZTZoVk9CTV9GLWtyLWF2MkNDVw?oc=5) (Salute Internazionale)
 - [Stati Uniti: dopo le midterm, cercasi scenario](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTElqOEQ1S2dCcnFYX016cTlZQ2pIVm1IYUlYLXMwaExNcmJvQk0wWDk2WFhsTTB3RTQtTkxwdXgwNmNnVnpuVHc2Vkp2Tk5OT0xyZjdPVXpJdzRGNHRPTjgya0FjdzVkRi1PN3ZpVV9yTlN3dkR4LVBkRndKdC03QW51R3JybGpqR0hoUUNYZ1RTR1Bod1dzLTNR?oc=5) (ISPI)
-- [Le chance socialiste negli Stati uniti](https://news.google.com/rss/articles/CBMickFVX3lxTE13MHVOM2Q2ZHhYUkVGZ1k4bGZrTHJjNjdLN3BBTzliaE9QQ0lnNUVHcC1NZFRBU0twTTV1S1ZZVTdRRWpNT0NRb1Y5Ykd2VDc5MHBiZHJSTEE1a2dEaFo5QnRYTlhWX05mQlBCNk1sSUpJdw?oc=5) (Jacobin Italia)
-- [USA rinnova linea di swap da 20 miliardi all'Argentina tra timori di default](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFRHNzN4VFBKZC1sUERKTndYSExodlFJNG9BSGRPa0hCRkh0c3BIRlc3bHhvemJRVkkySEE3YzhHMUtXckw5YV9Cb29adFZ6cV9rLUI1X0pKZmVhMHg1Q20ydEd5QjNQUnhUR1JYTlZRcXhyU3llNmI3S2hBQ3dOMmw0bU5aQjBSWmRyNkRnYktWNmFqRDNoeXB2WWlocTdXaS1SZEhlWHFvVlBoUHNN?oc=5) (Euronews.com)
-- [Chi ha guadagnato sulle Midterm dai mercati predittivi?](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHVVNldUcWdkeVE4YXBRNG9VUWd4YmR4NnpTZXo2VlllR0ZnMXlnU0NCTUZWMEk1aHQ5NXZDQ0NtTTd3TFFjeWg4c1V6UW91MjkxUHFQbEtDeTN0RWp1b1NhQWszUFlPcE5OQkNLNkRrY0JrRmFpM25Dd3AtZHVXSGpzRUgxOUU?oc=5) (Sky TG24)
+- [Elezioni midterm Usa 2026, ad Austin la gente festeggia la vittoria dei democratici sventolando la bandiera del Texas](https://news.google.com/rss/articles/CBMickFVX3lxTE1ZT2YzSkRwYWZSdkVzVVhYOFdOVGlKeFQ0RHp0X042bl9XdVFhWmNBNk95RlNoeURaLUF6ODdrdmNMV2UyZEtidE1vRUZRVXJmSUNiUURVRVg5V3VqQVdOejlReUY5LUt4SHZSUnpiWi0zdw?oc=5) (Il Sole 24 ORE)
+- [Se la sinistra vuole vincere abbandoni la logica del Sì/No](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUxVUHluTGFGQ0NMMjRjRTJndFB0UGFyRmJxbmd2MEdZVEVncm5zUFk2OGRIUFVSZlB1YTMxbkk5cWZmSHA1TU1zenNid3Fjc0RxeUF6VTc4LXlNZDkwMnBVOHpZbDhFZ2VzUEhLcUVRc1lMd2o3LWtDMWE2RDgxVld6Vy12ZkNPUnpoNzB6N2RXcEhnYXVqQ3VtZkE1TmRGeFM3Q1piNVhXZ0Ixb25EZ0luUGlmRU9TZXNUUlNCemN4MUtFZ3BDN19qMHFkRG9selRmVFJoa1hRRW1QVFJXUg?oc=5) (Domani)
+- [La lobby crypto resetta la strategia a Washington mentre i Democratici conquistano il Congresso](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQOHQ3LXBlVTBEZ2ZDUVpNVUZGdHRNUXRId1BHUWNsZkRsTEpTSjk3d1FUVldVTGRiTzNMU2NOTnI4Yk5pUkd2eGtnYlcwWGVXS2E1QUFNQlU0R0tjNWVtV1hRYWEyeHJYSU9XdUtWUQ?oc=5) (TradingView)
 
 
 ## Canada
