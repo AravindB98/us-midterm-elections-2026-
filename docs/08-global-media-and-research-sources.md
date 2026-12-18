@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T21:00:03Z**.
+> Latest headlines refreshed: **2026-12-18T21:15:02Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -277,9 +277,9 @@ _Note: ARD, ZDF and DW are public broadcasters._
 **Latest headlines (auto-updated):**
 - [Das gespaltene Haus: Was verändert sich nach den US-Zwischenwahlen?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjlvRlBsaG12Q1VqTllJU1NUdTVhMFZwYjVNci0wTkNWZEd2U3lUWUpCWDhaZzN5Q3dXVFJLR1RSRWVXYnBDR2M1WklSWnFXa2pkVk1ETm1VSTl1STFuek5TWGNUemlFV1A3T1BINWFJeTFDYW1KTUhFOEh4MHYwbi1wNERqMXZ4LWZTRVdscmFPSlBzNUFZLTEyWnVFVllGeHVQRklWbFY?oc=5) (SWR)
 - [Mit Bibelzitaten gegen Trump: Wie christliche Demokraten die religiöse Rechte herausfordern](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdyOHlyY3BXWlhMRzFoUGhEUDE5b21GUXhqWm94X0VyTHo4UF9oMmt0RF90TjBqcUwyNTl5bFh2Rm5reUttQURuVUVwVndPeXZKTzVaQjBYTUhCeVdBVm5yRzM1Zi1XYUpSLUlTOEgxcU9ETTdJeVVJQldKZDVzdFhYRnk2X1RLbm5qVHdBYnZ0NEhK?oc=5) (Deutschlandfunk)
-- [Nun droht Chaos: Was die Trump-Niederlage bei den Midterms für Deutschland bedeutet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWZSN3FRYXJIYmpJWlRjc0F6X3ZrU0h6NTZnVkppWm1vY1F6RW9sQWdIU0FlYzdHNG5YSWJPWUhvYk1pa0ZzSGlrV29qOTdyLUpGRHVyUDc1bURxT1MxWnJxZllHMnVGWVJackRMV2tpc25OSU9QVDUxaWxJa01Fa0ZmMEZOZ2xZWDFhbG80R0VKdFdJNUg3eUFtOUZEcmdXd252TjVVZ3BkMkF0R3JHYlFQOV9vcU12UTBPZVd3XzQyRFFIZWliT1pHaFl0R2tjZ2YwMA?oc=5) (T-Online)
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [US-Senator Talarico: Man kann nicht Jesus anbeten und wie Herodes handeln](https://news.google.com/rss/articles/CBMiigJBVV95cUxQSGxmZXRjem1mRlM4STRndzBCMzducXF1TVZ1WGdfUms4bnktZVdCZGhMSHJlaWNKMDVFOW9uM2M4Z1BGYURvREtGN1d4THE2clNvZWwxMEVGTDVBTUJKZkU3RmNtWGN5QWM1TkRFZXR4US0yeWs2a0RJZlpUU1MtQ3liRU9WakZQNzlxcHl5SHFrZXpObGY5ekZHd3hIclBFOFdjTTI3VFdwQ2FsM2t4amZpRk9jalVXWkpCVlZYUnMtd2oxMEtlV0dhdUpkTC1sUkxid180NFVxa3djdDd3OU9KSXRTNDg1YV8xeVZYV3pIS3BLdUVwaVJHQzlKRXNiQTBwbk9RTEZEdw?oc=5) (Kirche-und-Leben.de)
+- [Neue US-Machtverhältnisse - Hoffnungen der Community](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTJKQWFLc2kxM3hyd1VOWFpOMTZIblRlNmJrV1c1RTFUV2U1R1oyWGlVTTI0dHNNYWdnN21nMFp1SWFqRU9JTTNPQVlodldPQ0xHMi1tSFRZQmRkZkI4cXZlVzBYWDV2RkNicVFycUpqSHpNWHRlOVdGZ3FLb3RCcFNrYnBaR2JKbnk5N3lVR1o?oc=5) (schwulissimo)
 
 
 ## Japan
