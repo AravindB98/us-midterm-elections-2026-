@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T16:05:36Z**.
+> Latest headlines refreshed: **2026-12-18T16:20:35Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -323,11 +323,11 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Verified 2026 midterm coverage:** [The Guardian US news (midterms coverage hub)](https://www.theguardian.com/us-news)
 
 **Latest headlines (auto-updated):**
-- [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
-- [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
+- [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
-- [‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office | US midterm elections 2026](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQck9OWlluTWx5eWl2M2NMMjRfUlAwcmM0aEZuaW5BSmF2RnJ0U2dGa3JuTDRfdHdCNm1XdFIzVGo2NEdCaXBoRlNfUGRrTU85SWp1WUZPUlU5cldWb1BVMzNvUzJmS1VxWWhrQno5a3psNFNTVWhHWGlJMncwalRvSXlrZ0l3bDhf?oc=5) (The Guardian)
+- [Republicans win last two House seats of midterms following Louisiana runoffs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15VzFodXNQUUQyd2FwLTQwVll4X0pzVEhHa0NNczJFQjY1SDlaV242WTNhakRqLUVEaWNNVjR5R0dhM2JMbHFCVTVGekI5OUJkZUFlNGJkSS1xRTg?oc=5) (BBC)
+- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
 
 
 ## France
@@ -345,8 +345,8 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 **Latest headlines (auto-updated):**
 - [Midterms : suivez tous les résultats en direct](https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2s3RmdXMkwwZnpDT1JtNDRkT0dSSWlNV2cwa0gxaURyb3hnYXNnMDAzRFo0ZUduS2pUQWpYTkZxNnM5Snh3Zlc5aUxtZExYaS01TldlM2tOZGdYTFppYWM1d0h5emdDb0lPSnE2TXpheWZQZEE1Q2FSWG5EdW9QWlFB?oc=5) (Le Grand Continent)
 - [Ces deux dernières victoires républicaines clôturent des midterms ravageuses pour Trump](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczRDNHhNN3JSNG9IQnlnSm1WSzh3bF82My1CYVg1YXRPRVp5OEpRZW95ZHVBR2lNbTlQTWdFTC1JcTg0MDEwc1J4SU9GUTBNM0xQaHJYNF9MMHJuNjNFX1laeUo0eXNaWFZhMlBzMWx1LWkwTGstbWZZRldnX1c5TXFSNndQVkhXTDVWU211a0tmMUZQNnI1LXRWNlVSc3ItcEdqV1BTQlo1TEJ2ZmhQLVhRd2NOVDJLb2VKN0RKRkFFR0xDci14M3dZd3A4ZkZWcEZvdmJxeDFkTTdyVDExZlJEN3Z4aFFTZlJ5SWwzdEN5Q2c?oc=5) (Le HuffPost)
-- [Les élections de mi-mandat aux États-Unis vues par un spécialiste, mardi 15 décembre à Auxerre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FLMERCQ3J0dWZQVWg4S3lZNjBVWlVQeVRva2w2Q09rR25DM2FwbDNGMkVHYnVybHd0Y19tQTkyZTJFMFYtUV9JYWVVNkk5MHR6YkUxZTN3ZjJjS0wtbE5NN1pMR2IyN2tNYXZlZTc4WkJMcFNXX1pVTXhmQ3JOeEo5OEFKaDZ1ejl5RXlYaUlfY3dTOHZpc0NIM1BQOE1obU9NV3NFMFdCNG9jUlBMTExad2tybkFSUlFQZUgxUlBiUkdZSFhmZmRVMW1LSWx5NkhFeWxyOUh6NG5pSFpEclB0ZWY?oc=5) (L'Yonne Républicaine)
 - [Mi-mandat américain : vers une politique africaine plus volatile ?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFk2UDVndVhka3Q1TGV4THlSNmFodXY0ajNMbkVEeVUzbkRaeERIX2V2MEFJY3RlaGdnZVowQUJiNjMzQzdHYng5SXhSZUphd09obFpoM3lQZHhwaUFUaGp0Sk5vRzE5X3Utdng4SXF6YVlReWhZaDBpNWZXaW5kQzQ2ZGtyZ2xkZ1R4dkd4NGQ3NzZydTNLZm94enQ2LUFPUU96TGJOUm04d3M?oc=5) (ISS Africa)
+- [Les élections de mi-mandat aux États-Unis vues par un spécialiste, mardi 15 décembre à Auxerre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FLMERCQ3J0dWZQVWg4S3lZNjBVWlVQeVRva2w2Q09rR25DM2FwbDNGMkVHYnVybHd0Y19tQTkyZTJFMFYtUV9JYWVVNkk5MHR6YkUxZTN3ZjJjS0wtbE5NN1pMR2IyN2tNYXZlZTc4WkJMcFNXX1pVTXhmQ3JOeEo5OEFKaDZ1ejl5RXlYaUlfY3dTOHZpc0NIM1BQOE1obU9NV3NFMFdCNG9jUlBMTExad2tybkFSUlFQZUgxUlBiUkdZSFhmZmRVMW1LSWx5NkhFeWxyOUh6NG5pSFpEclB0ZWY?oc=5) (L'Yonne Républicaine)
 - [Élections de mi-mandat aux États-Unis : victoire républicaine aux deux derniers scrutins](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVxNXVUS0cyX1VBRG1GMEpybnFBOGhKNmt2VXl3cmRoQlZJa1hOam9lejFCOEc5REhnYzcyUkdieEZ2S1lYZ3I1MGJ5bkVtZ0VEcEJfek84dzU0Rm9xWUNzWVZHV2pqNnppMTMzZEkwUGdfWm5KWXFQUWtlU0g0NlpEcWtXY1NUbU9PNHlzSmxLUFpTVGVBUVFtWE5xQlp5R2JUOUZaNHJBR3BrVTI4ekJmc05Fd0FxYUx4TU1FSlo?oc=5) (RTBF)
 
 
@@ -405,12 +405,12 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 ### Polls and forecasts
 
+- [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [Latest Senate Polls: Midterm Elections 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5) (The New York Times)
+- [Live Results: Louisiana runoff election for U.S. House seats](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSG1ZR1MyaEg1Sm01cUpiZnRMVzZCMlJRZHBlNEtfYTdwZktNNVVRaXlNN2U0MjBHOFhYUHRIQ0VWRnIwVWVfMU93ZGZSNXRoVk1xY3h2eU5USi1pbkZycXdQb1ZTTFZLVFNyZVpuNTgyUWxIMktCc19xMEFib1lHaGFnWUFsbmRCTjN5Uk02NTZUTEZvbWVDSjhLT1I?oc=5) (PBS)
 - [2026 U.S. House Election Results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5) (AP News)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
-- [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
-- [North Carolina U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5) (The New York Times)
 
 ### International students and visa workers
 
