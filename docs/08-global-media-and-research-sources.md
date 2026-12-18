@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-18T09:58:49Z**.
+> Latest headlines refreshed: **2026-12-18T10:13:49Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -276,10 +276,10 @@ _Note: ARD, ZDF and DW are public broadcasters._
 
 **Latest headlines (auto-updated):**
 - [Mit Bibelzitaten gegen Trump: Wie christliche Demokraten die religiöse Rechte herausfordern](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdyOHlyY3BXWlhMRzFoUGhEUDE5b21GUXhqWm94X0VyTHo4UF9oMmt0RF90TjBqcUwyNTl5bFh2Rm5reUttQURuVUVwVndPeXZKTzVaQjBYTUhCeVdBVm5yRzM1Zi1XYUpSLUlTOEgxcU9ETTdJeVVJQldKZDVzdFhYRnk2X1RLbm5qVHdBYnZ0NEhK?oc=5) (Deutschlandfunk)
+- [Nun droht Chaos: Was die Trump-Niederlage bei den Midterms für Deutschland bedeutet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWZSN3FRYXJIYmpJWlRjc0F6X3ZrU0h6NTZnVkppWm1vY1F6RW9sQWdIU0FlYzdHNG5YSWJPWUhvYk1pa0ZzSGlrV29qOTdyLUpGRHVyUDc1bURxT1MxWnJxZllHMnVGWVJackRMV2tpc25OSU9QVDUxaWxJa01Fa0ZmMEZOZ2xZWDFhbG80R0VKdFdJNUg3eUFtOUZEcmdXd252TjVVZ3BkMkF0R3JHYlFQOV9vcU12UTBPZVd3XzQyRFFIZWliT1pHaFl0R2tjZ2YwMA?oc=5) (T-Online)
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [Neue US-Machtverhältnisse - Hoffnungen der Community](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTJKQWFLc2kxM3hyd1VOWFpOMTZIblRlNmJrV1c1RTFUV2U1R1oyWGlVTTI0dHNNYWdnN21nMFp1SWFqRU9JTTNPQVlodldPQ0xHMi1tSFRZQmRkZkI4cXZlVzBYWDV2RkNicVFycUpqSHpNWHRlOVdGZ3FLb3RCcFNrYnBaR2JKbnk5N3lVR1o?oc=5) (schwulissimo)
 - [Trump-Niederlage bahnt sich an: Demokraten erobern Mehrheit im US-Repräsentantenhaus](https://news.google.com/rss/articles/CBMingFBVV95cUxNTjJRR253UUdjSmFHUTlBcjljMV9tTzNwUUNUeFMwWkM4V2NpUlhMTHdnLXQ2QTlITG9KWXpvMWIwdzVXNHE5RDExbzZHRGV5V2lfNnY1ZW9xUEljY0JjYlNHWkJaTWE3Y0d6amRXNVloUTlPaU5PcE1SVEl6ZlFCaHlJcU9PdTNXWkdCclZRR2c1eUs4ZjFmWWEzR213UQ?oc=5) (n-tv.de)
-- [Weihnachtspredigt von Senator geht viral und sorgt für Kritik](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWJxTDdLejFsdlNQOFVOX3dvaWNOXzRLMXVDeVlzWk1nMnFZUmlCMGx0SFBzX21RZGhlYjlpdldkcm1HZU15MjBEbDl0QVhpUi1VZnlyTTk0Z29GaHUzOFh6Z2hETFdLR0paRTQzMTZUdmxtOE9DV0k1NjN2UmQ1UHRXa3pVZ2tTV0c4UVVUd1VUZTNlN2lvWVJqQzRNeV9IMTBnR1hGemR4UmtfTUV1MG5hbXo5ZGFiTkE?oc=5) (Katholisch.de)
 
 
 ## Japan
@@ -415,11 +415,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### International students and visa workers
 
 - [Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities](https://news.google.com/rss/articles/CBMid0FVX3lxTE1nb2VkY3NnMlRlQ01YcnlaNnVMYWR5UjVCRDJEMTNVTC1ZcC1XWEdFbXNJajZCR3BJamsyRjBaQ2dZRV92dEU1eHgxS2E2eU82NGpxcVE3ZzVzV3I5TGo1c3VRaXo5WkNnWnlJREY0OEh6MVhJaS0w?oc=5) (American Council on Education)
+- [Will the Democratic-led US Congress provide Indians relief on the H-1B visa programme?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmd5ZWhGOFFfWGxSTnN4aTBaTnVOd29nMmp6NVRwak0wMVU0dU1fWkNBLUFUQnV5Nk4xQ01ydGlfdlRnVS1GelpVSFhaMlRtV0QxMlFpSzRpNlVNeFhIWWRDU1hmYjdxNm1QVUhzM1BtM1I2WUpzWmdnYjlJdFdfMnliNzdYblo3SVB5YzdOVklMSHhRRENYZFJUZFdiRThpNUVHaDlBMVo0ZS1tOHhhcDZBWlpCaXNyMDNhN1VyR2RFQ3pTMjJuRERHR2JDWXRHN3fSAdcBQVVfeXFMTkJwY3pTV3ZiN2VRN01NcTgtRC1CVDQ5dVpXQ2xaZEVWQzRwOElNYk9jNGpwVWZWUTNlWjlHSHNiam5USTZQSG9XN1laX09weHc5N0tyRGlGbmlWRWR1ZXpQT3BqNDNGSkx2TXA3S1pnOWdLenBRLUdxY1lCU3VmdXc3V0pvTE8tZ0t6S2dJSmN6azY5dXJqb0Q5UllwOXl0YTRWVW1Eb3VkTEpGYXMyNm94MkZiMml2VE1qcnhqQ0pncmo0ekhZdkloMGwwQ3dCYjBzWjNtTDg?oc=5) (Firstpost)
 - [Bush Institute Immigration Agenda Splits With Trump on OPT, Refugees](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDdnVmNWSHNFZGZuelJVZXItVDdMSXZvTVZ2c0tsTGl5V2pYbzRTWDhaZFIxbjNTMnMySjl5SlIzQTNOc2JfREItN3BpQnh3UFpPWHJsc0pIbi01X2VWNExVZFAxUTdqUlNrTWUzcmlPTUZBNTBWbWpTQnJHNDk2UVVITF9RaXhDNmdEXw?oc=5) (immigration-analytics.com)
 - [GOP Congress](https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bkRjNVNHTVRBTnY3S29FTGRBUFU3blBsbnE5aDNHcjZlc3cxMXV0M251dFB2cDFSbXd6dm52aHZSS09PUlhsQUg3dlZkVkJ2bk5oRWRMa0I5cUxKS0NGQzd0Y2NsVWY4STZJSXpB?oc=5) (Chattanooga Times Free Press)
 - [‘US Congress failed to reform immigration’; Congressman Shri Thanedar seeks stable H-1B rules and faster g](https://news.google.com/rss/articles/CBMipgJBVV95cUxQaDlfdzJSellNYkhhQlg2Zk9XV0lqMml6MGtpVFYtbW9JWlJwaEo3MFdMWVFDeEZPdmVSU2RsNzhzYlhuLXd6bnlMUDVRWFYwR1RLN05vTzRvd19nVjkzLVNOMU8yUDZDMDQ0VGhoajM5MVJnQ1k5UDVVQ3p4aDVYN19ZM2F2aHZnVjhnWnplVHI1cnhWRlBfandZSEVnOUZBSnYzZjdELTF0d01XSGR3ZXl2Y0h2cGpXcG1LRWloM3RsV3VGUEJNNUFDU2lzeFdDUGczV08zUUIyMmgwZkxSYU1nSFp5X2hkY2psWE5HRWw4ZUFaaGVGaFlNVFJBNlNiUXdPb1FLUGwza0VVdXZMLTBmeFNiNU5ZSlFIQ2UxNGRwRVh4VkHSAasCQVVfeXFMTm56X2VITUxhc2xJdkV2WHRSYllkSDMzb3ZzeGdrc3FqbXMzMWNFWTZjZnY2MEo1VE82OTFyMTREeUJTSzQ3ek1wT3VrbmFCbE52VVBpbG5VclFmOHJqMFdWLWhRR2VPWl9XMjZKczhJUmhVMkYwM3B3Vjc3MzJ6MDhkR2Q3YVNwZ2RheEdZbndKRDJNNDlhOWQyZjM5UzQ5VGNCRnZycGVseExqVGE0ZWpKSzdGUWJZcFdULVZBbzNubHotQklqbG42QlBDMVJZQjB1S0luVXdkcVdTQTRDX1RTY01XWmVKRk1NR2NKM0xYU1hlU1ktQ3JqUDIybGNHLXhSb3FHOUNibWRNdURkREdYV0lFM2g3a0RFSEk1Z2lLaEM0RldHTEQwTXM?oc=5) (The Economic Times)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
-- [Vance H-1B Remarks Tell CEOs Trump Has Won the Immigration Debate](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXh1Rl9VblVjZGJJZGN1dkJ0SEtHM2tmWm1fRkwwS1NXRVRKTU5UeVhEMlhDTEVGc3RpWmg2SkJIR2Q1eU9JUFNiLWpjU2ZINEY2eFZxa0wxN1REMUotUWtoSWNoeC11Y3RwRUJFQ2QyTWFEeEFUbjZhMGw1aS1jMnR3?oc=5) (immigration-analytics.com)
 
 ### Census and election data
 
