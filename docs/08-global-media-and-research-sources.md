@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T04:35:29Z**.
+> Latest headlines refreshed: **2026-12-19T04:45:28Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -97,11 +97,11 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 **Verified 2026 midterm coverage:** [CGTN: Voters focused on economy, U.S. global conflicts ahead of midterms (May 1, 2026)](https://newsus.cgtn.com/news/2026-05-01/Voters-focused-on-economy-U-S-conflicts-ahead-of-Midterm-elections-1MMcEg8ZI2Y/share_amp.html)
 
 **Latest headlines (auto-updated):**
+- [2026美国中期选举](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc3N2QVYyT29uVHh3OUJoQUF1dUgtUjhEOUZRaVJ4bHZLWmwyeWV5VFFqZktxb3p3cVFvNXVQLXBvSWlRQzlTS2Fua2wtc3U1V0hTSzZwLXJHRXNKUUE?oc=5) (美国之音)
 - [美国中期选举余波未平 石油行业高管担忧能源政策转向](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2eEtkZWFjcXo5NmdzUllzMVQta3pFYzlYeEc1RmdlSFFCTjc0QXk1RzJGdzFOTlhqY3RnbnZIaEZrYjltbndQMA?oc=5) (财联社)
 - [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1BabGVpeVM3S1hIMEd6UDFZdDdpX3o2bGJwYXN4OXd4dV9WZnpRZ3l5RVA3ZG5ReW1rbHpDV0dPc3V0VllDVXF3S2hhaVNTMFlweTNlcTE1LUlkYk5hb05kMUdMWXpv?oc=5) (中国新闻网)
 - [G20之美国观察｜中期选举后MAGA影响力已过巅峰，美国政治或向温和方向演进](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91V0Vpa3B6czgzOC1zclc2QnY5Z0Nka28xTjdYWE5pYXRKTkxNS1R0NzJ5UmFBYmxwMnkyZnFrSzJQMnpkUHNXazRqS0JROV9MWVA2YUZIZ0N2MVU2SW1TQQ?oc=5) (ThePaper.cn)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
-- [美国中期选举或重塑黄金避险逻辑：政治僵局能否成为金价反弹的催化剂？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOUpwX1dSX0dkZTJLZll5VnpJcFh5cnRQM0RfZ1Q1NFJiVXpZcWItLTdHM21RNVZBdzRaWS1WN1VMOWhaY3NjVERlQ1J4T00?oc=5) (金十数据)
 
 
 ## Indonesia
@@ -344,10 +344,10 @@ _Note: Mix of public (BBC, Channel 4) and private outlets across the spectrum (G
 
 **Latest headlines (auto-updated):**
 - [Ces deux dernières victoires républicaines clôturent des midterms ravageuses pour Trump](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczRDNHhNN3JSNG9IQnlnSm1WSzh3bF82My1CYVg1YXRPRVp5OEpRZW95ZHVBR2lNbTlQTWdFTC1JcTg0MDEwc1J4SU9GUTBNM0xQaHJYNF9MMHJuNjNFX1laeUo0eXNaWFZhMlBzMWx1LWkwTGstbWZZRldnX1c5TXFSNndQVkhXTDVWU211a0tmMUZQNnI1LXRWNlVSc3ItcEdqV1BTQlo1TEJ2ZmhQLVhRd2NOVDJLb2VKN0RKRkFFR0xDci14M3dZd3A4ZkZWcEZvdmJxeDFkTTdyVDExZlJEN3Z4aFFTZlJ5SWwzdEN5Q2c?oc=5) (Le HuffPost)
-- [Mi-mandat américain : vers une politique africaine plus volatile ?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFk2UDVndVhka3Q1TGV4THlSNmFodXY0ajNMbkVEeVUzbkRaeERIX2V2MEFJY3RlaGdnZVowQUJiNjMzQzdHYng5SXhSZUphd09obFpoM3lQZHhwaUFUaGp0Sk5vRzE5X3Utdng4SXF6YVlReWhZaDBpNWZXaW5kQzQ2ZGtyZ2xkZ1R4dkd4NGQ3NzZydTNLZm94enQ2LUFPUU96TGJOUm04d3M?oc=5) (ISS Africa)
 - [Les élections de mi-mandat aux États-Unis vues par un spécialiste, mardi 15 décembre à Auxerre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FLMERCQ3J0dWZQVWg4S3lZNjBVWlVQeVRva2w2Q09rR25DM2FwbDNGMkVHYnVybHd0Y19tQTkyZTJFMFYtUV9JYWVVNkk5MHR6YkUxZTN3ZjJjS0wtbE5NN1pMR2IyN2tNYXZlZTc4WkJMcFNXX1pVTXhmQ3JOeEo5OEFKaDZ1ejl5RXlYaUlfY3dTOHZpc0NIM1BQOE1obU9NV3NFMFdCNG9jUlBMTExad2tybkFSUlFQZUgxUlBiUkdZSFhmZmRVMW1LSWx5NkhFeWxyOUh6NG5pSFpEclB0ZWY?oc=5) (L'Yonne Républicaine)
 - [Élections de mi-mandat aux États-Unis : victoire républicaine aux deux derniers scrutins](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDVxNXVUS0cyX1VBRG1GMEpybnFBOGhKNmt2VXl3cmRoQlZJa1hOam9lejFCOEc5REhnYzcyUkdieEZ2S1lYZ3I1MGJ5bkVtZ0VEcEJfek84dzU0Rm9xWUNzWVZHV2pqNnppMTMzZEkwUGdfWm5KWXFQUWtlU0g0NlpEcWtXY1NUbU9PNHlzSmxLUFpTVGVBUVFtWE5xQlp5R2JUOUZaNHJBR3BrVTI4ekJmc05Fd0FxYUx4TU1FSlo?oc=5) (RTBF)
 - [Les élections de mi-mandat aux États-Unis : comment poursuivre sur cette lancée ?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWk9OQkk1emhsZWlaSlhaaXNfLUtuZzFjUnNTQ1hQTzBvREs1R29EOWxhcVNoekx3WDhuY2ZUdGE0U0djWVB2eGVqWm1INW9NZzRqbXdJZ2YwcElRalZfSGRqSlY1WE1RUjBkeG9TQ3JtQ3RNMUo2T3VyQlFrdWliWkFFLVhLdjVtVU9HOFFYVkxvYkRZS0FCazB5TWJXd3ZEbTlLUmpfSGRYQQ?oc=5) (Presse-toi à gauche)
+- [Aux États-Unis comme en Europe, le coût de la vie a été le moteur des récents basculements électoraux](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3Y5OERYR2dETUtSNVZEOHF3dVpaQ3QwOFBzVlRLMTlCdDkwNTM4eU53MUx1ZFJ0Vk9pMmlsazk4S1BGX1Z1b05SeGg3Z19VQTk0N3dyVjFpT3pRbHF3Sm1ydUdWcXkwZGc2NWZ1TXZGUDFEeFpqT1ZyeGdpWTVxWUxmUnNaWktNbDJkQUpEUEJoV1VuM0lLZWFWQXZMM3B4SC1wQlhzb2Y1Q3Ztbkx0M00wUWl4Rk1VRG9nVXNpdWhzWjExRDJvYXlLcjRaY09L?oc=5) (The Conversation)
 
 
 ## Italy
