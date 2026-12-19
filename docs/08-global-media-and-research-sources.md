@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T03:20:29Z**.
+> Latest headlines refreshed: **2026-12-19T03:35:28Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -77,7 +77,7 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [US Midterm Elections में हार के बाद अमेरिकी राष्ट्रपति Donald Trump ने SAVE America Act को लेकर US Senate पर निशाना साधा। Trump ने नाराजगी जताते हुए कहा, “You gotta do things!” देखिए उनका पूरा बयान।
 
 #DonaldTrump #SAVEAmericaAct #USSenate #MidtermElections #USPolitics #TrumpSpeech #USElections #RepublicanParty](https://news.google.com/rss/articles/CBMioARBVV95cUxPdUU4cEpLUmVvMm00T2RYY2ZBdjl5d1hkWlhNWElLdkdwd3RCT1FyQXZoVnZBeFRCS0toTTgyTGpyWHpDWEJLbnYwY0JjM1lOUlN1MFp1ek56RnpNVG1sVjhzVU8xT292SUtVOFRPbmRaRFFISGNySEdPc0tlb1Biem5mS0ZCdVNpaWJYT3VhZnh3cjZzdDJEQ3gtNlRsaWMzV3VpQVdiM3plVEVEX0pBNWJ0ZlRtMVU4NURYdnVIMEcwM0ZQaW10MEd3QzlwdHJnYWk3QkttNHZjYWM2eFB5MW1QQXhUZFpGSFV5TjA3VVFUOElHaHZ2SVJSeUdkOWxTN0cyLXpNX09ja2VxUkJxbUQta0M0Mnpqd3VpSXNoWTBmS3VDYzdMbWFZem10ZGZBYXY1VlZqMFJFekUzMXNaVG5QMHVjUG1yeUMtMENXckthM3FMdS01clV5V1pidmpwQ01hMmQwLWhsR3FlMmJIYjFQREIyNGFleC1KM3kzdGNNa1JDMzhHWE5MeE5NYS1UY1Zzb1V6WTJnWFUyempNRUEwWC01OWJubXY2YmtoVUhTcGtfV2hsT1FiY1dLSDY3WnlrUmNsUHZfWmpTNHg2UXVxVjFMYXRsa2djZEQ5a3NVRUZlYXdBODBVOHc4ZTZBRF9IN3VhWENoa0tjQ0RkN3J1ckRPZFByQ0pFSDBFUlRVajNPSGh2SzdfMm9Ucjkt?oc=5) (Facebook)
-- [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
+- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 
 
 ## China
@@ -277,9 +277,9 @@ _Note: ARD, ZDF and DW are public broadcasters._
 **Latest headlines (auto-updated):**
 - [Das gespaltene Haus: Was verändert sich nach den US-Zwischenwahlen?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjlvRlBsaG12Q1VqTllJU1NUdTVhMFZwYjVNci0wTkNWZEd2U3lUWUpCWDhaZzN5Q3dXVFJLR1RSRWVXYnBDR2M1WklSWnFXa2pkVk1ETm1VSTl1STFuek5TWGNUemlFV1A3T1BINWFJeTFDYW1KTUhFOEh4MHYwbi1wNERqMXZ4LWZTRVdscmFPSlBzNUFZLTEyWnVFVllGeHVQRklWbFY?oc=5) (SWR)
 - [Mit Bibelzitaten gegen Trump: Wie christliche Demokraten die religiöse Rechte herausfordern](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdyOHlyY3BXWlhMRzFoUGhEUDE5b21GUXhqWm94X0VyTHo4UF9oMmt0RF90TjBqcUwyNTl5bFh2Rm5reUttQURuVUVwVndPeXZKTzVaQjBYTUhCeVdBVm5yRzM1Zi1XYUpSLUlTOEgxcU9ETTdJeVVJQldKZDVzdFhYRnk2X1RLbm5qVHdBYnZ0NEhK?oc=5) (Deutschlandfunk)
+- [Nun droht Chaos: Was die Trump-Niederlage bei den Midterms für Deutschland bedeutet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWZSN3FRYXJIYmpJWlRjc0F6X3ZrU0h6NTZnVkppWm1vY1F6RW9sQWdIU0FlYzdHNG5YSWJPWUhvYk1pa0ZzSGlrV29qOTdyLUpGRHVyUDc1bURxT1MxWnJxZllHMnVGWVJackRMV2tpc25OSU9QVDUxaWxJa01Fa0ZmMEZOZ2xZWDFhbG80R0VKdFdJNUg3eUFtOUZEcmdXd252TjVVZ3BkMkF0R3JHYlFQOV9vcU12UTBPZVd3XzQyRFFIZWliT1pHaFl0R2tjZ2YwMA?oc=5) (T-Online)
 - [Midterms 2026: die Resultate der US-Wahlen im Überblick](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pNdUFfZ2dHR2xfbExUZEJlOTkzVW1UaF80c0UwNEl5ckUxYzgwRVk3dEoybV9naHd3c19ndGYyUzhxNm5IY0g5Tm9NeE9KclVfb2sxYVFreWQyZFVkTF9Za1J1bXhxRm8tSU1XODBCT0t1bG1KaHo4R3FlN0xuU1NSYkQzYTh3cXRmSkNsWWo4enNnLVcxR3VObUd4VzY3ZEE?oc=5) (NZZ)
 - [The Drama Unfolds: The USA’s November 2026 Midterm Elections](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUVnUHpfaktzS01DaWtmUi1GWEw5b2xhdlJYRFVNVjF4T1B3N0psb3RsMFIyYkdpa1BYbzdrRmhaa2ExQklEOVdBdnZOQzFBXzZ3djFzRzFlQXR6MnBWbGpTTjl5TWdwVUhKRVJsSUVuYVBxRERTVHlPZ3ZuelZVYnZPYzlhSHJ6NUY2Mk5mZjM?oc=5) (Die Augsburger Zeitung |)
-- [US-Senator Talarico: Man kann nicht Jesus anbeten und wie Herodes handeln](https://news.google.com/rss/articles/CBMiigJBVV95cUxQSGxmZXRjem1mRlM4STRndzBCMzducXF1TVZ1WGdfUms4bnktZVdCZGhMSHJlaWNKMDVFOW9uM2M4Z1BGYURvREtGN1d4THE2clNvZWwxMEVGTDVBTUJKZkU3RmNtWGN5QWM1TkRFZXR4US0yeWs2a0RJZlpUU1MtQ3liRU9WakZQNzlxcHl5SHFrZXpObGY5ekZHd3hIclBFOFdjTTI3VFdwQ2FsM2t4amZpRk9jalVXWkpCVlZYUnMtd2oxMEtlV0dhdUpkTC1sUkxid180NFVxa3djdDd3OU9KSXRTNDg1YV8xeVZYV3pIS3BLdUVwaVJHQzlKRXNiQTBwbk9RTEZEdw?oc=5) (Kirche-und-Leben.de)
 
 
 ## Japan
