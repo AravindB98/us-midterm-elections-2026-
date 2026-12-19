@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T09:51:00Z**.
+> Latest headlines refreshed: **2026-12-19T10:06:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -414,12 +414,12 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 ### International students and visa workers
 
+- [This Week in Immigration: December 18, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
+- [Will the Democratic-led US Congress provide Indians relief on the H-1B visa programme?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmd5ZWhGOFFfWGxSTnN4aTBaTnVOd29nMmp6NVRwak0wMVU0dU1fWkNBLUFUQnV5Nk4xQ01ydGlfdlRnVS1GelpVSFhaMlRtV0QxMlFpSzRpNlVNeFhIWWRDU1hmYjdxNm1QVUhzM1BtM1I2WUpzWmdnYjlJdFdfMnliNzdYblo3SVB5YzdOVklMSHhRRENYZFJUZFdiRThpNUVHaDlBMVo0ZS1tOHhhcDZBWlpCaXNyMDNhN1VyR2RFQ3pTMjJuRERHR2JDWXRHN3fSAdcBQVVfeXFMTkJwY3pTV3ZiN2VRN01NcTgtRC1CVDQ5dVpXQ2xaZEVWQzRwOElNYk9jNGpwVWZWUTNlWjlHSHNiam5USTZQSG9XN1laX09weHc5N0tyRGlGbmlWRWR1ZXpQT3BqNDNGSkx2TXA3S1pnOWdLenBRLUdxY1lCU3VmdXc3V0pvTE8tZ0t6S2dJSmN6azY5dXJqb0Q5UllwOXl0YTRWVW1Eb3VkTEpGYXMyNm94MkZiMml2VE1qcnhqQ0pncmo0ekhZdkloMGwwQ3dCYjBzWjNtTDg?oc=5) (Firstpost)
 - [U.S. Senate Could Still Opt for One-Year Farm Bill Extension and Address Existential Health Issues in New Congress](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbG9LTjNOcFF0aVp5Q3RaMTFYV1c5Mjg3TjYzamNHQV90REk5UTY2Yi1KZHZwVnRfZElVOGkxRUNaUE4zTUtNN0tfU1ZwLVdmMWJ3emxMS1BXS2F3T1FXRE5BWDlVZ0NzaEI5TDRKT0tvUkFNbFRuMzMzb2F4VTVrcGpXZHdhWTdIdGdsZEFleXUxWTF1SGh3ZDFXQTFNbmFBV3pPTDR1c1JvZ1NfaEo4ZGszbUVvdWtKeFhMaFpqQW9TQmZqbTV6b29qV3J1TTJaNVdFU0hVcjNCTGRURjh1SlU4eE1sNy1rVEVkcm9JenBDVjhLWk10eQ?oc=5) (Beyond Pesticides)
 - [GOP Congress](https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bkRjNVNHTVRBTnY3S29FTGRBUFU3blBsbnE5aDNHcjZlc3cxMXV0M251dFB2cDFSbXd6dm52aHZSS09PUlhsQUg3dlZkVkJ2bk5oRWRMa0I5cUxKS0NGQzd0Y2NsVWY4STZJSXpB?oc=5) (Chattanooga Times Free Press)
+- [Vance H-1B Remarks Tell CEOs Trump Has Won the Immigration Debate](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXh1Rl9VblVjZGJJZGN1dkJ0SEtHM2tmWm1fRkwwS1NXRVRKTU5UeVhEMlhDTEVGc3RpWmg2SkJIR2Q1eU9JUFNiLWpjU2ZINEY2eFZxa0wxN1REMUotUWtoSWNoeC11Y3RwRUJFQ2QyTWFEeEFUbjZhMGw1aS1jMnR3?oc=5) (immigration-analytics.com)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
-- [Education Department Announces New Round of Negotiated Rulemaking for 2027](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2txeWs1ZVp2MjdUYlJ4dGxPbjNQRG1uaWg1elpRcVUxeXZ4V2xhRk10SVh4aUFyOWdjbDRmTkNrTjJwU3BFbWEtOTAyRmZmWWY3ekhWZU5JblhUSU84bzUtRGtXLVR6NkdpcDFmMkEzczc1WGdEbGhiZU9mY0gxTDFTSW94LUstT3NTOFFiVnVPT2RyMEVJbUFmSlo?oc=5) (American Council on Education)
-- [This Week in Immigration: December 18, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
-- [Departing Congress after 40 years, Pelosi says she chooses to ‘just ignore’ Trump antics | CNN Politics](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0lYZ1pyVkJtb1hOejNNdzA4ZUNid0NUS1ZTRjBsM1czTnBBVGRYVHNhdko3UW9mbHp1a0ptT2d6Y3ExQU5laGUxVUhSb1dJNmJCbUxhTVFweW9QaGhuUkotUzVpcnlYd25OeE9IY2xGRXlpVlpKN01qcU1xMUpBOG5udE0?oc=5) (CNN)
 
 ### Census and election data
 
