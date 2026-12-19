@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T09:06:01Z**.
+> Latest headlines refreshed: **2026-12-19T09:21:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -209,8 +209,8 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 **Latest headlines (auto-updated):**
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
-- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
+- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 
 
@@ -425,10 +425,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [Nation's Net International Migration Hits Historic Low](https://news.google.com/rss/articles/CBMingFBVV95cUxOd0sxLUFmM1R1aENia3NBM2sxSmNFd0JGTjg4SktXcXZ5NkJOeDA0VVhuY0JObzJvYkM3WS1ETGJsOHgyOEZnRVJ6THFEZ21TdU9jZF83T2JadWFndEVSSTNjdF9aT2doR1B6eXhnSHNXTUFZY3hHNGZSbnQ2MkZEbXVZWTM4VGtNanRPbEpwMkRDelhaM1RNSmtTVVhTZw?oc=5) (Census.gov)
 - [How Americans Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
-- [Midterm voter turnout beats 2022 in Wyandotte County, sets record](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5) (The Kansas City Beacon)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
+- [Midterm voter turnout beats 2022 in Wyandotte County, sets record](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5) (The Kansas City Beacon)
 - [U.S. population growth slows sharply as 17 states and Washington, D.C. see declines](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZERJNzBnVnpJdXVZeVJRbHhkSXpzZEQ0aG1Id2F1dUZHS01ZaWlOOURUOFBhSkhBdkpvdzRuNXFGRzVybUpEOHVKVmNDaVl6RHIzZGV6RDk2RUJqeFFBc21QcnBjX1JKMW9ucjhJQ2RENXIyOC1WaVdMNS1wT1hHWjJ4cWMxRzc1NkY2bXJadW5uTmZGTmNvZmVZVzRLYXpma3ZmdzU0SWU0c24ycGFpdzc0UnJyYU5JMHZhZGVFVQ?oc=5) (Michigan Public)
-- [OLC’s Unconvincing Effort to Facilitate the Unlawful Exclusion of Millions of Foreign U.S. Residents from the Census Count](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHNaOEcxRjdSSHloam82Wk9zc3dnUTRpVWp1aUxXaUJLTV9QX0NRRDZ1R1FReWg3UFg5aWxxUk9RdzVyeXRHTHdZRDdBcnN4Q2Y5M2VORHVMZXQtdnFiVV9WUVVQaUphUU1oa0I3QUdoRGJfZk1PTENreVA1M0cxVG00NUZKVXcyay0wbg?oc=5) (Just Security)
+- [Stocks Under the Trump Administration: What Drove Markets in 2026?](https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5) (U.S. Bank)
 
 ---
 
