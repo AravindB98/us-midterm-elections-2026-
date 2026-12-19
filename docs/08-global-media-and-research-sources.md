@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T12:36:32Z**.
+> Latest headlines refreshed: **2026-12-19T12:51:32Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -74,8 +74,10 @@ _Note: Heavy focus on H-1B, OPT, green-card backlogs and Indian-American candida
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 - [Will Trumpism Fall After US Midterm Elections?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHdzRUoweGRQTEp0R0tyLWN2NHk5aDNoX1NfN0U4VnBZQU00X0k2Q01aOGd5T2MxbFc0VWhfbXJZa0owVkkydzdZcXVidlZlbTZJTDRPNld6MmxqYnd2XzI2c3NRcGZDUDNlYVlIdEhtVm9JZFFwc2NHNVVDbDIwQzVYX3F6SVhySWVsdnZTN3hFZEZaT2FhUF9R?oc=5) (Fair Observer)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
-- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
-- [US midterms 2026: live results](https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5) (The Economist)
+- [US Midterm Elections में हार के बाद अमेरिकी राष्ट्रपति Donald Trump ने SAVE America Act को लेकर US Senate पर निशाना साधा। Trump ने नाराजगी जताते हुए कहा, “You gotta do things!” देखिए उनका पूरा बयान।
+
+#DonaldTrump #SAVEAmericaAct #USSenate #MidtermElections #USPolitics #TrumpSpeech #USElections #RepublicanParty](https://news.google.com/rss/articles/CBMioARBVV95cUxPdUU4cEpLUmVvMm00T2RYY2ZBdjl5d1hkWlhNWElLdkdwd3RCT1FyQXZoVnZBeFRCS0toTTgyTGpyWHpDWEJLbnYwY0JjM1lOUlN1MFp1ek56RnpNVG1sVjhzVU8xT292SUtVOFRPbmRaRFFISGNySEdPc0tlb1Biem5mS0ZCdVNpaWJYT3VhZnh3cjZzdDJEQ3gtNlRsaWMzV3VpQVdiM3plVEVEX0pBNWJ0ZlRtMVU4NURYdnVIMEcwM0ZQaW10MEd3QzlwdHJnYWk3QkttNHZjYWM2eFB5MW1QQXhUZFpGSFV5TjA3VVFUOElHaHZ2SVJSeUdkOWxTN0cyLXpNX09ja2VxUkJxbUQta0M0Mnpqd3VpSXNoWTBmS3VDYzdMbWFZem10ZGZBYXY1VlZqMFJFekUzMXNaVG5QMHVjUG1yeUMtMENXckthM3FMdS01clV5V1pidmpwQ01hMmQwLWhsR3FlMmJIYjFQREIyNGFleC1KM3kzdGNNa1JDMzhHWE5MeE5NYS1UY1Zzb1V6WTJnWFUyempNRUEwWC01OWJubXY2YmtoVUhTcGtfV2hsT1FiY1dLSDY3WnlrUmNsUHZfWmpTNHg2UXVxVjFMYXRsa2djZEQ5a3NVRUZlYXdBODBVOHc4ZTZBRF9IN3VhWENoa0tjQ0RkN3J1ckRPZFByQ0pFSDBFUlRVajNPSGh2SzdfMm9Ucjkt?oc=5) (Facebook)
+- [Views on the Trump Administration’s Health Care Policies - Health Care in the 2026 Midterm Election](https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0wydDRjN0V3anlweWxvMDJTbU5fQXlMU3V4LTdRd0lXMGN1X3V6T19IU0syTF9FNXhnRzljbFR2cGNvc19TY2ZYT1I4cTlkaE1HRTd5cS0zOEJSbVVoeUxqcWFEUGV4dkhndlBmZE1MOE1iVUsweHlWc25hWUNpOGxn?oc=5) (KFF)
 
 
 ## China
@@ -189,7 +191,7 @@ _Note: Coverage often links US politics to tariffs on Brazil and Brazil-US relat
 - [Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGFEMkpuaUtJcW93aXR4MGVjRk01WVBuUGcwLWhpRVhISVA3Smx0QTRjWC1OQU05VE9oUVNSTWhoSTI1eVNPblgteDdGUnNFRTBteHJ2ZXM3YmhZQTVZY0hOTWtSTS1lTkNrNTJEaVFqdmdUWjBETVFnUzVaZWczUWxPQXNWWE9ZOXZDMkFxYXBxcjB1dWt1MEJrQ01GQUQzUTlmZDQ3Mjg3SV9JU2JEaFEyTTRURnNoS3MtZkkzUHh5eTg?oc=5) (Jovem Pan)
 - [EUA: Republicanos ganham últimas cadeiras das eleições de meio de mandato](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTQ2QktXaWwwQ24xb1B6M3ExcU9jR2Zja01aR1ZsSFpLZ3ZVVExTLS1xb1Y3WUdjWHdiMTJ5TnRRTW91ZE5qMmVxbWZGX2tMWDVjZUdhWktzdjRXWmRkQm9TQktxZ29aVVJoYWJHSVBlVmd0RU9YSFE2YUl1c0gwUjMxNzN3TE1lSHQ1MlZudHAxV2hsb0xHSmVyLTVhaHZCWWJXem9QOGY?oc=5) (Metrópoles)
 - [Trump reúne líderes mundiais no sul da Flórida para cúpula do G20](https://news.google.com/rss/articles/CBMixwFBVV95cUxQS19mT1R2Z2Z6aG5aRTJOaXdZcWZlckZTeXpWMHFuTWR1dGppS2tLZ3hfS2xmZDFPQjJfeExTbW9uRTRzRWkzZU85OVQ4dmpzdllxejRuOUp5T2t2UmhteXhZX0FXTkRFNDhrXzdpWWlYOTNBaVlXVGQzcU9lTEI0ZVRqbHdBSmZmakd0TjJoTXlheGl1OTNpbnYtUENUWkk4bTBrZklfZTJwSDRyVldOWTVOQVFqZk5BZDVzc3pjUXBWbDhRZGhn?oc=5) (Agência Brasil)
-- [Investigação sobre candidatos com mesmo nome no Alasca termina sem evidência de crime](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGFsZWt6eWwzQnp5X1lDOVI2cm5ZTFpiTjZpVmtnUVE5THB3dG5aUmwxWGQ1R0dkUE8xZ1NHTEM2eTZGdkdLR28wdmlJYWM4aEEwY09DR2VneFBlbllCcGFIbktNR0cxcDZlQnZzZHVwUWVaV2ZEdHp0ZXQzdTZLeGhIZnY5dl9uY2JwQzFyb2llbWJGVGZhcndlT0JrZWFyc3hBMkpHNnZ4Vy03XzhaZ0FWWnYwU3V4MWJKOTVOSVRpeE4yaGlvcnlKYWFacWhC?oc=5) (Folha de S.Paulo)
+- [Nossa mensagem de fim de ano | Heinrich Böll Stiftung - Rio de Janeiro | Brasil](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSUE5dWl5RnoyVWJqLU9LTVQ1SXhLVlRKNVhha1N5dlE0bFJNcG9GZmpTb0hJTWZELXJWaXdsOHc2R0tJeGI5WTl1YVpCOVZublB4SU9remY1NThLekdFS3BQeTAySGNMR0Q5ag?oc=5) (Heinrich-Böll-Stiftung)
 
 
 ## Bangladesh
@@ -404,11 +406,11 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 ### Polls and forecasts
 
 - [Latest Senate Polls: Midterm Elections 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5) (The New York Times)
+- [2026 Midterm Election Results: Senate, House and Governor Races](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5) (AP News)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
 - [Montana U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkJha2xvY1JodndZRHhqZ2t4SGphOGVzZ1M4WGtFZFJPczNoRWx1X040UHRpVk5vVFVlZkRfZkIxaENBZFRwWGdTbjEtY2VhNVJhWVJ2Z0taNXZIeVpKTXRaTkxiRzg3RHJqanA0OGE1dEM1MkptUlZUM0dpWExhYmo3Q0NHNk9uRHVuaw?oc=5) (The New York Times)
-- [North Carolina U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5) (The New York Times)
 
 ### International students and visa workers
 
