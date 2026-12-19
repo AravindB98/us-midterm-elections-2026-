@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T01:35:29Z**.
+> Latest headlines refreshed: **2026-12-19T01:50:28Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -48,9 +48,9 @@ _Note: Mix of commercial networks (left-, right- and center-leaning) and public 
 
 **Latest headlines (auto-updated):**
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
+- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5) (Toda Peace Institute)
 - [What Happens After Election Day? Canvassing, Certification and Seating Members of Congress](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjNpalAxODQxWC1xYldwdjVTNEtvcVNvOUZYZV85b1JsdVRwdnhHOVpWOGhGb0dacnRMamV1VThfUUQwU3I4NVh1X0xSZzg3YTRFZ3J6OUx0ZmdxTUlPV010dl9yNEtWR3Z4LS1ENkN0d0hJWEVVSE5WblEzeXFLQlZ2MHRuanNTVFJLdWpIaG9mTmNIRWctdEsydFZ6cGtpOHk1akQ5WnRtTW9kQW1tUzhzX3BhZThFR3c?oc=5) (Campaign Legal Center)
-- [14 Numbers That Tell the Story of the 2026 Midterm Elections](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHE0dU9ueUpzZFVZWnQ1WWxMSjVzeXdmamUyWFhWcXJlU1NrbkFQUE92cFp4M21aaEc0ZnY1cmlfUWVsX004aEJYeTlyWUFoYk12ZjdRV3hPMnFoMkpHdXExT1A1ejgwOUNfSXdtZ0JkbWNTMmYzeDlxR1dDMGwtd3Z1aG5hNk5LR0pGMA?oc=5) (The New York Times)
 - [U.S. Midterm Elections Augur Oversight Shift](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5) (Arms Control Association)
 
 
@@ -416,10 +416,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [This Week in Immigration: December 18, 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5) (Boundless Immigration)
 - [Will the Democratic-led US Congress provide Indians relief on the H-1B visa programme?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmd5ZWhGOFFfWGxSTnN4aTBaTnVOd29nMmp6NVRwak0wMVU0dU1fWkNBLUFUQnV5Nk4xQ01ydGlfdlRnVS1GelpVSFhaMlRtV0QxMlFpSzRpNlVNeFhIWWRDU1hmYjdxNm1QVUhzM1BtM1I2WUpzWmdnYjlJdFdfMnliNzdYblo3SVB5YzdOVklMSHhRRENYZFJUZFdiRThpNUVHaDlBMVo0ZS1tOHhhcDZBWlpCaXNyMDNhN1VyR2RFQ3pTMjJuRERHR2JDWXRHN3fSAdcBQVVfeXFMTkJwY3pTV3ZiN2VRN01NcTgtRC1CVDQ5dVpXQ2xaZEVWQzRwOElNYk9jNGpwVWZWUTNlWjlHSHNiam5USTZQSG9XN1laX09weHc5N0tyRGlGbmlWRWR1ZXpQT3BqNDNGSkx2TXA3S1pnOWdLenBRLUdxY1lCU3VmdXc3V0pvTE8tZ0t6S2dJSmN6azY5dXJqb0Q5UllwOXl0YTRWVW1Eb3VkTEpGYXMyNm94MkZiMml2VE1qcnhqQ0pncmo0ekhZdkloMGwwQ3dCYjBzWjNtTDg?oc=5) (Firstpost)
-- [U.S. Senate Could Still Opt for One-Year Farm Bill Extension and Address Existential Health Issues in New Congress](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbG9LTjNOcFF0aVp5Q3RaMTFYV1c5Mjg3TjYzamNHQV90REk5UTY2Yi1KZHZwVnRfZElVOGkxRUNaUE4zTUtNN0tfU1ZwLVdmMWJ3emxMS1BXS2F3T1FXRE5BWDlVZ0NzaEI5TDRKT0tvUkFNbFRuMzMzb2F4VTVrcGpXZHdhWTdIdGdsZEFleXUxWTF1SGh3ZDFXQTFNbmFBV3pPTDR1c1JvZ1NfaEo4ZGszbUVvdWtKeFhMaFpqQW9TQmZqbTV6b29qV3J1TTJaNVdFU0hVcjNCTGRURjh1SlU4eE1sNy1rVEVkcm9JenBDVjhLWk10eQ?oc=5) (Beyond Pesticides)
 - [Bush Institute Immigration Agenda Splits With Trump on OPT, Refugees](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDdnVmNWSHNFZGZuelJVZXItVDdMSXZvTVZ2c0tsTGl5V2pYbzRTWDhaZFIxbjNTMnMySjl5SlIzQTNOc2JfREItN3BpQnh3UFpPWHJsc0pIbi01X2VWNExVZFAxUTdqUlNrTWUzcmlPTUZBNTBWbWpTQnJHNDk2UVVITF9RaXhDNmdEXw?oc=5) (immigration-analytics.com)
 - [GOP Congress](https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bkRjNVNHTVRBTnY3S29FTGRBUFU3blBsbnE5aDNHcjZlc3cxMXV0M251dFB2cDFSbXd6dm52aHZSS09PUlhsQUg3dlZkVkJ2bk5oRWRMa0I5cUxKS0NGQzd0Y2NsVWY4STZJSXpB?oc=5) (Chattanooga Times Free Press)
 - [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
+- [Vance H-1B Remarks Tell CEOs Trump Has Won the Immigration Debate](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXh1Rl9VblVjZGJJZGN1dkJ0SEtHM2tmWm1fRkwwS1NXRVRKTU5UeVhEMlhDTEVGc3RpWmg2SkJIR2Q1eU9JUFNiLWpjU2ZINEY2eFZxa0wxN1REMUotUWtoSWNoeC11Y3RwRUJFQ2QyTWFEeEFUbjZhMGw1aS1jMnR3?oc=5) (immigration-analytics.com)
 
 ### Census and election data
 
