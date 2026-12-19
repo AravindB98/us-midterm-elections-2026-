@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T07:06:00Z**.
+> Latest headlines refreshed: **2026-12-19T07:21:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -97,8 +97,8 @@ _Note: Most mainland outlets are state-owned or Party-controlled; read them as t
 **Verified 2026 midterm coverage:** [CGTN: Voters focused on economy, U.S. global conflicts ahead of midterms (May 1, 2026)](https://newsus.cgtn.com/news/2026-05-01/Voters-focused-on-economy-U-S-conflicts-ahead-of-Midterm-elections-1MMcEg8ZI2Y/share_amp.html)
 
 **Latest headlines (auto-updated):**
-- [美国中期选举余波未平 石油行业高管担忧能源政策转向](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2eEtkZWFjcXo5NmdzUllzMVQta3pFYzlYeEc1RmdlSFFCTjc0QXk1RzJGdzFOTlhqY3RnbnZIaEZrYjltbndQMA?oc=5) (财联社)
 - [美媒：美国中期选举基本尘埃落定，众议院最终党派席位格局确定](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1BabGVpeVM3S1hIMEd6UDFZdDdpX3o2bGJwYXN4OXd4dV9WZnpRZ3l5RVA3ZG5ReW1rbHpDV0dPc3V0VllDVXF3S2hhaVNTMFlweTNlcTE1LUlkYk5hb05kMUdMWXpv?oc=5) (中国新闻网)
+- [美国中期选举余波未平 石油行业高管担忧能源政策转向](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2eEtkZWFjcXo5NmdzUllzMVQta3pFYzlYeEc1RmdlSFFCTjc0QXk1RzJGdzFOTlhqY3RnbnZIaEZrYjltbndQMA?oc=5) (财联社)
 - [G20之美国观察｜中期选举后MAGA影响力已过巅峰，美国政治或向温和方向演进](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91V0Vpa3B6czgzOC1zclc2QnY5Z0Nka28xTjdYWE5pYXRKTkxNS1R0NzJ5UmFBYmxwMnkyZnFrSzJQMnpkUHNXazRqS0JROV9MWVA2YUZIZ0N2MVU2SW1TQQ?oc=5) (ThePaper.cn)
 - [美中期选举后，中美关系何去何从？](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcDZDanZWVUVOSG41cXlDeEw5WlJCQ2htWG0xMjktZ241c3EwcnY5ZDNNNWtEaVl3UmprWTZGMmNDUHBZdngwTjNZNlp4ZzhJeEZkLWlLelBlOTR1X1dIbzRIdGlfQmZBc3c?oc=5) (观察者网)
 - [美国中期选举或重塑黄金避险逻辑：政治僵局能否成为金价反弹的催化剂？-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOUpwX1dSX0dkZTJLZll5VnpJcFh5cnRQM0RfZ1Q1NFJiVXpZcWItLTdHM21RNVZBdzRaWS1WN1VMOWhaY3NjVERlQ1J4T00?oc=5) (金十数据)
