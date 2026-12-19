@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T10:06:00Z**.
+> Latest headlines refreshed: **2026-12-19T10:21:00Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -419,7 +419,7 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [U.S. Senate Could Still Opt for One-Year Farm Bill Extension and Address Existential Health Issues in New Congress](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbG9LTjNOcFF0aVp5Q3RaMTFYV1c5Mjg3TjYzamNHQV90REk5UTY2Yi1KZHZwVnRfZElVOGkxRUNaUE4zTUtNN0tfU1ZwLVdmMWJ3emxMS1BXS2F3T1FXRE5BWDlVZ0NzaEI5TDRKT0tvUkFNbFRuMzMzb2F4VTVrcGpXZHdhWTdIdGdsZEFleXUxWTF1SGh3ZDFXQTFNbmFBV3pPTDR1c1JvZ1NfaEo4ZGszbUVvdWtKeFhMaFpqQW9TQmZqbTV6b29qV3J1TTJaNVdFU0hVcjNCTGRURjh1SlU4eE1sNy1rVEVkcm9JenBDVjhLWk10eQ?oc=5) (Beyond Pesticides)
 - [GOP Congress](https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bkRjNVNHTVRBTnY3S29FTGRBUFU3blBsbnE5aDNHcjZlc3cxMXV0M251dFB2cDFSbXd6dm52aHZSS09PUlhsQUg3dlZkVkJ2bk5oRWRMa0I5cUxKS0NGQzd0Y2NsVWY4STZJSXpB?oc=5) (Chattanooga Times Free Press)
 - [Vance H-1B Remarks Tell CEOs Trump Has Won the Immigration Debate](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXh1Rl9VblVjZGJJZGN1dkJ0SEtHM2tmWm1fRkwwS1NXRVRKTU5UeVhEMlhDTEVGc3RpWmg2SkJIR2Q1eU9JUFNiLWpjU2ZINEY2eFZxa0wxN1REMUotUWtoSWNoeC11Y3RwRUJFQ2QyTWFEeEFUbjZhMGw1aS1jMnR3?oc=5) (immigration-analytics.com)
-- [What Leadership Shifts Could Mean for Congress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJfVG1wNVZvWG1IQk5TX1lxU3JCNmxoY3ZkTjRMWmhlcHh2M045Q1k0MlY3WGJBX1FsLXppdXAzQjZPc1ZOWi1CWExDR0FmUDRtaUxfRm5ZdTZGZkM5VmhxQ2o3ODdKTzd1Rmt6cC1oTlAxU3FTVlQyYldGWXBmM2RieVFMZk82a2tVcWxwcjN0QQ?oc=5) (The Atlantic)
+- [Trump vetoes Epstein files bill minutes before deadline, daring Congress to override](https://news.google.com/rss/articles/CBMipwFBVV95cUxONjMzeXlneVRIRWZhMmZHU0V0Ml9fbDdDaklNOU8yS21pazBJYTBsSnZrSW5GUWl6aFR6cnlYbmp1RmZFZUIyeHlpU1l2ekFjNURpLTZYQjBXdjZadkVzUW15bWNaOTdGenQ5bXV5ZGQ4TGxJYWlFdlFXSjdHaDA2U1ZRbnRxUFAyOUlMODRfcDNsS2RkWUwwMndIUzdOU2x2bGZxb1Ixc9IBrwFBVV95cUxQZ05VRW5IODJXNTFLa01mTE1oQ2xHSmhTTDUtbmxheUh4Ry1KM3FocEZROERTbWdHS3p4VXE0RlZCZThJMGU2R0Y1OXNGZnBFMmtqazRjdGhXWE1URHJKeGNkanRHcUxmdGhuNnBBdHFXa1h2bExsNDRIUUNyVGlsRXR1SHYtNHphbTRQdmZYeV9Kdi1UWjQxWkFLVXBJSmZDWERaN3M3UGU0VzM2SWtv?oc=5) (NBC4 Washington)
 
 ### Census and election data
 
