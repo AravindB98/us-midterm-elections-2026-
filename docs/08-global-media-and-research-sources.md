@@ -7,7 +7,7 @@ Population ranking: India, China, United States, Indonesia, Pakistan, Nigeria, B
 Largest economies (nominal GDP, IMF): United States, China, Germany, Japan, United Kingdom, India, France, Italy, Brazil, Canada (or Russia, depending on IMF edition) ([source](https://spmiasacademy.com/currentaffairs/which-are-the-top-10-economies-in-the-world-by-gdp/)). IMF editions differ at the margin: some list Russia at #9-10 and Canada at #10-11. Both are included here.
 
 > This file is regenerated automatically from [`data/world_media.json`](../data/world_media.json) and [`data/headlines.json`](../data/headlines.json) on every live update.
-> Latest headlines refreshed: **2026-12-19T08:51:00Z**.
+> Latest headlines refreshed: **2026-12-19T09:06:01Z**.
 
 **Global wire services:** [Reuters](https://www.reuters.com/world/us/), [Associated Press](https://apnews.com/politics), [AFP](https://www.afp.com/en), [Bloomberg](https://www.bloomberg.com/politics), [Al Jazeera English](https://www.aljazeera.com/where/united-states/)
 
@@ -399,18 +399,18 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 - [Results for Women Congressional and Statewide Executive Candidates in Election 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFpsRmJGX3dfQkQyNThKTVdjUlo2VFRpaFRUNk9nX3ZlbTFvcGgzRUYwNFFKNEp4bXZPUnphZ1Z5bEhsWl9zcF83OGJINFZZVXNONkZFWmFiWl9GemJyQjh2WFpjaV9ZOHUwZ3BiUDdwXzlYMnlRbFdZYWxTVDU2MUlFREs4SVVIelRKY2l2NFVFczFWV3o3ZXJYMVJSQmxPSHVzS1VHd2pRdw?oc=5) (CAWP)
 - [Midterm Elections 2026: Congress Polls, Charts and More](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5) (NBC News)
 - [Striking Findings From 2026](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTJfV2E3em01bDJ5aXNtZnladktXTGp0a25ZU3l6eTFpc0Rfb0NoZ05DRHBBNms1aEJYLS1Jc1kzYWFTckhyd1g3QjNrdUVXS1RWWkg3Y1dOVERDa1VxSE5NQWNsQi1jbXF2d2lDZG1EUzFUaTczNS1FeVVMbV9Za1daZk1Edw?oc=5) (Pew Research Center)
+- [Missouri Amendment 3 - Abortion on the Ballot in 2026: Polling Insights from Voters in Four States](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM29ERjFNdXJ4bWY5MWZQUWtxSFNBazJxdnIzVzRFMVRzSEFPRDFfWUR1bGUyR0dEMmJ2VFRmZUtaVXdnb0RtOURRS19tZC14WVc4R0ttdWNtSTdNMEE5Z1BUaURFdVZ5ODJ5aGxEcTJLVG16YWdzMFI1RHcwQzBKOEZXcWhFN0R6bEZ1VFQtbEJyeGpJRE9BQnF1a1FycUs0Z2lpU2ZUVFliSGxaVzVZ?oc=5) (KFF)
 - [Democracy Under Pressure: Lessons from the States in 2026](https://news.google.com/rss/articles/CBMic0FVX3lxTE9COEFYZkQwWktKTXhVMWZxdDFKb2VuY1hjN1hlRkRNNlZLT0E2aG0xR25zV2JfQjRBRE9KUjFOWkJGX1VFMjhTUUZFa0FQMGxyZzNVTi1HVjBfWG5wcDVkYVJCVlNlVkZYU0ZlTm1wV056VEE?oc=5) (States United Democracy Center)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
-- [Cost Per Vote Analysis: 2026 Midterms](https://news.google.com/rss/articles/CBMicEFVX3lxTE43MHRuQzNJRlFnWjk3c0FvMGMzTGdtQ0NIeTF4ZlZ4Q05KNUhqM3hYYVBGUzF3TTdRU0NiRGZERXdVVnlUZW5Na1pvZm1hTmphRkxGdmlnYk0wTUtleUVTU2V1Vm1qbWZpYkVuMVVvSEXSAYABQVVfeXFMT28xQms4ZVM4N29QWVNnNUkxR296OC1rejZzT1g3NUt4WUhDaGtHWldlY05hcWZWeHg2MmR2anVVRHBwdlYyTHViaEx1Z0d6dzJXVG1reUZ2azRENmJtVmhqaGE1anNqUVAzeUdRbHFSdVlPcVRrQ1dXak5UaWx3TFU?oc=5) (AdImpact)
 
 ### Polls and forecasts
 
 - [Latest Senate Polls: Midterm Elections 2026](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5) (The New York Times)
 - [The Race for Congress: Latest 2026 Polls](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdUZXTXBzRFFLOGZJR2hWaHlFUUw0em5XbTZQYTRNbnNmdkVOaXBRcEtuUDhQWnhxNUVsckIwTERBUUplcWtOSWtzY09Yb3FDVzBJY05kU04wb0dZc1d5LXlLbm1jZi1wckVUcjFoSTI1WDQ3R2FxRHZ3?oc=5) (The New York Times)
 - [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
-- [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
 - [North Carolina U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5) (The New York Times)
 - [Montana U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkJha2xvY1JodndZRHhqZ2t4SGphOGVzZ1M4WGtFZFJPczNoRWx1X040UHRpVk5vVFVlZkRfZkIxaENBZFRwWGdTbjEtY2VhNVJhWVJ2Z0taNXZIeVpKTXRaTkxiRzg3RHJqanA0OGE1dEM1MkptUlZUM0dpWExhYmo3Q0NHNk9uRHVuaw?oc=5) (The New York Times)
+- [Alaska U.S. Senate Election 2026: Latest Polls](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5) (The New York Times)
 
 ### International students and visa workers
 
@@ -425,10 +425,10 @@ _Note: Coverage focuses on trade, tariffs and cross-border issues._
 
 - [Nation's Net International Migration Hits Historic Low](https://news.google.com/rss/articles/CBMingFBVV95cUxOd0sxLUFmM1R1aENia3NBM2sxSmNFd0JGTjg4SktXcXZ5NkJOeDA0VVhuY0JObzJvYkM3WS1ETGJsOHgyOEZnRVJ6THFEZ21TdU9jZF83T2JadWFndEVSSTNjdF9aT2doR1B6eXhnSHNXTUFZY3hHNGZSbnQ2MkZEbXVZWTM4VGtNanRPbEpwMkRDelhaM1RNSmtTVVhTZw?oc=5) (Census.gov)
 - [How Americans Voted in the 2026 Election by Race, Gender, Age and Education](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5) (The New York Times)
-- [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [Midterm voter turnout beats 2022 in Wyandotte County, sets record](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5) (The Kansas City Beacon)
+- [Tracking the 2026 Early Vote: Midterm Election Results](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5) (NBC News)
 - [U.S. population growth slows sharply as 17 states and Washington, D.C. see declines](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZERJNzBnVnpJdXVZeVJRbHhkSXpzZEQ0aG1Id2F1dUZHS01ZaWlOOURUOFBhSkhBdkpvdzRuNXFGRzVybUpEOHVKVmNDaVl6RHIzZGV6RDk2RUJqeFFBc21QcnBjX1JKMW9ucjhJQ2RENXIyOC1WaVdMNS1wT1hHWjJ4cWMxRzc1NkY2bXJadW5uTmZGTmNvZmVZVzRLYXpma3ZmdzU0SWU0c24ycGFpdzc0UnJyYU5JMHZhZGVFVQ?oc=5) (Michigan Public)
-- [Stocks Under the Trump Administration: What Drove Markets in 2026?](https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5) (U.S. Bank)
+- [OLC’s Unconvincing Effort to Facilitate the Unlawful Exclusion of Millions of Foreign U.S. Residents from the Census Count](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHNaOEcxRjdSSHloam82Wk9zc3dnUTRpVWp1aUxXaUJLTV9QX0NRRDZ1R1FReWg3UFg5aWxxUk9RdzVyeXRHTHdZRDdBcnN4Q2Y5M2VORHVMZXQtdnFiVV9WUVVQaUphUU1oa0I3QUdoRGJfZk1PTENreVA1M0cxVG00NUZKVXcyay0wbg?oc=5) (Just Security)
 
 ---
 
